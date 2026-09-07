@@ -324,5 +324,101 @@ input{font-family:inherit;}
 .review-tips{background:rgba(184,80,66,0.06);border-left:3px solid var(--brick);padding:10px 12px;border-radius:0 2px 2px 0;font-size:13px;line-height:1.6;}
 .review-tips strong{color:var(--brick);display:block;margin-bottom:4px;}
 
+/* ---------- Dong Tag Active State (Screenshot match) ---------- */
+.dong-tags .chip.active{border:1.5px solid var(--brick) !important;color:var(--brick) !important;background:#FFFFFF !important;font-weight:700 !important;box-shadow:0 2px 6px rgba(184,80,66,0.15);}
 
+/* ---------- Dong Tree 액자식 구성 컴포넌트 ---------- */
+.tree-breadcrumb{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--ink-soft);margin-bottom:14px;padding:8px 14px;background:rgba(var(--paper-rgb),0.5);border-radius:2px;}
+.tree-breadcrumb .tree-sep{color:var(--ink-faint);font-size:11px;}
+.tree-breadcrumb .tree-current{font-weight:700;color:var(--brick);}
 
+.dong-tree-frame{background:var(--paper-2);border:1.5px solid var(--line);border-radius:4px;padding:28px 24px;margin-bottom:32px;box-shadow:4px 4px 0 rgba(var(--ink-rgb),0.05);position:relative;}
+.dong-tree-header{border-bottom:1.5px dashed var(--line);padding-bottom:18px;margin-bottom:22px;}
+.dong-tree-badge-row{display:flex;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap;}
+.dong-district-badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:2px;}
+.dong-district-badge.dongnam{background:rgba(184,80,66,0.12);color:var(--brick);}
+.dong-district-badge.seobuk{background:rgba(92,107,66,0.14);color:var(--willow-deep);}
+.dong-tree-title{font-family:var(--display);font-size:28px;color:var(--ink);margin:0 0 8px;}
+.dong-tree-tagline{font-size:15px;color:var(--ink-soft);line-height:1.6;margin:0 0 12px;}
+.dong-tree-keywords{display:flex;flex-wrap:wrap;gap:6px;}
+
+.tree-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px;}
+@media (max-width:720px){.tree-grid{grid-template-columns:1fr;}}
+
+.tree-node-card{background:#FFFFFF;border:1px solid var(--line);border-radius:3px;padding:18px 20px;box-shadow:2px 2px 0 rgba(0,0,0,0.03);display:flex;flex-direction:column;justify-content:space-between;transition:transform .15s ease,box-shadow .15s ease;}
+.tree-node-card:hover{transform:translateY(-2px);box-shadow:4px 4px 0 rgba(0,0,0,0.06);}
+.tree-node-header{display:flex;align-items:center;gap:10px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--paper-3);}
+.tree-node-icon{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:2px;font-size:14px;}
+.tree-node-card.places .tree-node-icon{background:rgba(92,107,66,0.15);color:var(--willow-deep);}
+.tree-node-card.food .tree-node-icon{background:rgba(3,199,90,0.12);color:#03C75A;}
+.tree-node-card.stay .tree-node-icon{background:rgba(184,80,66,0.12);color:var(--brick);}
+.tree-node-card.life .tree-node-icon{background:rgba(0,102,204,0.12);color:#0066cc;}
+
+.tree-node-title{font-family:var(--display);font-size:17px;font-weight:700;color:var(--ink);margin:0;}
+.tree-node-list{list-style:none;padding:0;margin:0 0 14px;}
+.tree-node-item{margin-bottom:10px;font-size:13.5px;line-height:1.6;color:var(--ink-soft);}
+.tree-node-item strong{color:var(--ink);display:inline;font-weight:600;}
+.tree-node-item .sub-desc{display:block;font-size:12px;color:var(--ink-faint);margin-top:2px;}
+
+.tree-node-action{margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);text-align:right;}
+.tree-node-action a{font-size:12.5px;font-weight:700;color:var(--willow-deep);text-decoration:none;}
+.tree-node-action a:hover{text-decoration:underline;}
+
+.tree-item{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px dotted var(--line);}
+.tree-item:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0;}
+.tree-item-dot{width:6px;height:6px;border-radius:50%;background:var(--brick);margin-top:7px;flex-shrink:0;}
+.tree-node-card.places .tree-item-dot{background:var(--willow-deep);}
+.tree-node-card.food .tree-item-dot{background:#03C75A;}
+.tree-item-body{display:flex;flex-direction:column;gap:2px;flex:1;}
+.tree-item-name{font-size:14.5px;font-weight:700;color:var(--ink);line-height:1.4;}
+.tree-item-desc{font-size:13px;color:var(--ink-soft);line-height:1.5;}
+.tree-item-sub{font-size:11.5px;color:var(--ink-faint);line-height:1.4;margin-top:1px;}
+
+/* ---------- isatips 수리·설치 연계 컴포넌트 ---------- */
+.repair-guide-section{margin-top:48px;padding:36px 32px;background:rgba(var(--paper-rgb),0.5);border:1.5px solid var(--line);border-radius:4px;box-shadow:4px 4px 0 rgba(0,0,0,0.03);}
+.repair-header{margin-bottom:28px;}
+.repair-header .eyebrow{margin-bottom:10px;}
+.repair-header h2{font-family:var(--display);font-size:26px;color:var(--ink);margin:0 0 8px;}
+.repair-header p{font-size:15px;color:var(--ink-soft);line-height:1.6;max-width:720px;margin:0;}
+.repair-partner-badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--willow-deep);background:rgba(92,107,66,0.14);padding:3px 10px;border-radius:999px;margin-bottom:12px;}
+
+.repair-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+@media (max-width:980px){.repair-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media (max-width:640px){.repair-grid{grid-template-columns:1fr;}}
+
+.repair-card{background:#FFFFFF;border:1px solid var(--line);border-radius:3px;padding:22px 20px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease;text-decoration:none;color:inherit;position:relative;}
+.repair-card:hover{transform:translateY(-3px);border-color:var(--brick);box-shadow:5px 5px 0 rgba(181,74,44,0.08);}
+
+.repair-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:12px;}
+.repair-card-icon{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;background:rgba(var(--paper-rgb),0.9);border:1px solid var(--line);flex-shrink:0;}
+.repair-card-category{font-size:11.5px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:var(--brick);background:rgba(181,74,44,0.08);padding:3px 8px;border-radius:2px;}
+.repair-card h3{font-family:var(--display);font-size:18px;color:var(--ink);margin:0 0 8px;line-height:1.35;}
+.repair-card p{font-size:13.5px;color:var(--ink-soft);line-height:1.6;margin:0 0 14px;}
+
+.repair-check-list{list-style:none;padding:0;margin:0 0 16px;display:flex;flex-direction:column;gap:5px;}
+.repair-check-list li{font-size:12px;color:var(--ink-faint);display:flex;align-items:center;gap:6px;}
+.repair-check-list li::before{content:"✓";color:var(--willow-deep);font-weight:700;}
+
+.repair-card-cta{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:700;color:var(--brick);padding-top:12px;border-top:1px dashed var(--line);margin-top:auto;}
+.repair-card-cta span:last-child{transition:transform .15s ease;}
+.repair-card:hover .repair-card-cta span:last-child{transform:translateX(3px);}
+
+/* 퀵 배너 (Home index.html 등) */
+.repair-quick-banner{margin:28px 0 16px;background:linear-gradient(135deg, rgba(92,107,66,0.08) 0%, rgba(181,74,44,0.06) 100%);border:1.5px solid var(--line);border-radius:4px;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;}
+.repair-banner-left{display:flex;align-items:center;gap:14px;}
+.repair-banner-icon{width:44px;height:44px;border-radius:50%;background:#FFFFFF;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;}
+.repair-banner-title{font-family:var(--display);font-size:17px;font-weight:700;color:var(--ink);margin-bottom:2px;}
+.repair-banner-desc{font-size:13px;color:var(--ink-soft);}
+.repair-banner-action{display:inline-flex;align-items:center;gap:6px;background:var(--brick);color:#FFFFFF;font-size:13px;font-weight:600;padding:9px 18px;border-radius:2px;text-decoration:none;transition:background .15s ease;white-space:nowrap;}
+.repair-banner-action:hover{background:var(--brick-deep);}
+
+/* dong.html 트리 위젯 */
+.tree-repair-widget{margin-top:14px;padding:12px 14px;background:rgba(92,107,66,0.06);border:1px dashed var(--willow);border-radius:3px;}
+.tree-repair-widget-head{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:8px;}
+.tree-repair-widget-title{font-size:12.5px;font-weight:700;color:var(--willow-deep);display:flex;align-items:center;gap:5px;}
+.tree-repair-widget-desc{font-size:12px;color:var(--ink-soft);line-height:1.5;margin-bottom:8px;}
+.tree-repair-chips{display:flex;flex-wrap:wrap;gap:5px;}
+.tree-repair-chips a{font-size:11px;color:var(--ink);background:#FFFFFF;border:1px solid var(--line);padding:2px 7px;border-radius:2px;text-decoration:none;transition:border-color .15s,color .15s;}
+.tree-repair-chips a:hover{border-color:var(--brick);color:var(--brick);}
+.tree-repair-link{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:700;color:var(--brick);text-decoration:none;margin-top:6px;}
+.tree-repair-link:hover{text-decoration:underline;}
