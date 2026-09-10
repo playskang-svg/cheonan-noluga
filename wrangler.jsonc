@@ -1,13 +1,13 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "choan-noluga",
+  "name": "cheonan-noluga",
   // Set this to today's date when you first deploy
   "compatibility_date": "2026-09-06",
   "assets": {
     "directory": "./public"
   },
   "routes": [
-    { "pattern": "choan.noluga.com", "custom_domain": true }
+    { "pattern": "cheonan.noluga.com", "custom_domain": true }
   ],
   "observability": {
     "enabled": true

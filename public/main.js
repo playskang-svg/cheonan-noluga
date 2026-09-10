@@ -28,7 +28,7 @@ if (btn && nav) {
   function renderDong(dongName) {
     if (!window.CHEONAN_DONG_DATA) return;
 
-    var name = dongName ? dongName.trim() : getQueryDong();
+    var name = window.INITIAL_DONG || (dongName ? dongName.trim() : getQueryDong());
     var data = window.CHEONAN_DONG_DATA[name] || window.CHEONAN_DONG_DATA['신방동'];
     if (!data) return;
 
