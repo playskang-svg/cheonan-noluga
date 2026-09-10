@@ -1,0 +1,167 @@
+{
+  "site": "choan",
+  "label": "천안놀러가",
+  "domain": "cheonan.noluga.com",
+  "repo": "playskang-svg/cheonan-noluga",
+  "type": "publish",
+  "createdAt": "2026-09-10T21:43:59.053Z",
+  "updatedAt": "2026-09-10T21:43:59.053Z",
+  "createdBy": "actions/34533428818",
+  "titles": [
+    {
+      "keyword": "이석증이비인후과",
+      "volume": 1140,
+      "grade": "1위가능",
+      "title": "이석증이비인후과, 아이와 가기 좋은 곳과 비 오는 날 대안",
+      "hook": "가족 동선·우천 대안",
+      "intent": "가족 나들이를 계획하는 독자",
+      "alternatives": [
+        "이석증이비인후과, 주차 되는 곳과 웨이팅 피하는 시간대",
+        "이석증이비인후과, 동남구 vs 서북구 동선별로 고르는 법"
+      ]
+    },
+    {
+      "keyword": "천안쌍용도서관",
+      "volume": 1170,
+      "grade": "1위가능",
+      "title": "천안쌍용도서관, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안쌍용도서관, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안쌍용도서관, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "유아키즈카페",
+      "volume": 1470,
+      "grade": "1위가능",
+      "title": "유아키즈카페, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "유아키즈카페, 동남구 vs 서북구 동선별로 고르는 법",
+        "유아키즈카페, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "헬스장PT",
+      "volume": 1350,
+      "grade": "1위가능",
+      "title": "헬스장PT, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "헬스장PT, 동남구 vs 서북구 동선별로 고르는 법",
+        "헬스장PT, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안스테이크",
+      "volume": 1250,
+      "grade": "1위가능",
+      "title": "천안스테이크, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안스테이크, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안스테이크, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안공방",
+      "volume": 1470,
+      "grade": "1위가능",
+      "title": "천안공방, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안공방, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안공방, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "collected_at": "2026-09-10T21:43:58.794Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "이석증이비인후과",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-10T21:43:58.838Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안쌍용도서관",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-10T21:43:58.878Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "유아키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-10T21:43:58.928Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "헬스장PT",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-10T21:43:58.976Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안스테이크",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-10T21:43:59.017Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안공방",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    }
+  ]
+}
