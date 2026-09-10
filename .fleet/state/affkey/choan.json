@@ -1,0 +1,28 @@
+{
+  "site": "choan",
+  "label": "천안놀러가",
+  "domain": "cheonan.noluga.com",
+  "repo": "playskang-svg/cheonan-noluga",
+  "updatedAt": "2026-09-10T21:43:59.180Z",
+  "updatedBy": "actions",
+  "networks": [
+    "야놀자·여기어때",
+    "네이버 예약"
+  ],
+  "coverageJudged": true,
+  "counts": {
+    "open": 0,
+    "new": 0,
+    "resolved": 0
+  },
+  "needs": [],
+  "history": [
+    {
+      "at": "2026-09-10T21:43:59.180Z",
+      "by": "actions",
+      "open": 0,
+      "new": 0,
+      "resolved": 0
+    }
+  ]
+}
