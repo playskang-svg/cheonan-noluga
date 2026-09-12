@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-09-10T21:43:59.053Z",
-  "updatedAt": "2026-09-11T21:48:03.384Z",
-  "createdBy": "actions/34650839225",
+  "updatedAt": "2026-09-12T21:30:24.880Z",
+  "createdBy": "actions/34719995193",
   "titles": [
     {
       "keyword": "이석증이비인후과",
@@ -90,6 +90,42 @@
       "alternatives": [
         "천안키즈펜션, 동남구 vs 서북구 동선별로 고르는 법",
         "천안키즈펜션, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안오피스텔",
+      "volume": 1500,
+      "grade": "상위가능",
+      "title": "천안오피스텔, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안오피스텔, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안오피스텔, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안룸식당",
+      "volume": 1470,
+      "grade": "상위가능",
+      "title": "천안룸식당, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안룸식당, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안룸식당, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안고깃집",
+      "volume": 1170,
+      "grade": "상위가능",
+      "title": "천안고깃집, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안고깃집, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안고깃집, 아이와 가기 좋은 곳과 비 오는 날 대안"
       ]
     }
   ],
@@ -250,6 +286,97 @@
       "site": "choan",
       "domain": "cheonan.noluga.com",
       "keyword": "천안키즈펜션",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-12T21:30:24.646Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안쌍용도서관",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-12T21:30:24.684Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "헬스장PT",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-12T21:30:24.726Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안오피스텔",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-12T21:30:24.769Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안스테이크",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-12T21:30:24.808Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안룸식당",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-12T21:30:24.847Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안고깃집",
       "slug": null,
       "internal": [],
       "external": [
