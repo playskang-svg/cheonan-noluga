@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-09-10T21:43:59.053Z",
-  "updatedAt": "2026-09-12T21:30:24.880Z",
-  "createdBy": "actions/34719995193",
+  "updatedAt": "2026-09-13T21:30:10.937Z",
+  "createdBy": "actions/34783855387",
   "titles": [
     {
       "keyword": "이석증이비인후과",
@@ -126,6 +126,30 @@
       "alternatives": [
         "천안고깃집, 동남구 vs 서북구 동선별로 고르는 법",
         "천안고깃집, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "청당동롯데시네마",
+      "volume": 1500,
+      "grade": "1위가능",
+      "title": "청당동롯데시네마, 아이와 가기 좋은 곳과 비 오는 날 대안",
+      "hook": "가족 동선·우천 대안",
+      "intent": "가족 나들이를 계획하는 독자",
+      "alternatives": [
+        "청당동롯데시네마, 주차 되는 곳과 웨이팅 피하는 시간대",
+        "청당동롯데시네마, 동남구 vs 서북구 동선별로 고르는 법"
+      ]
+    },
+    {
+      "keyword": "교대미용실",
+      "volume": 1220,
+      "grade": "상위가능",
+      "title": "교대미용실, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "교대미용실, 동남구 vs 서북구 동선별로 고르는 법",
+        "교대미용실, 아이와 가기 좋은 곳과 비 오는 날 대안"
       ]
     }
   ],
@@ -377,6 +401,60 @@
       "site": "choan",
       "domain": "cheonan.noluga.com",
       "keyword": "천안고깃집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-13T21:30:10.794Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "청당동롯데시네마",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-13T21:30:10.839Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "교대미용실",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-13T21:30:10.875Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안스테이크",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-13T21:30:10.908Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안키즈펜션",
       "slug": null,
       "internal": [],
       "external": [
