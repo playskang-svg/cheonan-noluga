@@ -1,0 +1,16 @@
+{
+  "site": "choan",
+  "label": "천안놀러가",
+  "domain": "cheonan.noluga.com",
+  "title": "이석증이비인후과, 아이와 가기 좋은 곳과 비 오는 날 대안",
+  "slug": null,
+  "keyword": "이석증이비인후과",
+  "createdAt": "2026-09-14T04:02:43.319Z",
+  "createdOn": "cd9ab0e6b7136d48e6c153f7a38a5c0a4029f502",
+  "files": [
+    "public/articles/cheonan-vertigo-ent-family-outing-guide.html",
+    "public/life.html",
+    "public/sitemap.xml"
+  ],
+  "patch": "2026-09-14T04-02-43-312Z-001.patch"
+}
