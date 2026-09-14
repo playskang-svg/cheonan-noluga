@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-09-10T21:43:59.053Z",
-  "updatedAt": "2026-09-13T21:30:10.937Z",
-  "createdBy": "actions/34783855387",
+  "updatedAt": "2026-09-14T22:35:09.679Z",
+  "createdBy": "actions/34904568541",
   "titles": [
     {
       "keyword": "천안쌍용도서관",
@@ -443,6 +443,44 @@
       "site": "choan",
       "domain": "cheonan.noluga.com",
       "keyword": "천안키즈펜션",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-14T22:35:09.571Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "청당동롯데시네마",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-14T22:35:09.606Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "교대미용실",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-14T22:35:09.646Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안쌍용도서관",
       "slug": null,
       "internal": [],
       "external": [
