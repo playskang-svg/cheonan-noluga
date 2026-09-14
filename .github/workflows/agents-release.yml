@@ -76,7 +76,7 @@ jobs:
 
       - name: 의존성 설치
         if: steps.rel.outputs.released > 0
-        run: npm ci
+        run: npm install --no-audit --no-fund
 
       - name: 타입검사
         if: steps.rel.outputs.released > 0
