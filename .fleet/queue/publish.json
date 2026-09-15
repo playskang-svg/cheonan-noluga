@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-09-10T21:43:59.053Z",
-  "updatedAt": "2026-09-14T22:35:09.679Z",
-  "createdBy": "actions/34904568541",
+  "updatedAt": "2026-09-15T22:19:32.200Z",
+  "createdBy": "actions/35030106224",
   "titles": [
     {
       "keyword": "천안쌍용도서관",
@@ -138,6 +138,18 @@
       "alternatives": [
         "교대미용실, 동남구 vs 서북구 동선별로 고르는 법",
         "교대미용실, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "이석증이비인후과",
+      "volume": 1150,
+      "grade": "1위가능",
+      "title": "이석증이비인후과, 아이와 가기 좋은 곳과 비 오는 날 대안",
+      "hook": "가족 동선·우천 대안",
+      "intent": "가족 나들이를 계획하는 독자",
+      "alternatives": [
+        "이석증이비인후과, 주차 되는 곳과 웨이팅 피하는 시간대",
+        "이석증이비인후과, 동남구 vs 서북구 동선별로 고르는 법"
       ]
     }
   ],
@@ -489,6 +501,39 @@
           "url": "https://www.cheonan.go.kr/tour.do"
         }
       ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-15T22:19:32.047Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "청당동롯데시네마",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-15T22:19:32.113Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "이석증이비인후과",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-15T22:19:32.160Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "유아키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
       "affiliate": [],
       "coupang": []
     }
