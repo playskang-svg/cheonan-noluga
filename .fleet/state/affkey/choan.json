@@ -3,7 +3,7 @@
   "label": "천안놀러가",
   "domain": "cheonan.noluga.com",
   "repo": "playskang-svg/cheonan-noluga",
-  "updatedAt": "2026-09-15T22:19:32.344Z",
+  "updatedAt": "2026-09-16T22:15:30.603Z",
   "updatedBy": "actions",
   "networks": [
     "야놀자·여기어때",
@@ -54,6 +54,13 @@
     },
     {
       "at": "2026-09-15T22:19:32.344Z",
+      "by": "actions",
+      "open": 0,
+      "new": 0,
+      "resolved": 0
+    },
+    {
+      "at": "2026-09-16T22:15:30.603Z",
       "by": "actions",
       "open": 0,
       "new": 0,
