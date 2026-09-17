@@ -1,0 +1,7 @@
+# 동네(동/읍/면) 키워드 경로 → Tree 페이지로 rewrite (URL은 유지, 200 passthrough)
+# 목적지를 확장자 없는 /dong 으로 둬야 한다 — /dong.html로 두면 Cloudflare의 html_handling
+# 정규화가 다시 개입해 /dong 으로 307 리다이렉트되면서 경로의 동네 세그먼트가 사라진다.
+/dong/* /dong 200
+
+# 테마별 가볼만한곳 경로 → 테마 페이지로 rewrite (사유 동일)
+/theme/* /theme 200

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>천안 테마별 가볼만한곳 가이드 | 천안놀러가</title>
+<meta name="description" content="아이와 가볼만한곳, 실내 가볼만한곳, 데이트 가볼만한곳, 근교 가볼만한곳까지 천안 32개 동·읍·면 검증 데이터를 테마별로 묶어 한눈에 비교하는 가이드.">
+<link rel="canonical" href="https://cheonan.noluga.com/theme">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="천안놀러가">
+<meta property="og:title" content="천안 테마별 가볼만한곳 가이드 | 천안놀러가">
+<meta property="og:description" content="아이와·실내·데이트·근교 테마로 묶은 천안 가볼만한곳 큐레이션.">
+<meta property="og:url" content="https://cheonan.noluga.com/theme">
+<meta property="og:image" content="https://cheonan.noluga.com/assets/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Song+Myung&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap row">
+    <a href="/" class="brand row">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <path d="M13,2 C11,7 15,10 12,15 C10,18 13,21 11,24" stroke="#5C6B42" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <path d="M12,8 C16,10 18,14 17,18" stroke="#5C6B42" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+        <path d="M11,15 C7,17 5,20 7,24" stroke="#5C6B42" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+      </svg>
+      천안놀러가
+    </a>
+    <nav class="nav-links row" id="navLinks">
+      <a href="/">홈</a>
+      <a href="/stay">숙소·호텔</a>
+      <a href="/travel">가볼만한곳</a>
+      <a href="/food">맛집·카페</a>
+      <a href="/life">생활·상권</a>
+      <a href="/events">축제·행사</a>
+    </nav>
+    <div class="header-actions row">
+      <button class="icon-btn" aria-label="검색 열기">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.2" y2="16.2"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navLinks">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="tree-breadcrumb" id="themeBreadcrumb">
+      <a href="/" style="color:var(--ink);text-decoration:none;">천안시</a>
+      <span class="tree-sep">›</span>
+      <a href="/travel" style="color:var(--ink);text-decoration:none;">가볼만한곳</a>
+      <span class="tree-sep">›</span>
+      <span class="tree-current" id="themeTitleCrumb">테마별로 보기</span>
+    </div>
+  </div>
+
+  <div class="wrap main-grid" style="padding-top:4px;">
+    <div>
+      <div class="dong-tree-frame" id="themeTreeFrame">
+        <div class="dong-tree-header">
+          <div class="dong-tree-badge-row">
+            <span class="dong-district-badge dongnam" id="themeBadge">테마별 가볼만한곳</span>
+            <span class="chip" style="font-size:11.5px;background:rgba(var(--paper-rgb),0.8);border:1px solid var(--line);">동네 데이터 기반 큐레이션</span>
+          </div>
+          <h1 class="dong-tree-title" id="themeTitle">테마별로 보기</h1>
+          <p class="dong-tree-tagline" id="themeTagline">천안 32개 동·읍·면 검증 데이터를 테마로 묶어 한눈에 비교합니다</p>
+          <div class="dong-tree-keywords" id="themeKeywords"></div>
+        </div>
+
+        <div class="tree-node-card places" style="width:100%;">
+          <div>
+            <div class="tree-node-header">
+              <span class="tree-node-icon">🧭</span>
+              <h2 class="tree-node-title">테마 추천 장소</h2>
+            </div>
+            <ul class="tree-node-list" id="themeItemsList" style="margin:0;">
+              <!-- 동적 렌더링 -->
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="note">
+        <p>"각 장소를 누르면 해당 동네의 Tree 액자식 정보 또는 상세 가이드로 이동합니다."</p>
+        <span>천안놀러가 로컬 데이터 에이전트 큐레이션</span>
+      </div>
+    </div>
+
+    <aside>
+      <div class="side-box">
+        <div class="side-title">테마별로 보기</div>
+        <div class="dong-tags" id="themeSwitchTags">
+          <a href="/theme/아이와가볼만한곳" class="chip" data-theme="아이와가볼만한곳">아이와 가볼만한곳</a>
+          <a href="/theme/실내가볼만한곳" class="chip" data-theme="실내가볼만한곳">실내 가볼만한곳</a>
+          <a href="/theme/데이트가볼만한곳" class="chip" data-theme="데이트가볼만한곳">데이트 가볼만한곳</a>
+          <a href="/theme/근교가볼만한곳" class="chip" data-theme="근교가볼만한곳">근교 가볼만한곳</a>
+        </div>
+      </div>
+
+      <div class="side-box">
+        <div class="side-title">천안 동네별로 보기 (전 지역)</div>
+        <div style="font-size:11.5px;font-weight:700;color:var(--willow);margin:8px 0 6px;letter-spacing:0.02em;">서북구 핫플·상권</div>
+        <div class="dong-tags">
+          <a href="/dong/불당동" class="chip">불당동</a>
+          <a href="/dong/신불당" class="chip">신불당</a>
+          <a href="/dong/두정동" class="chip">두정동</a>
+          <a href="/dong/성성동" class="chip">성성동</a>
+        </div>
+        <div style="font-size:11.5px;font-weight:700;color:var(--brick);margin:14px 0 6px;letter-spacing:0.02em;">동남구 도심·명소</div>
+        <div class="dong-tags">
+          <a href="/dong/신부동" class="chip">신부동</a>
+          <a href="/dong/청당동" class="chip">청당동</a>
+          <a href="/dong/신방동" class="chip">신방동</a>
+          <a href="/dong/목천읍" class="chip">목천읍</a>
+        </div>
+        <div style="margin-top:12px;">
+          <a href="/dong" style="font-size:12px;font-weight:700;color:var(--willow-deep);text-decoration:none;">천안 동네 전체 32곳 보기 →</a>
+        </div>
+      </div>
+
+      <div class="side-box ad-slot">
+        <span style="font-weight:700;letter-spacing:.05em;color:var(--willow);">AD</span>
+        <span style="font-size:16px;font-weight:700;color:var(--ink);">광고 문의</span>
+        <a href="tel:010-5516-0301" class="num" style="font-size:16px;font-weight:700;color:var(--brick);text-decoration:none;margin-top:2px;">(010-5516-0301)</a>
+        <span style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">배너 광고 및 제휴 협업</span>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a href="/" class="brand row">
+        <svg width="22" height="22" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <path d="M13,2 C11,7 15,10 12,15 C10,18 13,21 11,24" stroke="#5C6B42" stroke-width="2" stroke-linecap="round" fill="none"/>
+        </svg>
+        천안놀러가
+      </a>
+      <p class="footer-desc">천안시를 중심으로 가볼만한곳, 추천 숙소, 맛집, 놀거리를 기록하는 로컬 여행 가이드입니다.</p>
+    </div>
+    <div>
+      <div class="footer-head">카테고리</div>
+      <div class="footer-links">
+        <a href="/travel">가볼만한곳</a>
+        <a href="/food">맛집·카페</a>
+        <a href="/stay">천안 숙소·호텔</a>
+        <a href="/life">생활·상권</a>
+        <a href="/events">축제·행사</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-head">사이트</div>
+      <div class="footer-links">
+        <a href="/about">소개</a>
+        <a href="/privacy">개인정보처리방침</a>
+        <a href="#">제휴·광고 문의</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-head">테마별 가볼만한곳</div>
+      <div class="footer-links">
+        <a href="/theme/아이와가볼만한곳">아이와 가볼만한곳</a>
+        <a href="/theme/실내가볼만한곳">실내 가볼만한곳</a>
+        <a href="/theme/데이트가볼만한곳">데이트 가볼만한곳</a>
+        <a href="/theme/근교가볼만한곳">근교 가볼만한곳</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 천안놀러가. 본 사이트의 정보는 참고용이며 실제와 다를 수 있습니다.</span>
+  </div>
+</footer>
+
+<script src="/dong-data.js"></script>
+<script src="/theme-data.js"></script>
+<script src="/main.js"></script>
+</body>
+</html>
