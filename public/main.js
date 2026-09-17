@@ -21,6 +21,10 @@ if (btn && nav) {
   if (!frame) return; // dong.html이 아니면 종료
 
   function getQueryDong() {
+    // /dong/{동이름} 경로 우선 (실제 사이트 전역 링크가 이 형식)
+    var pathMatch = window.location.pathname.match(/^\/dong\/([^/]+)\/?$/);
+    if (pathMatch) return decodeURIComponent(pathMatch[1]);
+    // 구형 쿼리스트링 링크(/dong?name=...) 호환
     var params = new URLSearchParams(window.location.search);
     return params.get('name') || params.get('dong') || '신방동';
   }
@@ -166,6 +170,16 @@ if (btn && nav) {
 
     // 메타 타이틀 동적 변경
     document.title = '천안 ' + data.name + ' 가볼만한곳·맛집·숙소 Tree 가이드 | 천안놀러가';
+
+    // 헤더 메뉴 & CTA를 현재 동네 컨텍스트로 연결 (모든 메뉴가 이 동네 중심으로)
+    var dongParam = '?dong=' + encodeURIComponent(data.name);
+    [
+      ['navStay', '/stay'], ['navTravel', '/travel'], ['navFood', '/food'], ['navLife', '/life'],
+      ['ctaStay', '/stay'], ['ctaTravel', '/travel']
+    ].forEach(function(pair) {
+      var el = document.getElementById(pair[0]);
+      if (el) el.setAttribute('href', pair[1] + dongParam);
+    });
   }
 
   // 데이터 로드 확인 및 초기 렌더링
@@ -184,7 +198,7 @@ if (btn && nav) {
       var targetDong = this.getAttribute('data-dong') || this.textContent.trim();
       if (window.CHEONAN_DONG_DATA && window.CHEONAN_DONG_DATA[targetDong]) {
         e.preventDefault();
-        var newUrl = '/dong?name=' + encodeURIComponent(targetDong);
+        var newUrl = '/dong/' + encodeURIComponent(targetDong);
         window.history.pushState({ dong: targetDong }, '', newUrl);
         renderDong(targetDong);
 
@@ -200,5 +214,152 @@ if (btn && nav) {
   window.addEventListener('popstate', function(e) {
     var dong = (e.state && e.state.dong) || getQueryDong();
     renderDong(dong);
+  });
+})();
+
+// 동네 컨텍스트 배너 (stay/food/travel/life.html 전용) — 동 Tree 페이지에서 넘어온 ?dong= 파라미터를 받아
+// 해당 동네 맞춤 정보를 페이지 상단에 노출한다. ("모든 메뉴가 이 동네 중심으로")
+(function initDongContextBanner() {
+  var containerIds = ['dongContextBannerStay', 'dongContextBannerFood', 'dongContextBannerTravel', 'dongContextBannerLife'];
+  var container = null;
+  var pageType = null;
+  for (var i = 0; i < containerIds.length; i++) {
+    var el = document.getElementById(containerIds[i]);
+    if (el) { container = el; pageType = containerIds[i].replace('dongContextBanner', '').toLowerCase(); break; }
+  }
+  if (!container) return;
+
+  function render() {
+    if (!window.CHEONAN_DONG_DATA) return;
+    var params = new URLSearchParams(window.location.search);
+    var dongName = params.get('dong');
+    if (!dongName) return;
+    var data = window.CHEONAN_DONG_DATA[dongName];
+    if (!data) return;
+
+    var bodyHtml = '';
+    if (pageType === 'stay' && data.stay) {
+      bodyHtml = '<p style="margin:0;font-size:14px;color:var(--ink);line-height:1.7;">' + data.stay + '</p>';
+    } else if (pageType === 'food' && data.food) {
+      bodyHtml = '<ul style="margin:0;padding-left:18px;font-size:14px;color:var(--ink);line-height:1.9;">' +
+        data.food.slice(0, 3).map(function(f) { return '<li><strong>' + f.name + '</strong> — ' + f.menu + '</li>'; }).join('') +
+        '</ul>';
+    } else if (pageType === 'travel' && data.places) {
+      bodyHtml = '<ul style="margin:0;padding-left:18px;font-size:14px;color:var(--ink);line-height:1.9;">' +
+        data.places.slice(0, 3).map(function(p) { return '<li><strong>' + p.name + '</strong> — ' + p.desc + '</li>'; }).join('') +
+        '</ul>';
+    } else if (pageType === 'life' && data.life) {
+      bodyHtml = '<p style="margin:0;font-size:14px;color:var(--ink);line-height:1.7;">' + data.life + '</p>';
+    }
+    if (!bodyHtml) return;
+
+    container.innerHTML =
+      '<div style="background:var(--paper-2);border:1.5px solid var(--brick);border-radius:4px;padding:18px 20px;margin-bottom:24px;">' +
+        '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px;">' +
+          '<span style="font-size:12.5px;font-weight:700;color:var(--brick);">📍 지금 보고 있는 동네: ' + data.name + ' (' + data.district + ')</span>' +
+          '<a href="/dong/' + encodeURIComponent(data.name) + '" style="font-size:12px;font-weight:700;color:var(--willow-deep);text-decoration:none;">' + data.name + ' Tree 가이드 전체보기 →</a>' +
+        '</div>' +
+        bodyHtml +
+        '<div style="margin-top:10px;"><a href="' + window.location.pathname + '" style="font-size:11.5px;color:var(--ink-faint);text-decoration:underline;">필터 해제하고 천안 전체 보기</a></div>' +
+      '</div>';
+  }
+
+  function tryRender() {
+    if (window.CHEONAN_DONG_DATA) {
+      render();
+    } else {
+      setTimeout(tryRender, 50);
+    }
+  }
+  tryRender();
+})();
+
+// 테마별 가볼만한곳 동적 렌더러 (theme.html 전용)
+(function initThemeTree() {
+  var frame = document.getElementById('themeTreeFrame');
+  if (!frame) return; // theme.html이 아니면 종료
+
+  function getThemeSlug() {
+    var pathMatch = window.location.pathname.match(/^\/theme\/([^/]+)\/?$/);
+    if (pathMatch) return decodeURIComponent(pathMatch[1]);
+    var params = new URLSearchParams(window.location.search);
+    return params.get('name') || '아이와가볼만한곳';
+  }
+
+  function renderTheme(slug) {
+    if (!window.CHEONAN_THEME_DATA) return;
+    var name = slug || getThemeSlug();
+    var data = window.CHEONAN_THEME_DATA[name] || window.CHEONAN_THEME_DATA['아이와가볼만한곳'];
+    if (!data) return;
+
+    var crumb = document.getElementById('themeTitleCrumb');
+    if (crumb) crumb.textContent = data.title;
+
+    var themeTitle = document.getElementById('themeTitle');
+    var themeTagline = document.getElementById('themeTagline');
+    var themeKeywords = document.getElementById('themeKeywords');
+    if (themeTitle) themeTitle.textContent = data.title;
+    if (themeTagline) themeTagline.textContent = data.tagline;
+    if (themeKeywords && data.keywords) {
+      themeKeywords.innerHTML = data.keywords.map(function(k) {
+        return '<span class="chip">' + k + '</span>';
+      }).join(' ');
+    }
+
+    var list = document.getElementById('themeItemsList');
+    if (list && data.items) {
+      list.innerHTML = data.items.map(function(it) {
+        return '<li class="tree-item">' +
+          '<div class="tree-item-dot"></div>' +
+          '<div class="tree-item-body">' +
+            '<a href="' + it.link + '" style="text-decoration:none;">' +
+              '<span class="tree-item-name">' + it.name + ' <span style="font-weight:400;color:var(--ink-faint);font-size:12px;">· ' + it.dong + '</span></span>' +
+            '</a>' +
+            '<span class="tree-item-desc">' + it.desc + '</span>' +
+            (it.sub ? '<span class="tree-item-sub">' + it.sub + '</span>' : '') +
+          '</div>' +
+        '</li>';
+      }).join('');
+    }
+
+    document.querySelectorAll('#themeSwitchTags .chip').forEach(function(chip) {
+      var chipTheme = chip.getAttribute('data-theme');
+      if (chipTheme === name) {
+        chip.classList.add('active');
+      } else {
+        chip.classList.remove('active');
+      }
+    });
+
+    document.title = data.title + ' | 천안놀러가';
+  }
+
+  function tryRenderTheme() {
+    if (window.CHEONAN_THEME_DATA) {
+      renderTheme();
+    } else {
+      setTimeout(tryRenderTheme, 50);
+    }
+  }
+  tryRenderTheme();
+
+  document.querySelectorAll('#themeSwitchTags .chip').forEach(function(chip) {
+    chip.addEventListener('click', function(e) {
+      var targetTheme = this.getAttribute('data-theme');
+      if (window.CHEONAN_THEME_DATA && window.CHEONAN_THEME_DATA[targetTheme]) {
+        e.preventDefault();
+        var newUrl = '/theme/' + encodeURIComponent(targetTheme);
+        window.history.pushState({ theme: targetTheme }, '', newUrl);
+        renderTheme(targetTheme);
+        if (window.innerWidth < 880) {
+          frame.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+    });
+  });
+
+  window.addEventListener('popstate', function(e) {
+    var theme = (e.state && e.state.theme) || getThemeSlug();
+    renderTheme(theme);
   });
 })();
