@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-09-10T21:43:59.053Z",
-  "updatedAt": "2026-09-17T22:15:41.816Z",
-  "createdBy": "actions/35280838550",
+  "updatedAt": "2026-09-18T21:46:11.275Z",
+  "createdBy": "actions/35398144755",
   "titles": [
     {
       "keyword": "천안쌍용도서관",
@@ -575,6 +575,28 @@
       "site": "choan",
       "domain": "cheonan.noluga.com",
       "keyword": "유아키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-18T21:46:11.187Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "청당동롯데시네마",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-18T21:46:11.236Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "교대미용실",
       "slug": null,
       "internal": [],
       "external": [],
