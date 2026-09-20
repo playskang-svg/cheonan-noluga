@@ -1,0 +1,108 @@
+{
+  "site": "choan",
+  "domain": "cheonan.noluga.com",
+  "checkedAt": "2026-09-20T21:36:48.729Z",
+  "engine": "naver",
+  "results": [
+    {
+      "keyword": "천안",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "성성동",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "두정동",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "신부동",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "불당동",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "신불당",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "백석동",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "쌍용동",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "청당동",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "청수동",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "신방동",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "안서동",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "유량동",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "대흥동",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "봉명동",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "목천",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "광덕",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "병천",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "천안숙소",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "천안호텔",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "천안모텔",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "천안에어비앤비",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "천안감성숙소",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "소노벨",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "천안맛집",
+      "error": "HTTP 403"
+    }
+  ]
+}
