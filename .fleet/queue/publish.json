@@ -1,0 +1,92 @@
+{
+  "site": "choan",
+  "label": "천안놀러가",
+  "domain": "cheonan.noluga.com",
+  "repo": "playskang-svg/cheonan-noluga",
+  "type": "publish",
+  "createdAt": "2026-09-21T22:39:08.514Z",
+  "updatedAt": "2026-09-21T22:39:08.514Z",
+  "createdBy": "actions/35663504126",
+  "titles": [
+    {
+      "keyword": "충남천안날씨",
+      "volume": 1310,
+      "grade": "상위가능",
+      "title": "충남천안날씨, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "충남천안날씨, 동남구 vs 서북구 동선별로 고르는 법",
+        "충남천안날씨, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "면목역미용실",
+      "volume": 1130,
+      "grade": "상위가능",
+      "title": "면목역미용실, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "면목역미용실, 동남구 vs 서북구 동선별로 고르는 법",
+        "면목역미용실, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "교대미용실",
+      "volume": 1220,
+      "grade": "상위가능",
+      "title": "교대미용실, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "교대미용실, 동남구 vs 서북구 동선별로 고르는 법",
+        "교대미용실, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "collected_at": "2026-09-21T22:39:08.367Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "충남천안날씨",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "일본 기상청 (날씨·지진·태풍)",
+          "url": "https://www.jma.go.jp/jma/indexe.html"
+        },
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-21T22:39:08.409Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "면목역미용실",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-21T22:39:08.464Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "교대미용실",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    }
+  ]
+}
