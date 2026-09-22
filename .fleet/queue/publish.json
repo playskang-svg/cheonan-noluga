@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-09-21T22:39:08.514Z",
-  "updatedAt": "2026-09-21T22:39:08.514Z",
-  "createdBy": "actions/35663504126",
+  "updatedAt": "2026-09-22T22:16:14.851Z",
+  "createdBy": "actions/35791140196",
   "titles": [
     {
       "keyword": "충남천안날씨",
@@ -42,6 +42,54 @@
       "alternatives": [
         "교대미용실, 동남구 vs 서북구 동선별로 고르는 법",
         "교대미용실, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안쌍용도서관",
+      "volume": 1150,
+      "grade": "1위가능",
+      "title": "천안쌍용도서관, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안쌍용도서관, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안쌍용도서관, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "여성헬스장",
+      "volume": 1500,
+      "grade": "1위가능",
+      "title": "여성헬스장, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "여성헬스장, 동남구 vs 서북구 동선별로 고르는 법",
+        "여성헬스장, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안공방",
+      "volume": 1190,
+      "grade": "1위가능",
+      "title": "천안공방, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안공방, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안공방, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안코스요리",
+      "volume": 1200,
+      "grade": "1위가능",
+      "title": "천안코스요리, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안코스요리, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안코스요리, 아이와 가기 좋은 곳과 비 오는 날 대안"
       ]
     }
   ],
@@ -85,6 +133,96 @@
       "slug": null,
       "internal": [],
       "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-22T22:16:14.572Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안쌍용도서관",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-22T22:16:14.617Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "여성헬스장",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-22T22:16:14.667Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안공방",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-22T22:16:14.718Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안코스요리",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-22T22:16:14.766Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "면목역미용실",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-22T22:16:14.812Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "충남천안날씨",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "일본 기상청 (날씨·지진·태풍)",
+          "url": "https://www.jma.go.jp/jma/indexe.html"
+        },
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
       "affiliate": [],
       "coupang": []
     }
