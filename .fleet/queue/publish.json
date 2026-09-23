@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-09-21T22:39:08.514Z",
-  "updatedAt": "2026-09-22T22:16:14.851Z",
-  "createdBy": "actions/35791140196",
+  "updatedAt": "2026-09-23T22:22:24.677Z",
+  "createdBy": "actions/35927666050",
   "titles": [
     {
       "keyword": "충남천안날씨",
@@ -90,6 +90,30 @@
       "alternatives": [
         "천안코스요리, 동남구 vs 서북구 동선별로 고르는 법",
         "천안코스요리, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안오피스텔",
+      "volume": 1400,
+      "grade": "1위가능",
+      "title": "천안오피스텔, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안오피스텔, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안오피스텔, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안모텔",
+      "volume": 1300,
+      "grade": "상위가능",
+      "title": "천안모텔, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안모텔, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안모텔, 아이와 가기 좋은 곳과 비 오는 날 대안"
       ]
     }
   ],
@@ -218,6 +242,101 @@
           "name": "일본 기상청 (날씨·지진·태풍)",
           "url": "https://www.jma.go.jp/jma/indexe.html"
         },
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-23T22:22:24.505Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안쌍용도서관",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-23T22:22:24.534Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안오피스텔",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-23T22:22:24.563Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "여성헬스장",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-23T22:22:24.592Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안공방",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-23T22:22:24.621Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "충남천안날씨",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "일본 기상청 (날씨·지진·태풍)",
+          "url": "https://www.jma.go.jp/jma/indexe.html"
+        },
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-23T22:22:24.650Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안모텔",
+      "slug": null,
+      "internal": [],
+      "external": [
         {
           "name": "천안시 문화관광 공식 포털",
           "url": "https://www.cheonan.go.kr/tour.do"
