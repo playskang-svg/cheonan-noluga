@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-09-21T22:39:08.514Z",
-  "updatedAt": "2026-09-26T22:01:28.267Z",
-  "createdBy": "actions/36274716012",
+  "updatedAt": "2026-09-27T22:18:43.787Z",
+  "createdBy": "actions/36354616210",
   "titles": [
     {
       "keyword": "충남천안날씨",
@@ -570,6 +570,69 @@
       "slug": null,
       "internal": [],
       "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-27T22:18:43.595Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안쌍용도서관",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-27T22:18:43.638Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안오피스텔",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-27T22:18:43.684Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "여성헬스장",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-27T22:18:43.732Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "충남천안날씨",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "일본 기상청 (날씨·지진·태풍)",
+          "url": "https://www.jma.go.jp/jma/indexe.html"
+        },
         {
           "name": "천안시 문화관광 공식 포털",
           "url": "https://www.cheonan.go.kr/tour.do"
