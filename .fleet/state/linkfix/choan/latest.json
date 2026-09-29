@@ -3,16 +3,16 @@
   "label": "천안놀러가",
   "domain": "cheonan.noluga.com",
   "repo": "playskang-svg/cheonan-noluga",
-  "scannedAt": "2026-09-28T00:57:36.952Z",
+  "scannedAt": "2026-09-29T02:07:23.627Z",
   "pagesCrawled": 94,
   "sitemapUrls": 57,
   "externalChecked": 50,
   "summary": {
     "high": 1,
     "medium": 2,
-    "low": 2
+    "low": 1
   },
-  "occurrences": 209,
+  "occurrences": 208,
   "findings": [
     {
       "severity": "high",
@@ -129,15 +129,6 @@
       "kind": "external-unreachable",
       "page": "https://cheonan.noluga.com/articles/cheonan-vertigo-ent-family-outing-guide",
       "href": "https://www.cheonan.go.kr/tour.do",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://cheonan.noluga.com/articles/dokrip-memorial-maple-forest-guide",
-      "href": "https://www.i815.or.kr",
       "status": 0,
       "error": "fetch failed",
       "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
