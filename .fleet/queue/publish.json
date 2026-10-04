@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-10-01T23:17:07.427Z",
-  "updatedAt": "2026-10-03T22:12:04.829Z",
-  "createdBy": "actions/37157443532",
+  "updatedAt": "2026-10-04T22:23:57.486Z",
+  "createdBy": "actions/37239665673",
   "titles": [
     {
       "keyword": "청당동롯데시네마",
@@ -338,6 +338,66 @@
           "url": "https://www.cheonan.go.kr/tour.do"
         }
       ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-04T22:23:57.257Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "청당동롯데시네마",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-04T22:23:57.315Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "여성헬스장",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-04T22:23:57.360Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "아산키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-04T22:23:57.405Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안쌍용도서관",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-04T22:23:57.448Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "서현이비인후과",
+      "slug": null,
+      "internal": [],
+      "external": [],
       "affiliate": [],
       "coupang": []
     }
