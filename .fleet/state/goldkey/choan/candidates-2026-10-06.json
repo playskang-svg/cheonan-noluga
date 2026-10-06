@@ -1,121 +1,121 @@
 {
   "site": "choan",
-  "expandedAt": "2026-10-06T00:51:29.411Z",
+  "expandedAt": "2026-10-06T23:06:44.754Z",
   "candidates": [
     {
       "keyword": "미용실",
       "from": "미용실",
-      "volume": 1107400,
-      "volumePc": 51200,
-      "volumeMobile": 1056200,
+      "volume": 1099300,
+      "volumePc": 51900,
+      "volumeMobile": 1047400,
       "adComp": "높음",
       "adDepth": 9
     },
     {
       "keyword": "이비인후과",
       "from": "미용실",
-      "volume": 636000,
-      "volumePc": 40200,
-      "volumeMobile": 595800,
+      "volume": 649200,
+      "volumePc": 42100,
+      "volumeMobile": 607100,
       "adComp": "높음",
       "adDepth": 9
     },
     {
       "keyword": "헬스장",
       "from": "미용실",
-      "volume": 231700,
-      "volumePc": 17900,
-      "volumeMobile": 213800,
+      "volume": 230300,
+      "volumePc": 18200,
+      "volumeMobile": 212100,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "근처미용실",
       "from": "미용실",
-      "volume": 229640,
-      "volumePc": 8040,
-      "volumeMobile": 221600,
+      "volume": 227570,
+      "volumePc": 8170,
+      "volumeMobile": 219400,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "키즈카페",
       "from": "천안술집",
-      "volume": 123040,
-      "volumePc": 3740,
-      "volumeMobile": 119300,
+      "volume": 118420,
+      "volumePc": 3820,
+      "volumeMobile": 114600,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안맛집",
       "from": "천안모텔",
-      "volume": 75790,
-      "volumePc": 7990,
-      "volumeMobile": 67800,
+      "volume": 74290,
+      "volumePc": 8190,
+      "volumeMobile": 66100,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안",
       "from": "천안",
-      "volume": 64400,
-      "volumePc": 16000,
-      "volumeMobile": 48400,
+      "volume": 64800,
+      "volumePc": 16500,
+      "volumeMobile": 48300,
       "adComp": "낮음",
       "adDepth": 0
     },
     {
       "keyword": "미용실예약",
       "from": "미용실",
-      "volume": 51520,
-      "volumePc": 3820,
-      "volumeMobile": 47700,
+      "volume": 51420,
+      "volumePc": 3920,
+      "volumeMobile": 47500,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안가볼만한곳",
       "from": "천안모텔",
-      "volume": 50040,
-      "volumePc": 4640,
-      "volumeMobile": 45400,
+      "volume": 49420,
+      "volumePc": 4820,
+      "volumeMobile": 44600,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "청송소노벨",
       "from": "천안모텔",
-      "volume": 45150,
-      "volumePc": 6450,
-      "volumeMobile": 38700,
+      "volume": 45050,
+      "volumePc": 6750,
+      "volumeMobile": 38300,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "근처헬스장",
       "from": "미용실",
-      "volume": 44220,
-      "volumePc": 2820,
-      "volumeMobile": 41400,
+      "volume": 44080,
+      "volumePc": 2880,
+      "volumeMobile": 41200,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안아산역",
       "from": "천안모텔",
-      "volume": 41370,
-      "volumePc": 6470,
-      "volumeMobile": 34900,
+      "volume": 41440,
+      "volumePc": 6740,
+      "volumeMobile": 34700,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안역",
       "from": "천안모텔",
-      "volume": 40140,
-      "volumePc": 4340,
-      "volumeMobile": 35800,
+      "volume": 40200,
+      "volumePc": 4500,
+      "volumeMobile": 35700,
       "adComp": "높음",
       "adDepth": 10
     },
@@ -123,143 +123,134 @@
       "keyword": "소노벨",
       "from": "천안모텔",
       "volume": 26130,
-      "volumePc": 6930,
-      "volumeMobile": 19200,
+      "volumePc": 7230,
+      "volumeMobile": 18900,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "불당동맛집",
       "from": "천안모텔",
-      "volume": 24990,
-      "volumePc": 3190,
-      "volumeMobile": 21800,
+      "volume": 24790,
+      "volumePc": 3290,
+      "volumeMobile": 21500,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안소노벨",
       "from": "목천",
-      "volume": 21530,
-      "volumePc": 3530,
-      "volumeMobile": 18000,
+      "volume": 21390,
+      "volumePc": 3690,
+      "volumeMobile": 17700,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "신부동맛집",
       "from": "천안모텔",
-      "volume": 20420,
-      "volumePc": 1920,
-      "volumeMobile": 18500,
+      "volume": 20270,
+      "volumePc": 1970,
+      "volumeMobile": 18300,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안상록CC",
       "from": "천안모텔",
-      "volume": 17630,
-      "volumePc": 5530,
-      "volumeMobile": 12100,
+      "volume": 18030,
+      "volumePc": 5830,
+      "volumeMobile": 12200,
       "adComp": "높음",
       "adDepth": 3
     },
     {
       "keyword": "천안터미널",
       "from": "천안술집",
-      "volume": 16210,
-      "volumePc": 1810,
-      "volumeMobile": 14400,
+      "volume": 16160,
+      "volumePc": 1860,
+      "volumeMobile": 14300,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "천안카페",
-      "from": "천안술집",
-      "volume": 14330,
-      "volumePc": 1030,
-      "volumeMobile": 13300,
+      "keyword": "두정동맛집",
+      "from": "천안모텔",
+      "volume": 14010,
+      "volumePc": 2010,
+      "volumeMobile": 12000,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "두정동맛집",
-      "from": "천안모텔",
-      "volume": 14170,
-      "volumePc": 1970,
-      "volumeMobile": 12200,
+      "keyword": "천안카페",
+      "from": "천안술집",
+      "volume": 13840,
+      "volumePc": 1040,
+      "volumeMobile": 12800,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안신부동맛집",
       "from": "천안모텔",
-      "volume": 9400,
-      "volumePc": 900,
-      "volumeMobile": 8500,
+      "volume": 9390,
+      "volumePc": 930,
+      "volumeMobile": 8460,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "마곡미용실",
+      "from": "미용실",
+      "volume": 8660,
+      "volumePc": 1290,
+      "volumeMobile": 7370,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "유량동맛집",
       "from": "천안모텔",
-      "volume": 8650,
-      "volumePc": 560,
-      "volumeMobile": 8090,
+      "volume": 8450,
+      "volumePc": 570,
+      "volumeMobile": 7880,
       "adComp": "높음",
       "adDepth": 7
     },
     {
-      "keyword": "마곡미용실",
-      "from": "미용실",
-      "volume": 8620,
-      "volumePc": 1270,
-      "volumeMobile": 7350,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
       "keyword": "천안캠핑장",
       "from": "천안모텔",
-      "volume": 8180,
-      "volumePc": 1460,
-      "volumeMobile": 6720,
+      "volume": 8310,
+      "volumePc": 1520,
+      "volumeMobile": 6790,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "청당동맛집",
       "from": "천안모텔",
-      "volume": 8030,
-      "volumePc": 1080,
-      "volumeMobile": 6950,
+      "volume": 8010,
+      "volumePc": 1120,
+      "volumeMobile": 6890,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안놀거리",
       "from": "천안모텔",
-      "volume": 7690,
-      "volumePc": 1120,
-      "volumeMobile": 6570,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "천안아파트",
-      "from": "목천",
-      "volume": 7540,
-      "volumePc": 1590,
-      "volumeMobile": 5950,
+      "volume": 7560,
+      "volumePc": 1160,
+      "volumeMobile": 6400,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안터미널맛집",
       "from": "천안모텔",
-      "volume": 7510,
-      "volumePc": 620,
-      "volumeMobile": 6890,
+      "volume": 7520,
+      "volumePc": 640,
+      "volumeMobile": 6880,
       "adComp": "높음",
       "adDepth": 3
     },
@@ -267,17 +258,26 @@
       "keyword": "천안아산역맛집",
       "from": "천안모텔",
       "volume": 7490,
-      "volumePc": 810,
-      "volumeMobile": 6680,
+      "volumePc": 840,
+      "volumeMobile": 6650,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안아파트",
+      "from": "목천",
+      "volume": 7480,
+      "volumePc": 1620,
+      "volumeMobile": 5860,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안두정동맛집",
       "from": "천안모텔",
-      "volume": 7210,
-      "volumePc": 820,
-      "volumeMobile": 6390,
+      "volume": 7200,
+      "volumePc": 850,
+      "volumeMobile": 6350,
       "adComp": "높음",
       "adDepth": 10
     },
@@ -285,89 +285,89 @@
       "keyword": "첨단미용실",
       "from": "미용실",
       "volume": 7160,
-      "volumePc": 1110,
-      "volumeMobile": 6050,
+      "volumePc": 1120,
+      "volumeMobile": 6040,
       "adComp": "중간",
       "adDepth": 6
     },
     {
-      "keyword": "대형키즈카페",
-      "from": "천안술집",
-      "volume": 6810,
-      "volumePc": 460,
-      "volumeMobile": 6350,
+      "keyword": "천안호텔",
+      "from": "목천",
+      "volume": 6820,
+      "volumePc": 1350,
+      "volumeMobile": 5470,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "주변헬스장",
       "from": "미용실",
-      "volume": 6760,
-      "volumePc": 450,
-      "volumeMobile": 6310,
+      "volume": 6660,
+      "volumePc": 460,
+      "volumeMobile": 6200,
       "adComp": "높음",
       "adDepth": 7
     },
     {
-      "keyword": "천안호텔",
-      "from": "목천",
-      "volume": 6700,
-      "volumePc": 1300,
-      "volumeMobile": 5400,
+      "keyword": "대형키즈카페",
+      "from": "천안술집",
+      "volume": 6500,
+      "volumePc": 460,
+      "volumeMobile": 6040,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "무인키즈카페",
+      "from": "천안술집",
+      "volume": 6480,
+      "volumePc": 310,
+      "volumeMobile": 6170,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "봉명동",
       "from": "신방동",
-      "volume": 6510,
-      "volumePc": 1290,
-      "volumeMobile": 5220,
+      "volume": 6470,
+      "volumePc": 1340,
+      "volumeMobile": 5130,
       "adComp": "낮음",
       "adDepth": 0
     },
     {
-      "keyword": "무인키즈카페",
-      "from": "천안술집",
-      "volume": 6470,
-      "volumePc": 300,
-      "volumeMobile": 6170,
+      "keyword": "천안불당동맛집",
+      "from": "천안모텔",
+      "volume": 6240,
+      "volumePc": 830,
+      "volumeMobile": 5410,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "천안불당동맛집",
-      "from": "천안모텔",
-      "volume": 6350,
-      "volumePc": 820,
-      "volumeMobile": 5530,
+      "keyword": "천안아산가볼만한곳",
+      "from": "목천",
+      "volume": 6210,
+      "volumePc": 760,
+      "volumeMobile": 5450,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안대형카페",
       "from": "천안술집",
-      "volume": 6280,
+      "volume": 6020,
       "volumePc": 450,
-      "volumeMobile": 5830,
+      "volumeMobile": 5570,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "천안아산가볼만한곳",
-      "from": "목천",
-      "volume": 6220,
-      "volumePc": 740,
-      "volumeMobile": 5480,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
       "keyword": "여성전용헬스장",
       "from": "미용실",
-      "volume": 6000,
-      "volumePc": 340,
-      "volumeMobile": 5660,
+      "volume": 6020,
+      "volumePc": 350,
+      "volumeMobile": 5670,
       "adComp": "높음",
       "adDepth": 10
     },
@@ -375,53 +375,53 @@
       "keyword": "신부동술집",
       "from": "천안모텔",
       "volume": 5890,
-      "volumePc": 540,
-      "volumeMobile": 5350,
+      "volumePc": 560,
+      "volumeMobile": 5330,
       "adComp": "중간",
       "adDepth": 2
     },
     {
-      "keyword": "천안빵집",
-      "from": "천안술집",
-      "volume": 5830,
-      "volumePc": 530,
-      "volumeMobile": 5300,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
       "keyword": "대흥동",
       "from": "신방동",
-      "volume": 5700,
-      "volumePc": 980,
-      "volumeMobile": 4720,
+      "volume": 5770,
+      "volumePc": 1020,
+      "volumeMobile": 4750,
       "adComp": "낮음",
       "adDepth": 0
     },
     {
+      "keyword": "천안빵집",
+      "from": "천안술집",
+      "volume": 5760,
+      "volumePc": 550,
+      "volumeMobile": 5210,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
       "keyword": "광교미용실",
       "from": "미용실",
-      "volume": 5660,
-      "volumePc": 1050,
-      "volumeMobile": 4610,
+      "volume": 5690,
+      "volumePc": 1060,
+      "volumeMobile": 4630,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안역맛집",
       "from": "천안모텔",
-      "volume": 5620,
-      "volumePc": 540,
-      "volumeMobile": 5080,
+      "volume": 5580,
+      "volumePc": 550,
+      "volumeMobile": 5030,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "불당동",
       "from": "천안",
-      "volume": 5320,
-      "volumePc": 1180,
-      "volumeMobile": 4140,
+      "volume": 5330,
+      "volumePc": 1210,
+      "volumeMobile": 4120,
       "adComp": "낮음",
       "adDepth": 0
     },
@@ -429,269 +429,260 @@
       "keyword": "불당동술집",
       "from": "천안모텔",
       "volume": 5190,
-      "volumePc": 570,
-      "volumeMobile": 4620,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "백석동맛집",
-      "from": "천안모텔",
-      "volume": 5140,
-      "volumePc": 650,
-      "volumeMobile": 4490,
+      "volumePc": 580,
+      "volumeMobile": 4610,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안쌍용동맛집",
       "from": "천안모텔",
-      "volume": 5130,
-      "volumePc": 430,
+      "volume": 5150,
+      "volumePc": 450,
       "volumeMobile": 4700,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "백석동맛집",
+      "from": "천안모텔",
+      "volume": 5070,
+      "volumePc": 660,
+      "volumeMobile": 4410,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "신불당맛집",
       "from": "천안모텔",
-      "volume": 4950,
-      "volumePc": 650,
-      "volumeMobile": 4300,
+      "volume": 4920,
+      "volumePc": 660,
+      "volumeMobile": 4260,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "아산소리이비인후과",
       "from": "미용실",
-      "volume": 4880,
-      "volumePc": 390,
-      "volumeMobile": 4490,
+      "volume": 4920,
+      "volumePc": 400,
+      "volumeMobile": 4520,
       "adComp": "낮음",
       "adDepth": 2
     },
     {
       "keyword": "내근처헬스장",
       "from": "미용실",
-      "volume": 4770,
-      "volumePc": 240,
-      "volumeMobile": 4530,
+      "volume": 4760,
+      "volumePc": 250,
+      "volumeMobile": 4510,
       "adComp": "높음",
       "adDepth": 7
     },
     {
-      "keyword": "천안뷔페",
+      "keyword": "천안한정식",
       "from": "천안모텔",
-      "volume": 4730,
-      "volumePc": 580,
-      "volumeMobile": 4150,
+      "volume": 4680,
+      "volumePc": 520,
+      "volumeMobile": 4160,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "천안한정식",
+      "keyword": "천안뷔페",
       "from": "천안모텔",
-      "volume": 4710,
-      "volumePc": 510,
-      "volumeMobile": 4200,
+      "volume": 4630,
+      "volumePc": 590,
+      "volumeMobile": 4040,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "인천키즈카페",
       "from": "천안술집",
-      "volume": 4660,
-      "volumePc": 320,
-      "volumeMobile": 4340,
+      "volume": 4540,
+      "volumePc": 330,
+      "volumeMobile": 4210,
       "adComp": "높음",
       "adDepth": 10
-    },
-    {
-      "keyword": "일요일이비인후과",
-      "from": "미용실",
-      "volume": 4530,
-      "volumePc": 130,
-      "volumeMobile": 4400,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "천안중앙시장맛집",
-      "from": "천안모텔",
-      "volume": 4450,
-      "volumePc": 360,
-      "volumeMobile": 4090,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "천안키즈카페",
-      "from": "천안술집",
-      "volume": 4330,
-      "volumePc": 250,
-      "volumeMobile": 4080,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "부천키즈카페",
-      "from": "천안술집",
-      "volume": 4280,
-      "volumePc": 260,
-      "volumeMobile": 4020,
-      "adComp": "높음",
-      "adDepth": 3
     },
     {
       "keyword": "천안숙소",
       "from": "목천",
-      "volume": 4250,
-      "volumePc": 850,
-      "volumeMobile": 3400,
+      "volume": 4340,
+      "volumePc": 900,
+      "volumeMobile": 3440,
       "adComp": "높음",
       "adDepth": 10
     },
     {
+      "keyword": "천안중앙시장맛집",
+      "from": "천안모텔",
+      "volume": 4330,
+      "volumePc": 360,
+      "volumeMobile": 3970,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
       "keyword": "모넬로키즈카페",
       "from": "천안술집",
-      "volume": 4230,
+      "volume": 4160,
       "volumePc": 130,
-      "volumeMobile": 4100,
+      "volumeMobile": 4030,
       "adComp": "중간",
       "adDepth": 1
     },
     {
       "keyword": "천안아산맛집",
       "from": "천안모텔",
-      "volume": 4200,
-      "volumePc": 470,
-      "volumeMobile": 3730,
+      "volume": 4150,
+      "volumePc": 490,
+      "volumeMobile": 3660,
       "adComp": "높음",
       "adDepth": 10
+    },
+    {
+      "keyword": "부천키즈카페",
+      "from": "천안술집",
+      "volume": 4150,
+      "volumePc": 260,
+      "volumeMobile": 3890,
+      "adComp": "높음",
+      "adDepth": 3
     },
     {
       "keyword": "쌍용동맛집",
       "from": "천안모텔",
-      "volume": 4150,
-      "volumePc": 580,
-      "volumeMobile": 3570,
+      "volume": 4140,
+      "volumePc": 590,
+      "volumeMobile": 3550,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "천안목천맛집",
-      "from": "천안모텔",
-      "volume": 4030,
-      "volumePc": 310,
-      "volumeMobile": 3720,
+      "keyword": "천안키즈카페",
+      "from": "천안술집",
+      "volume": 4100,
+      "volumePc": 250,
+      "volumeMobile": 3850,
       "adComp": "높음",
       "adDepth": 3
     },
     {
       "keyword": "운암동미용실",
       "from": "미용실",
-      "volume": 4030,
-      "volumePc": 510,
-      "volumeMobile": 3520,
+      "volume": 4010,
+      "volumePc": 500,
+      "volumeMobile": 3510,
       "adComp": "중간",
       "adDepth": 6
     },
     {
-      "keyword": "천안신방동맛집",
+      "keyword": "천안목천맛집",
       "from": "천안모텔",
-      "volume": 3870,
-      "volumePc": 310,
-      "volumeMobile": 3560,
+      "volume": 3900,
+      "volumePc": 320,
+      "volumeMobile": 3580,
       "adComp": "높음",
-      "adDepth": 7
+      "adDepth": 3
     },
     {
       "keyword": "두정동",
       "from": "천안",
-      "volume": 3850,
-      "volumePc": 950,
+      "volume": 3870,
+      "volumePc": 970,
       "volumeMobile": 2900,
       "adComp": "낮음",
       "adDepth": 0
     },
     {
+      "keyword": "천안신방동맛집",
+      "from": "천안모텔",
+      "volume": 3840,
+      "volumePc": 320,
+      "volumeMobile": 3520,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "일요일이비인후과",
+      "from": "미용실",
+      "volume": 3790,
+      "volumePc": 120,
+      "volumeMobile": 3670,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
       "keyword": "문산미용실",
       "from": "미용실",
-      "volume": 3780,
-      "volumePc": 270,
-      "volumeMobile": 3510,
+      "volume": 3770,
+      "volumePc": 280,
+      "volumeMobile": 3490,
       "adComp": "중간",
       "adDepth": 1
     },
     {
       "keyword": "천안방탈출",
       "from": "천안술집",
-      "volume": 3770,
+      "volume": 3670,
       "volumePc": 470,
-      "volumeMobile": 3300,
+      "volumeMobile": 3200,
       "adComp": "중간",
       "adDepth": 6
     },
     {
       "keyword": "신방동맛집",
       "from": "천안모텔",
-      "volume": 3520,
+      "volume": 3480,
       "volumePc": 490,
-      "volumeMobile": 3030,
+      "volumeMobile": 2990,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "신부동",
       "from": "천안",
-      "volume": 3400,
-      "volumePc": 690,
-      "volumeMobile": 2710,
+      "volume": 3450,
+      "volumePc": 700,
+      "volumeMobile": 2750,
       "adComp": "낮음",
       "adDepth": 0
     },
     {
       "keyword": "천안불당동",
       "from": "천안 두정동",
-      "volume": 3310,
-      "volumePc": 760,
-      "volumeMobile": 2550,
+      "volume": 3320,
+      "volumePc": 780,
+      "volumeMobile": 2540,
       "adComp": "높음",
       "adDepth": 7
     },
     {
-      "keyword": "남성미용실",
-      "from": "미용실",
-      "volume": 3270,
-      "volumePc": 150,
-      "volumeMobile": 3120,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
       "keyword": "헬스장일일권",
       "from": "미용실",
-      "volume": 3250,
-      "volumePc": 210,
-      "volumeMobile": 3040,
+      "volume": 3230,
+      "volumePc": 220,
+      "volumeMobile": 3010,
       "adComp": "높음",
       "adDepth": 7
     },
     {
       "keyword": "마곡나루미용실",
       "from": "미용실",
-      "volume": 3190,
-      "volumePc": 650,
-      "volumeMobile": 2540,
+      "volume": 3180,
+      "volumePc": 670,
+      "volumeMobile": 2510,
       "adComp": "중간",
       "adDepth": 5
     },
     {
-      "keyword": "천안백석동맛집",
-      "from": "천안모텔",
-      "volume": 3170,
-      "volumePc": 380,
-      "volumeMobile": 2790,
+      "keyword": "남성미용실",
+      "from": "미용실",
+      "volume": 3180,
+      "volumePc": 150,
+      "volumeMobile": 3030,
       "adComp": "높음",
       "adDepth": 10
     },
@@ -699,61 +690,43 @@
       "keyword": "내주변헬스장",
       "from": "미용실",
       "volume": 3150,
-      "volumePc": 140,
-      "volumeMobile": 3010,
+      "volumePc": 150,
+      "volumeMobile": 3000,
       "adComp": "높음",
       "adDepth": 7
     },
     {
-      "keyword": "천안점심맛집",
+      "keyword": "천안백석동맛집",
       "from": "천안모텔",
       "volume": 3130,
-      "volumePc": 460,
-      "volumeMobile": 2670,
+      "volumePc": 390,
+      "volumeMobile": 2740,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안점심맛집",
+      "from": "천안모텔",
+      "volume": 3090,
+      "volumePc": 470,
+      "volumeMobile": 2620,
       "adComp": "높음",
       "adDepth": 7
     },
     {
       "keyword": "병천",
       "from": "목천",
-      "volume": 3110,
-      "volumePc": 420,
-      "volumeMobile": 2690,
+      "volume": 3050,
+      "volumePc": 440,
+      "volumeMobile": 2610,
       "adComp": "높음",
       "adDepth": 3
-    },
-    {
-      "keyword": "서창동미용실",
-      "from": "미용실",
-      "volume": 3040,
-      "volumePc": 330,
-      "volumeMobile": 2710,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "천안청당동맛집",
-      "from": "천안모텔",
-      "volume": 3010,
-      "volumePc": 330,
-      "volumeMobile": 2680,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
-      "keyword": "천안삼겹살",
-      "from": "천안모텔",
-      "volume": 3010,
-      "volumePc": 210,
-      "volumeMobile": 2800,
-      "adComp": "높음",
-      "adDepth": 7
     },
     {
       "keyword": "천안여행",
       "from": "목천",
-      "volume": 3000,
-      "volumePc": 740,
+      "volume": 3050,
+      "volumePc": 790,
       "volumeMobile": 2260,
       "adComp": "높음",
       "adDepth": 3
@@ -761,35 +734,62 @@
     {
       "keyword": "천안오마카세",
       "from": "천안모텔",
-      "volume": 3000,
-      "volumePc": 500,
-      "volumeMobile": 2500,
+      "volume": 3030,
+      "volumePc": 510,
+      "volumeMobile": 2520,
       "adComp": "낮음",
       "adDepth": 2
     },
     {
+      "keyword": "서창동미용실",
+      "from": "미용실",
+      "volume": 3020,
+      "volumePc": 330,
+      "volumeMobile": 2690,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
       "keyword": "키즈카페대관",
       "from": "천안술집",
-      "volume": 2990,
-      "volumePc": 180,
+      "volume": 3010,
+      "volumePc": 200,
       "volumeMobile": 2810,
       "adComp": "높음",
       "adDepth": 10
     },
     {
+      "keyword": "천안청당동맛집",
+      "from": "천안모텔",
+      "volume": 2980,
+      "volumePc": 350,
+      "volumeMobile": 2630,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안삼겹살",
+      "from": "천안모텔",
+      "volume": 2920,
+      "volumePc": 220,
+      "volumeMobile": 2700,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
       "keyword": "영남대미용실",
       "from": "미용실",
-      "volume": 2970,
+      "volume": 2880,
       "volumePc": 210,
-      "volumeMobile": 2760,
+      "volumeMobile": 2670,
       "adComp": "중간",
       "adDepth": 1
     },
     {
       "keyword": "백석동",
       "from": "신불당",
-      "volume": 2830,
-      "volumePc": 710,
+      "volume": 2860,
+      "volumePc": 740,
       "volumeMobile": 2120,
       "adComp": "낮음",
       "adDepth": 0
@@ -797,9 +797,18 @@
     {
       "keyword": "미용실추천",
       "from": "미용실",
-      "volume": 2810,
+      "volume": 2780,
       "volumePc": 190,
-      "volumeMobile": 2620,
+      "volumeMobile": 2590,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "마곡역미용실",
+      "from": "미용실",
+      "volume": 2780,
+      "volumePc": 740,
+      "volumeMobile": 2040,
       "adComp": "높음",
       "adDepth": 10
     },
@@ -807,35 +816,26 @@
       "keyword": "영통역미용실",
       "from": "미용실",
       "volume": 2770,
-      "volumePc": 640,
-      "volumeMobile": 2130,
+      "volumePc": 650,
+      "volumeMobile": 2120,
       "adComp": "중간",
       "adDepth": 6
     },
     {
-      "keyword": "마곡역미용실",
-      "from": "미용실",
-      "volume": 2770,
-      "volumePc": 730,
-      "volumeMobile": 2040,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
       "keyword": "천안소고기맛집",
       "from": "천안모텔",
-      "volume": 2700,
-      "volumePc": 290,
-      "volumeMobile": 2410,
+      "volume": 2650,
+      "volumePc": 310,
+      "volumeMobile": 2340,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "방이동미용실",
       "from": "미용실",
-      "volume": 2610,
+      "volume": 2600,
       "volumePc": 540,
-      "volumeMobile": 2070,
+      "volumeMobile": 2060,
       "adComp": "중간",
       "adDepth": 8
     },
@@ -843,8 +843,8 @@
       "keyword": "교대역미용실",
       "from": "미용실",
       "volume": 2570,
-      "volumePc": 610,
-      "volumeMobile": 1960,
+      "volumePc": 630,
+      "volumeMobile": 1940,
       "adComp": "중간",
       "adDepth": 7
     },
@@ -852,7 +852,25 @@
       "keyword": "수원이비인후과",
       "from": "미용실",
       "volume": 2540,
-      "volumePc": 280,
+      "volumePc": 290,
+      "volumeMobile": 2250,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안두정동",
+      "from": "천안 두정동",
+      "volume": 2470,
+      "volumePc": 590,
+      "volumeMobile": 1880,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안고기집",
+      "from": "천안모텔",
+      "volume": 2450,
+      "volumePc": 190,
       "volumeMobile": 2260,
       "adComp": "높음",
       "adDepth": 10
@@ -860,47 +878,20 @@
     {
       "keyword": "은행동미용실",
       "from": "미용실",
-      "volume": 2510,
+      "volume": 2450,
       "volumePc": 200,
-      "volumeMobile": 2310,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "천안고기집",
-      "from": "천안모텔",
-      "volume": 2490,
-      "volumePc": 190,
-      "volumeMobile": 2300,
+      "volumeMobile": 2250,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "제니스키즈카페",
       "from": "천안술집",
-      "volume": 2490,
+      "volume": 2440,
       "volumePc": 90,
-      "volumeMobile": 2400,
+      "volumeMobile": 2350,
       "adComp": "낮음",
       "adDepth": 2
-    },
-    {
-      "keyword": "천안두정동",
-      "from": "천안 두정동",
-      "volume": 2460,
-      "volumePc": 570,
-      "volumeMobile": 1890,
-      "adComp": "낮음",
-      "adDepth": 0
-    },
-    {
-      "keyword": "천안파라프라",
-      "from": "천안모텔",
-      "volume": 2390,
-      "volumePc": 170,
-      "volumeMobile": 2220,
-      "adComp": "중간",
-      "adDepth": 1
     },
     {
       "keyword": "천안한정식맛집",
@@ -915,179 +906,161 @@
       "keyword": "두정동고기집",
       "from": "천안모텔",
       "volume": 2380,
-      "volumePc": 350,
-      "volumeMobile": 2030,
+      "volumePc": 360,
+      "volumeMobile": 2020,
       "adComp": "높음",
       "adDepth": 7
-    },
-    {
-      "keyword": "천안소고기",
-      "from": "천안모텔",
-      "volume": 2370,
-      "volumePc": 370,
-      "volumeMobile": 2000,
-      "adComp": "높음",
-      "adDepth": 10
     },
     {
       "keyword": "금호동미용실",
       "from": "미용실",
-      "volume": 2370,
+      "volume": 2350,
       "volumePc": 220,
-      "volumeMobile": 2150,
+      "volumeMobile": 2130,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "천안식당",
+      "keyword": "천안소고기",
       "from": "천안모텔",
-      "volume": 2350,
-      "volumePc": 270,
-      "volumeMobile": 2080,
+      "volume": 2340,
+      "volumePc": 390,
+      "volumeMobile": 1950,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안파라프라",
+      "from": "천안모텔",
+      "volume": 2340,
+      "volumePc": 170,
+      "volumeMobile": 2170,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안신부동",
+      "from": "천안 두정동",
+      "volume": 2340,
+      "volumePc": 480,
+      "volumeMobile": 1860,
       "adComp": "높음",
       "adDepth": 7
     },
     {
-      "keyword": "약수역미용실",
-      "from": "미용실",
+      "keyword": "천안식당",
+      "from": "천안모텔",
       "volume": 2320,
-      "volumePc": 550,
-      "volumeMobile": 1770,
-      "adComp": "낮음",
-      "adDepth": 2
+      "volumePc": 280,
+      "volumeMobile": 2040,
+      "adComp": "높음",
+      "adDepth": 7
     },
     {
       "keyword": "불당동고기집",
       "from": "천안모텔",
       "volume": 2310,
-      "volumePc": 400,
-      "volumeMobile": 1910,
+      "volumePc": 420,
+      "volumeMobile": 1890,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "천안신부동",
-      "from": "천안 두정동",
+      "keyword": "약수역미용실",
+      "from": "미용실",
       "volume": 2310,
-      "volumePc": 460,
-      "volumeMobile": 1850,
-      "adComp": "높음",
-      "adDepth": 7
+      "volumePc": 560,
+      "volumeMobile": 1750,
+      "adComp": "낮음",
+      "adDepth": 2
     },
     {
       "keyword": "천안데이트",
       "from": "천안모텔",
-      "volume": 2290,
+      "volume": 2230,
       "volumePc": 360,
-      "volumeMobile": 1930,
+      "volumeMobile": 1870,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "청송소노벨온천",
       "from": "천안모텔",
-      "volume": 2270,
-      "volumePc": 240,
-      "volumeMobile": 2030,
+      "volume": 2190,
+      "volumePc": 250,
+      "volumeMobile": 1940,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "영통미용실",
+      "from": "미용실",
+      "volume": 2160,
+      "volumePc": 290,
+      "volumeMobile": 1870,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안애견동반식당",
       "from": "천안모텔",
-      "volume": 2200,
-      "volumePc": 140,
-      "volumeMobile": 2060,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "천안아이랑가볼만한곳",
-      "from": "천안술집",
-      "volume": 2170,
-      "volumePc": 200,
-      "volumeMobile": 1970,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
-      "keyword": "영통미용실",
-      "from": "미용실",
-      "volume": 2170,
-      "volumePc": 280,
-      "volumeMobile": 1890,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "어린이키즈카페",
-      "from": "천안술집",
-      "volume": 2120,
-      "volumePc": 60,
-      "volumeMobile": 2060,
+      "volume": 2150,
+      "volumePc": 150,
+      "volumeMobile": 2000,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안셀프사진관",
       "from": "천안술집",
-      "volume": 2110,
+      "volume": 2140,
       "volumePc": 170,
-      "volumeMobile": 1940,
+      "volumeMobile": 1970,
       "adComp": "중간",
       "adDepth": 5
     },
     {
-      "keyword": "천안중국집",
-      "from": "천안모텔",
-      "volume": 2090,
-      "volumePc": 200,
-      "volumeMobile": 1890,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "천안고기맛집",
-      "from": "천안모텔",
-      "volume": 2090,
-      "volumePc": 200,
-      "volumeMobile": 1890,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "당진헬스장",
-      "from": "미용실",
-      "volume": 2080,
-      "volumePc": 480,
-      "volumeMobile": 1600,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
       "keyword": "판교이비인후과",
       "from": "미용실",
-      "volume": 2060,
-      "volumePc": 490,
-      "volumeMobile": 1570,
+      "volume": 2140,
+      "volumePc": 520,
+      "volumeMobile": 1620,
       "adComp": "중간",
       "adDepth": 7
     },
     {
-      "keyword": "천안삼겹살맛집",
-      "from": "천안모텔",
-      "volume": 2040,
-      "volumePc": 210,
-      "volumeMobile": 1830,
+      "keyword": "당진헬스장",
+      "from": "미용실",
+      "volume": 2130,
+      "volumePc": 510,
+      "volumeMobile": 1620,
       "adComp": "높음",
       "adDepth": 7
+    },
+    {
+      "keyword": "천안아이랑가볼만한곳",
+      "from": "천안술집",
+      "volume": 2120,
+      "volumePc": 210,
+      "volumeMobile": 1910,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "어린이키즈카페",
+      "from": "천안술집",
+      "volume": 2060,
+      "volumePc": 60,
+      "volumeMobile": 2000,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "온천장미용실",
       "from": "미용실",
       "volume": 2030,
-      "volumePc": 480,
-      "volumeMobile": 1550,
+      "volumePc": 490,
+      "volumeMobile": 1540,
       "adComp": "낮음",
       "adDepth": 2
     },
@@ -1103,47 +1076,83 @@
     {
       "keyword": "천안상록호텔",
       "from": "목천",
-      "volume": 1990,
-      "volumePc": 640,
-      "volumeMobile": 1350,
+      "volume": 2020,
+      "volumePc": 660,
+      "volumeMobile": 1360,
       "adComp": "중간",
       "adDepth": 8
     },
     {
-      "keyword": "천안실내바다낚시터",
-      "from": "천안술집",
-      "volume": 1990,
-      "volumePc": 30,
-      "volumeMobile": 1960,
-      "adComp": "낮음",
-      "adDepth": 2
+      "keyword": "천안고기맛집",
+      "from": "천안모텔",
+      "volume": 2020,
+      "volumePc": 200,
+      "volumeMobile": 1820,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안중국집",
+      "from": "천안모텔",
+      "volume": 2000,
+      "volumePc": 190,
+      "volumeMobile": 1810,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안삼겹살맛집",
+      "from": "천안모텔",
+      "volume": 1980,
+      "volumePc": 210,
+      "volumeMobile": 1770,
+      "adComp": "높음",
+      "adDepth": 7
     },
     {
       "keyword": "천안근교가볼만한곳",
       "from": "천안술집",
-      "volume": 1980,
-      "volumePc": 210,
-      "volumeMobile": 1770,
+      "volume": 1960,
+      "volumePc": 220,
+      "volumeMobile": 1740,
       "adComp": "중간",
       "adDepth": 5
     },
     {
       "keyword": "은계미용실",
       "from": "미용실",
-      "volume": 1980,
+      "volume": 1960,
       "volumePc": 280,
-      "volumeMobile": 1700,
+      "volumeMobile": 1680,
       "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안실내바다낚시터",
+      "from": "천안술집",
+      "volume": 1940,
+      "volumePc": 30,
+      "volumeMobile": 1910,
+      "adComp": "낮음",
       "adDepth": 2
     },
     {
       "keyword": "천안청수동맛집",
       "from": "천안모텔",
-      "volume": 1910,
+      "volume": 1920,
       "volumePc": 150,
-      "volumeMobile": 1760,
+      "volumeMobile": 1770,
       "adComp": "높음",
       "adDepth": 3
+    },
+    {
+      "keyword": "천안한우",
+      "from": "천안모텔",
+      "volume": 1900,
+      "volumePc": 420,
+      "volumeMobile": 1480,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "천안술집",
@@ -1155,94 +1164,76 @@
       "adDepth": 7
     },
     {
-      "keyword": "천안한우",
+      "keyword": "천안광덕산",
       "from": "천안모텔",
-      "volume": 1890,
-      "volumePc": 410,
-      "volumeMobile": 1480,
+      "volume": 1850,
+      "volumePc": 300,
+      "volumeMobile": 1550,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "야간미용실",
+      "from": "미용실",
+      "volume": 1850,
+      "volumePc": 100,
+      "volumeMobile": 1750,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안짬뽕",
       "from": "천안모텔",
-      "volume": 1880,
+      "volume": 1810,
       "volumePc": 160,
-      "volumeMobile": 1720,
+      "volumeMobile": 1650,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "야간미용실",
+      "keyword": "이비인후과야간진료",
       "from": "미용실",
-      "volume": 1850,
-      "volumePc": 90,
-      "volumeMobile": 1760,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "천안광덕산",
-      "from": "천안모텔",
-      "volume": 1840,
-      "volumePc": 280,
-      "volumeMobile": 1560,
-      "adComp": "중간",
-      "adDepth": 1
-    },
-    {
-      "keyword": "강일동헬스장",
-      "from": "미용실",
-      "volume": 1770,
-      "volumePc": 240,
-      "volumeMobile": 1530,
+      "volume": 1800,
+      "volumePc": 180,
+      "volumeMobile": 1620,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "청당동",
       "from": "신불당",
-      "volume": 1760,
-      "volumePc": 470,
-      "volumeMobile": 1290,
+      "volume": 1770,
+      "volumePc": 490,
+      "volumeMobile": 1280,
       "adComp": "낮음",
       "adDepth": 0
     },
     {
+      "keyword": "강일동헬스장",
+      "from": "미용실",
+      "volume": 1760,
+      "volumePc": 250,
+      "volumeMobile": 1510,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
       "keyword": "천안풀빌라",
       "from": "목천",
-      "volume": 1750,
+      "volume": 1740,
       "volumePc": 250,
-      "volumeMobile": 1500,
+      "volumeMobile": 1490,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안신불당맛집",
       "from": "천안모텔",
-      "volume": 1750,
+      "volume": 1740,
       "volumePc": 190,
-      "volumeMobile": 1560,
+      "volumeMobile": 1550,
       "adComp": "높음",
       "adDepth": 7
-    },
-    {
-      "keyword": "이비인후과야간진료",
-      "from": "미용실",
-      "volume": 1730,
-      "volumePc": 170,
-      "volumeMobile": 1560,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "천안한식맛집",
-      "from": "천안모텔",
-      "volume": 1690,
-      "volumePc": 130,
-      "volumeMobile": 1560,
-      "adComp": "높음",
-      "adDepth": 10
     },
     {
       "keyword": "공릉동미용실",
@@ -1254,91 +1245,91 @@
       "adDepth": 9
     },
     {
-      "keyword": "천안밥집",
-      "from": "천안모텔",
-      "volume": 1670,
-      "volumePc": 80,
-      "volumeMobile": 1590,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
       "keyword": "청수동맛집",
       "from": "천안모텔",
       "volume": 1660,
-      "volumePc": 220,
-      "volumeMobile": 1440,
+      "volumePc": 230,
+      "volumeMobile": 1430,
       "adComp": "높음",
       "adDepth": 7
-    },
-    {
-      "keyword": "천안파스타",
-      "from": "천안모텔",
-      "volume": 1640,
-      "volumePc": 170,
-      "volumeMobile": 1470,
-      "adComp": "높음",
-      "adDepth": 3
     },
     {
       "keyword": "쌍용동",
       "from": "신불당",
       "volume": 1630,
-      "volumePc": 370,
-      "volumeMobile": 1260,
+      "volumePc": 380,
+      "volumeMobile": 1250,
       "adComp": "낮음",
       "adDepth": 0
     },
     {
-      "keyword": "목천",
-      "from": "목천",
-      "volume": 1630,
-      "volumePc": 300,
-      "volumeMobile": 1330,
-      "adComp": "낮음",
-      "adDepth": 0
-    },
-    {
-      "keyword": "천안맛집추천",
+      "keyword": "천안한식맛집",
       "from": "천안모텔",
-      "volume": 1580,
-      "volumePc": 170,
-      "volumeMobile": 1410,
+      "volume": 1630,
+      "volumePc": 120,
+      "volumeMobile": 1510,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "천안소노벨맛집",
-      "from": "천안모텔",
-      "volume": 1560,
-      "volumePc": 160,
-      "volumeMobile": 1400,
-      "adComp": "높음",
-      "adDepth": 7
+      "keyword": "목천",
+      "from": "목천",
+      "volume": 1620,
+      "volumePc": 310,
+      "volumeMobile": 1310,
+      "adComp": "낮음",
+      "adDepth": 0
     },
     {
-      "keyword": "천안피자",
+      "keyword": "천안밥집",
       "from": "천안모텔",
-      "volume": 1560,
-      "volumePc": 190,
-      "volumeMobile": 1370,
+      "volume": 1620,
+      "volumePc": 80,
+      "volumeMobile": 1540,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "아산키즈카페",
-      "from": "천안술집",
+      "keyword": "천안파스타",
+      "from": "천안모텔",
+      "volume": 1610,
+      "volumePc": 180,
+      "volumeMobile": 1430,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안피자",
+      "from": "천안모텔",
+      "volume": 1540,
+      "volumePc": 190,
+      "volumeMobile": 1350,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안소노벨맛집",
+      "from": "천안모텔",
+      "volume": 1530,
+      "volumePc": 170,
+      "volumeMobile": 1360,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안맛집추천",
+      "from": "천안모텔",
       "volume": 1520,
-      "volumePc": 60,
-      "volumeMobile": 1460,
-      "adComp": "중간",
-      "adDepth": 6
+      "volumePc": 170,
+      "volumeMobile": 1350,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "수락산역미용실",
       "from": "미용실",
-      "volume": 1500,
-      "volumePc": 200,
+      "volume": 1510,
+      "volumePc": 210,
       "volumeMobile": 1300,
       "adComp": "중간",
       "adDepth": 5
@@ -1346,45 +1337,72 @@
     {
       "keyword": "쌍촌동미용실",
       "from": "미용실",
-      "volume": 1470,
+      "volume": 1480,
       "volumePc": 290,
-      "volumeMobile": 1180,
+      "volumeMobile": 1190,
       "adComp": "높음",
       "adDepth": 7
     },
     {
-      "keyword": "길음역미용실",
-      "from": "미용실",
-      "volume": 1450,
-      "volumePc": 170,
-      "volumeMobile": 1280,
+      "keyword": "아산키즈카페",
+      "from": "천안술집",
+      "volume": 1470,
+      "volumePc": 60,
+      "volumeMobile": 1410,
       "adComp": "중간",
-      "adDepth": 3
+      "adDepth": 6
     },
     {
       "keyword": "천안룸식당",
       "from": "천안모텔",
-      "volume": 1440,
-      "volumePc": 240,
-      "volumeMobile": 1200,
+      "volume": 1460,
+      "volumePc": 250,
+      "volumeMobile": 1210,
       "adComp": "높음",
       "adDepth": 7
     },
     {
       "keyword": "신방동",
       "from": "신방동",
-      "volume": 1430,
-      "volumePc": 360,
+      "volume": 1440,
+      "volumePc": 370,
       "volumeMobile": 1070,
       "adComp": "낮음",
       "adDepth": 0
     },
     {
+      "keyword": "연세위드이비인후과",
+      "from": "미용실",
+      "volume": 1440,
+      "volumePc": 240,
+      "volumeMobile": 1200,
+      "adComp": "중간",
+      "adDepth": 3
+    },
+    {
+      "keyword": "길음역미용실",
+      "from": "미용실",
+      "volume": 1440,
+      "volumePc": 170,
+      "volumeMobile": 1270,
+      "adComp": "중간",
+      "adDepth": 3
+    },
+    {
       "keyword": "화정헬스장",
       "from": "미용실",
-      "volume": 1430,
-      "volumePc": 430,
-      "volumeMobile": 1000,
+      "volume": 1420,
+      "volumePc": 450,
+      "volumeMobile": 970,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "소아이비인후과",
+      "from": "미용실",
+      "volume": 1410,
+      "volumePc": 70,
+      "volumeMobile": 1340,
       "adComp": "높음",
       "adDepth": 10
     },
@@ -1392,118 +1410,100 @@
       "keyword": "수원정자동미용실",
       "from": "미용실",
       "volume": 1400,
-      "volumePc": 190,
-      "volumeMobile": 1210,
+      "volumePc": 200,
+      "volumeMobile": 1200,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "옥토넛키즈카페",
-      "from": "천안술집",
-      "volume": 1390,
-      "volumePc": 50,
-      "volumeMobile": 1340,
-      "adComp": "중간",
-      "adDepth": 1
-    },
-    {
       "keyword": "천안데이트코스",
       "from": "천안모텔",
-      "volume": 1380,
-      "volumePc": 210,
-      "volumeMobile": 1170,
+      "volume": 1370,
+      "volumePc": 220,
+      "volumeMobile": 1150,
       "adComp": "높음",
       "adDepth": 7
     },
     {
       "keyword": "불당동삼겹살",
       "from": "천안모텔",
-      "volume": 1380,
-      "volumePc": 180,
-      "volumeMobile": 1200,
+      "volume": 1370,
+      "volumePc": 190,
+      "volumeMobile": 1180,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "연세위드이비인후과",
-      "from": "미용실",
-      "volume": 1380,
-      "volumePc": 230,
-      "volumeMobile": 1150,
-      "adComp": "중간",
-      "adDepth": 3
+      "keyword": "소노벨청송조식",
+      "from": "천안모텔",
+      "volume": 1330,
+      "volumePc": 240,
+      "volumeMobile": 1090,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
-      "keyword": "소아이비인후과",
-      "from": "미용실",
-      "volume": 1380,
-      "volumePc": 60,
-      "volumeMobile": 1320,
+      "keyword": "천안모텔",
+      "from": "목천",
+      "volume": 1320,
+      "volumePc": 230,
+      "volumeMobile": 1090,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "옥토넛키즈카페",
+      "from": "천안술집",
+      "volume": 1320,
+      "volumePc": 50,
+      "volumeMobile": 1270,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안오피스텔",
+      "from": "목천",
+      "volume": 1310,
+      "volumePc": 280,
+      "volumeMobile": 1030,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안쌍용도서관",
       "from": "천안모텔",
-      "volume": 1330,
+      "volume": 1310,
       "volumePc": 130,
-      "volumeMobile": 1200,
+      "volumeMobile": 1180,
       "adComp": "낮음",
       "adDepth": 0
     },
     {
-      "keyword": "소노벨청송조식",
+      "keyword": "천안대게",
       "from": "천안모텔",
-      "volume": 1330,
-      "volumePc": 220,
-      "volumeMobile": 1110,
+      "volume": 1300,
+      "volumePc": 210,
+      "volumeMobile": 1090,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 3
     },
     {
       "keyword": "불광역미용실",
       "from": "미용실",
-      "volume": 1320,
+      "volume": 1300,
       "volumePc": 100,
-      "volumeMobile": 1220,
+      "volumeMobile": 1200,
       "adComp": "중간",
       "adDepth": 2
     },
     {
-      "keyword": "천안대게",
-      "from": "천안모텔",
-      "volume": 1310,
-      "volumePc": 200,
-      "volumeMobile": 1110,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
       "keyword": "금오동미용실",
       "from": "미용실",
-      "volume": 1310,
+      "volume": 1300,
       "volumePc": 230,
-      "volumeMobile": 1080,
+      "volumeMobile": 1070,
       "adComp": "높음",
       "adDepth": 3
-    },
-    {
-      "keyword": "천안오피스텔",
-      "from": "목천",
-      "volume": 1300,
-      "volumePc": 260,
-      "volumeMobile": 1040,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "여성헬스장",
-      "from": "미용실",
-      "volume": 1300,
-      "volumePc": 50,
-      "volumeMobile": 1250,
-      "adComp": "높음",
-      "adDepth": 10
     },
     {
       "keyword": "천안가족사진",
@@ -1515,33 +1515,6 @@
       "adDepth": 10
     },
     {
-      "keyword": "검단키즈카페",
-      "from": "천안술집",
-      "volume": 1290,
-      "volumePc": 70,
-      "volumeMobile": 1220,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
-      "keyword": "천안모텔",
-      "from": "목천",
-      "volume": 1280,
-      "volumePc": 210,
-      "volumeMobile": 1070,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "목천맛집",
-      "from": "천안모텔",
-      "volume": 1280,
-      "volumePc": 150,
-      "volumeMobile": 1130,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
       "keyword": "천안다온스튜디오",
       "from": "천안술집",
       "volume": 1280,
@@ -1551,49 +1524,67 @@
       "adDepth": 0
     },
     {
-      "keyword": "천안한우맛집",
-      "from": "천안모텔",
-      "volume": 1260,
-      "volumePc": 190,
-      "volumeMobile": 1070,
+      "keyword": "여성헬스장",
+      "from": "미용실",
+      "volume": 1280,
+      "volumePc": 50,
+      "volumeMobile": 1230,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "서현이비인후과",
+      "from": "미용실",
+      "volume": 1270,
+      "volumePc": 170,
+      "volumeMobile": 1100,
+      "adComp": "중간",
+      "adDepth": 6
+    },
+    {
+      "keyword": "검단키즈카페",
+      "from": "천안술집",
+      "volume": 1250,
+      "volumePc": 70,
+      "volumeMobile": 1180,
       "adComp": "높음",
       "adDepth": 7
     },
     {
       "keyword": "이비인후과병원",
       "from": "미용실",
-      "volume": 1240,
+      "volume": 1250,
       "volumePc": 110,
-      "volumeMobile": 1130,
+      "volumeMobile": 1140,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "신월동헬스장",
+      "from": "미용실",
+      "volume": 1250,
+      "volumePc": 590,
+      "volumeMobile": 660,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "대관키즈카페",
       "from": "천안술집",
-      "volume": 1230,
+      "volume": 1240,
       "volumePc": 50,
-      "volumeMobile": 1180,
+      "volumeMobile": 1190,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "서현이비인후과",
-      "from": "미용실",
-      "volume": 1230,
-      "volumePc": 160,
-      "volumeMobile": 1070,
-      "adComp": "중간",
-      "adDepth": 6
-    },
-    {
-      "keyword": "헬스장가격",
-      "from": "미용실",
+      "keyword": "천안한우맛집",
+      "from": "천안모텔",
       "volume": 1220,
-      "volumePc": 150,
-      "volumeMobile": 1070,
+      "volumePc": 170,
+      "volumeMobile": 1050,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 7
     },
     {
       "keyword": "홍제동미용실",
@@ -1605,13 +1596,22 @@
       "adDepth": 4
     },
     {
-      "keyword": "천안고깃집",
+      "keyword": "목천맛집",
       "from": "천안모텔",
       "volume": 1210,
-      "volumePc": 100,
-      "volumeMobile": 1110,
+      "volumePc": 150,
+      "volumeMobile": 1060,
       "adComp": "높음",
-      "adDepth": 7
+      "adDepth": 3
+    },
+    {
+      "keyword": "헬스장가격",
+      "from": "미용실",
+      "volume": 1210,
+      "volumePc": 140,
+      "volumeMobile": 1070,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "천안쌍용동",
@@ -1623,202 +1623,184 @@
       "adDepth": 0
     },
     {
-      "keyword": "청당동롯데시네마",
-      "from": "천안모텔",
-      "volume": 1200,
-      "volumePc": 110,
-      "volumeMobile": 1090,
-      "adComp": "중간",
-      "adDepth": 2
-    },
-    {
       "keyword": "소노벨리조트",
       "from": "천안모텔",
-      "volume": 1190,
-      "volumePc": 270,
-      "volumeMobile": 920,
+      "volume": 1200,
+      "volumePc": 290,
+      "volumeMobile": 910,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "천안아이와가볼만한곳",
-      "from": "천안술집",
+      "keyword": "천안고깃집",
+      "from": "천안모텔",
       "volume": 1180,
-      "volumePc": 120,
-      "volumeMobile": 1060,
+      "volumePc": 100,
+      "volumeMobile": 1080,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 7
     },
     {
-      "keyword": "신월동헬스장",
-      "from": "미용실",
+      "keyword": "청당동롯데시네마",
+      "from": "천안모텔",
       "volume": 1170,
-      "volumePc": 560,
-      "volumeMobile": 610,
-      "adComp": "높음",
-      "adDepth": 10
+      "volumePc": 110,
+      "volumeMobile": 1060,
+      "adComp": "중간",
+      "adDepth": 2
     },
     {
       "keyword": "신불당",
       "from": "신불당",
       "volume": 1150,
-      "volumePc": 220,
-      "volumeMobile": 930,
+      "volumePc": 230,
+      "volumeMobile": 920,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "천안한식",
-      "from": "천안모텔",
+      "keyword": "교대미용실",
+      "from": "미용실",
       "volume": 1150,
-      "volumePc": 90,
-      "volumeMobile": 1060,
-      "adComp": "높음",
-      "adDepth": 7
+      "volumePc": 250,
+      "volumeMobile": 900,
+      "adComp": "중간",
+      "adDepth": 8
     },
     {
       "keyword": "거여동미용실",
       "from": "미용실",
-      "volume": 1150,
+      "volume": 1140,
       "volumePc": 130,
-      "volumeMobile": 1020,
+      "volumeMobile": 1010,
       "adComp": "중간",
-      "adDepth": 3
-    },
-    {
-      "keyword": "쌍용동카페",
-      "from": "천안술집",
-      "volume": 1130,
-      "volumePc": 60,
-      "volumeMobile": 1070,
-      "adComp": "중간",
-      "adDepth": 6
-    },
-    {
-      "keyword": "천안족발",
-      "from": "천안모텔",
-      "volume": 1120,
-      "volumePc": 90,
-      "volumeMobile": 1030,
-      "adComp": "높음",
       "adDepth": 3
     },
     {
       "keyword": "월곶미용실",
       "from": "미용실",
-      "volume": 1120,
-      "volumePc": 60,
+      "volume": 1130,
+      "volumePc": 70,
       "volumeMobile": 1060,
       "adComp": "중간",
       "adDepth": 1
     },
     {
-      "keyword": "교대미용실",
-      "from": "미용실",
-      "volume": 1120,
-      "volumePc": 240,
-      "volumeMobile": 880,
-      "adComp": "중간",
-      "adDepth": 8
-    },
-    {
-      "keyword": "천안코스요리",
+      "keyword": "천안한식",
       "from": "천안모텔",
-      "volume": 1110,
-      "volumePc": 200,
-      "volumeMobile": 910,
+      "volume": 1120,
+      "volumePc": 100,
+      "volumeMobile": 1020,
       "adComp": "높음",
       "adDepth": 7
     },
     {
-      "keyword": "전대후문미용실",
-      "from": "미용실",
-      "volume": 1110,
-      "volumePc": 90,
-      "volumeMobile": 1020,
-      "adComp": "중간",
-      "adDepth": 5
-    },
-    {
-      "keyword": "서귀포헬스장",
-      "from": "미용실",
-      "volume": 1100,
-      "volumePc": 430,
-      "volumeMobile": 670,
-      "adComp": "높음",
-      "adDepth": 9
-    },
-    {
-      "keyword": "천안스테이크",
-      "from": "천안모텔",
-      "volume": 1080,
-      "volumePc": 120,
-      "volumeMobile": 960,
+      "keyword": "천안아이와가볼만한곳",
+      "from": "천안술집",
+      "volume": 1120,
+      "volumePc": 130,
+      "volumeMobile": 990,
       "adComp": "높음",
       "adDepth": 10
     },
     {
+      "keyword": "전대후문미용실",
+      "from": "미용실",
+      "volume": 1120,
+      "volumePc": 90,
+      "volumeMobile": 1030,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "쌍용동카페",
+      "from": "천안술집",
+      "volume": 1110,
+      "volumePc": 60,
+      "volumeMobile": 1050,
+      "adComp": "중간",
+      "adDepth": 6
+    },
+    {
+      "keyword": "천안코스요리",
+      "from": "천안모텔",
+      "volume": 1100,
+      "volumePc": 200,
+      "volumeMobile": 900,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
       "keyword": "마곡나루역미용실",
       "from": "미용실",
-      "volume": 1080,
-      "volumePc": 190,
-      "volumeMobile": 890,
+      "volume": 1100,
+      "volumePc": 200,
+      "volumeMobile": 900,
       "adComp": "중간",
       "adDepth": 4
     },
     {
+      "keyword": "천안족발",
+      "from": "천안모텔",
+      "volume": 1090,
+      "volumePc": 90,
+      "volumeMobile": 1000,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "서귀포헬스장",
+      "from": "미용실",
+      "volume": 1090,
+      "volumePc": 450,
+      "volumeMobile": 640,
+      "adComp": "높음",
+      "adDepth": 9
+    },
+    {
       "keyword": "중곡동미용실",
       "from": "미용실",
-      "volume": 1080,
-      "volumePc": 150,
+      "volume": 1090,
+      "volumePc": 160,
       "volumeMobile": 930,
       "adComp": "중간",
       "adDepth": 6
     },
     {
-      "keyword": "청당동카페",
-      "from": "천안술집",
-      "volume": 1070,
-      "volumePc": 90,
+      "keyword": "이석증이비인후과",
+      "from": "미용실",
+      "volume": 1090,
+      "volumePc": 110,
       "volumeMobile": 980,
       "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "응암동미용실",
-      "from": "미용실",
-      "volume": 1060,
-      "volumePc": 210,
-      "volumeMobile": 850,
-      "adComp": "중간",
-      "adDepth": 7
+      "adDepth": 10
     },
     {
       "keyword": "시지헬스장",
       "from": "미용실",
-      "volume": 1060,
-      "volumePc": 510,
+      "volume": 1080,
+      "volumePc": 530,
       "volumeMobile": 550,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "불당동식당",
+      "keyword": "천안스테이크",
       "from": "천안모텔",
       "volume": 1050,
-      "volumePc": 160,
-      "volumeMobile": 890,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "이석증이비인후과",
-      "from": "미용실",
-      "volume": 1050,
-      "volumePc": 100,
-      "volumeMobile": 950,
+      "volumePc": 120,
+      "volumeMobile": 930,
       "adComp": "높음",
       "adDepth": 10
+    },
+    {
+      "keyword": "청당동카페",
+      "from": "천안술집",
+      "volume": 1050,
+      "volumePc": 90,
+      "volumeMobile": 960,
+      "adComp": "높음",
+      "adDepth": 3
     },
     {
       "keyword": "천안단체모임",
@@ -1830,49 +1812,67 @@
       "adDepth": 7
     },
     {
+      "keyword": "불당동식당",
+      "from": "천안모텔",
+      "volume": 1040,
+      "volumePc": 170,
+      "volumeMobile": 870,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "응암동미용실",
+      "from": "미용실",
+      "volume": 1040,
+      "volumePc": 200,
+      "volumeMobile": 840,
+      "adComp": "중간",
+      "adDepth": 7
+    },
+    {
+      "keyword": "유아키즈카페",
+      "from": "천안술집",
+      "volume": 1030,
+      "volumePc": 40,
+      "volumeMobile": 990,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "교대역이비인후과",
+      "from": "미용실",
+      "volume": 1030,
+      "volumePc": 310,
+      "volumeMobile": 720,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "헬스장PT",
+      "from": "미용실",
+      "volume": 1030,
+      "volumePc": 120,
+      "volumeMobile": 910,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
       "keyword": "초등학생키즈카페",
       "from": "천안술집",
-      "volume": 1040,
-      "volumePc": 60,
-      "volumeMobile": 980,
+      "volume": 1020,
+      "volumePc": 70,
+      "volumeMobile": 950,
       "adComp": "높음",
       "adDepth": 7
     },
     {
       "keyword": "천안쭈꾸미맛집",
       "from": "천안모텔",
-      "volume": 1030,
+      "volume": 1010,
       "volumePc": 60,
-      "volumeMobile": 970,
+      "volumeMobile": 950,
       "adComp": "높음",
       "adDepth": 3
-    },
-    {
-      "keyword": "천안신상카페",
-      "from": "천안술집",
-      "volume": 1030,
-      "volumePc": 100,
-      "volumeMobile": 930,
-      "adComp": "중간",
-      "adDepth": 2
-    },
-    {
-      "keyword": "유아키즈카페",
-      "from": "천안술집",
-      "volume": 1030,
-      "volumePc": 30,
-      "volumeMobile": 1000,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "헬스장PT",
-      "from": "미용실",
-      "volume": 1030,
-      "volumePc": 110,
-      "volumeMobile": 920,
-      "adComp": "높음",
-      "adDepth": 10
     },
     {
       "keyword": "면목역미용실",
@@ -1884,31 +1884,49 @@
       "adDepth": 2
     },
     {
-      "keyword": "교대역이비인후과",
-      "from": "미용실",
+      "keyword": "천안캠핑",
+      "from": "천안술집",
       "volume": 990,
-      "volumePc": 300,
-      "volumeMobile": 690,
+      "volumePc": 160,
+      "volumeMobile": 830,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안신상카페",
+      "from": "천안술집",
+      "volume": 990,
+      "volumePc": 110,
+      "volumeMobile": 880,
       "adComp": "중간",
-      "adDepth": 5
+      "adDepth": 2
     },
     {
       "keyword": "천안백석동",
       "from": "천안 두정동",
       "volume": 990,
-      "volumePc": 230,
-      "volumeMobile": 760,
+      "volumePc": 240,
+      "volumeMobile": 750,
       "adComp": "높음",
       "adDepth": 7
     },
     {
-      "keyword": "천안캠핑",
-      "from": "천안술집",
+      "keyword": "천안키즈펜션",
+      "from": "천안모텔",
+      "volume": 980,
+      "volumePc": 130,
+      "volumeMobile": 850,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "길음미용실",
+      "from": "미용실",
       "volume": 980,
       "volumePc": 150,
       "volumeMobile": 830,
-      "adComp": "높음",
-      "adDepth": 10
+      "adComp": "중간",
+      "adDepth": 3
     },
     {
       "keyword": "커트잘하는미용실",
@@ -1923,43 +1941,16 @@
       "keyword": "헬리오시티미용실",
       "from": "미용실",
       "volume": 970,
-      "volumePc": 180,
-      "volumeMobile": 790,
+      "volumePc": 190,
+      "volumeMobile": 780,
       "adComp": "낮음",
       "adDepth": 2
     },
     {
-      "keyword": "길음미용실",
-      "from": "미용실",
-      "volume": 970,
-      "volumePc": 160,
-      "volumeMobile": 810,
-      "adComp": "중간",
-      "adDepth": 3
-    },
-    {
-      "keyword": "천안키즈펜션",
-      "from": "천안모텔",
-      "volume": 960,
-      "volumePc": 120,
-      "volumeMobile": 840,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "천안돌잔치",
-      "from": "천안모텔",
-      "volume": 950,
-      "volumePc": 110,
-      "volumeMobile": 840,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
       "keyword": "천안공방",
       "from": "천안술집",
-      "volume": 950,
-      "volumePc": 180,
+      "volume": 960,
+      "volumePc": 190,
       "volumeMobile": 770,
       "adComp": "높음",
       "adDepth": 10
@@ -1974,28 +1965,28 @@
       "adDepth": 3
     },
     {
-      "keyword": "천안아산역근처맛집",
-      "from": "천안모텔",
-      "volume": 900,
-      "volumePc": 110,
-      "volumeMobile": 790,
-      "adComp": "중간",
-      "adDepth": 6
-    },
-    {
-      "keyword": "천안봉명동맛집",
-      "from": "천안모텔",
-      "volume": 900,
-      "volumePc": 90,
-      "volumeMobile": 810,
+      "keyword": "두정동여권사진",
+      "from": "천안술집",
+      "volume": 940,
+      "volumePc": 10,
+      "volumeMobile": 930,
       "adComp": "높음",
       "adDepth": 3
     },
     {
+      "keyword": "천안아산역근처맛집",
+      "from": "천안모텔",
+      "volume": 900,
+      "volumePc": 120,
+      "volumeMobile": 780,
+      "adComp": "중간",
+      "adDepth": 6
+    },
+    {
       "keyword": "불당동점심맛집",
       "from": "천안모텔",
-      "volume": 890,
-      "volumePc": 160,
+      "volume": 900,
+      "volumePc": 170,
       "volumeMobile": 730,
       "adComp": "높음",
       "adDepth": 3
@@ -2003,92 +1994,101 @@
     {
       "keyword": "천안도자기공방",
       "from": "천안술집",
-      "volume": 890,
-      "volumePc": 50,
+      "volume": 900,
+      "volumePc": 60,
       "volumeMobile": 840,
       "adComp": "중간",
       "adDepth": 2
     },
     {
-      "keyword": "방이역미용실",
-      "from": "미용실",
-      "volume": 880,
-      "volumePc": 110,
-      "volumeMobile": 770,
-      "adComp": "중간",
-      "adDepth": 4
-    },
-    {
       "keyword": "천안청당동",
       "from": "천안 쌍용동",
-      "volume": 880,
+      "volume": 900,
       "volumePc": 230,
-      "volumeMobile": 650,
+      "volumeMobile": 670,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안봉명동맛집",
+      "from": "천안모텔",
+      "volume": 890,
+      "volumePc": 90,
+      "volumeMobile": 800,
       "adComp": "높음",
       "adDepth": 3
     },
     {
       "keyword": "충남천안날씨",
       "from": "천안모텔",
-      "volume": 870,
+      "volume": 880,
       "volumePc": 20,
-      "volumeMobile": 850,
+      "volumeMobile": 860,
       "adComp": "낮음",
       "adDepth": 0
     },
     {
-      "keyword": "천안족발맛집",
-      "from": "천안모텔",
-      "volume": 870,
-      "volumePc": 90,
-      "volumeMobile": 780,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "두정동여권사진",
-      "from": "천안술집",
-      "volume": 870,
-      "volumePc": 10,
-      "volumeMobile": 860,
-      "adComp": "높음",
-      "adDepth": 3
+      "keyword": "방이역미용실",
+      "from": "미용실",
+      "volume": 880,
+      "volumePc": 120,
+      "volumeMobile": 760,
+      "adComp": "중간",
+      "adDepth": 4
     },
     {
       "keyword": "영도헬스장",
       "from": "미용실",
-      "volume": 860,
-      "volumePc": 250,
+      "volume": 870,
+      "volumePc": 260,
       "volumeMobile": 610,
       "adComp": "중간",
       "adDepth": 7
     },
     {
-      "keyword": "천안풍세맛집",
+      "keyword": "천안돌잔치",
       "from": "천안모텔",
       "volume": 850,
-      "volumePc": 60,
-      "volumeMobile": 790,
+      "volumePc": 110,
+      "volumeMobile": 740,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "비염이비인후과",
+      "from": "미용실",
+      "volume": 850,
+      "volumePc": 90,
+      "volumeMobile": 760,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안족발맛집",
+      "from": "천안모텔",
+      "volume": 840,
+      "volumePc": 90,
+      "volumeMobile": 750,
       "adComp": "높음",
       "adDepth": 3
     },
     {
       "keyword": "옥정키즈카페",
       "from": "천안술집",
-      "volume": 850,
+      "volume": 840,
       "volumePc": 20,
-      "volumeMobile": 830,
+      "volumeMobile": 820,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "체험형키즈카페",
-      "from": "천안술집",
-      "volume": 850,
-      "volumePc": 60,
-      "volumeMobile": 790,
+      "keyword": "수유이비인후과",
+      "from": "미용실",
+      "volume": 840,
+      "volumePc": 90,
+      "volumeMobile": 750,
       "adComp": "높음",
-      "adDepth": 7
+      "adDepth": 3
     },
     {
       "keyword": "천안레스토랑",
@@ -2100,40 +2100,22 @@
       "adDepth": 10
     },
     {
-      "keyword": "수유이비인후과",
-      "from": "미용실",
+      "keyword": "천안풍세맛집",
+      "from": "천안모텔",
       "volume": 830,
-      "volumePc": 80,
-      "volumeMobile": 750,
+      "volumePc": 60,
+      "volumeMobile": 770,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "광덕산맛집",
-      "from": "천안모텔",
-      "volume": 820,
-      "volumePc": 80,
-      "volumeMobile": 740,
-      "adComp": "낮음",
-      "adDepth": 0
-    },
-    {
-      "keyword": "비염이비인후과",
-      "from": "미용실",
-      "volume": 820,
-      "volumePc": 90,
-      "volumeMobile": 730,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "장현동미용실",
-      "from": "미용실",
+      "keyword": "체험형키즈카페",
+      "from": "천안술집",
       "volume": 820,
       "volumePc": 60,
       "volumeMobile": 760,
-      "adComp": "중간",
-      "adDepth": 1
+      "adComp": "높음",
+      "adDepth": 7
     },
     {
       "keyword": "마두역미용실",
@@ -2154,58 +2136,76 @@
       "adDepth": 3
     },
     {
-      "keyword": "북가좌동미용실",
+      "keyword": "장현동미용실",
       "from": "미용실",
       "volume": 810,
-      "volumePc": 180,
-      "volumeMobile": 630,
+      "volumePc": 60,
+      "volumeMobile": 750,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "광덕산맛집",
+      "from": "천안모텔",
+      "volume": 800,
+      "volumePc": 80,
+      "volumeMobile": 720,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "금호동헬스장",
+      "from": "미용실",
+      "volume": 800,
+      "volumePc": 290,
+      "volumeMobile": 510,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "북가좌동미용실",
+      "from": "미용실",
+      "volume": 790,
+      "volumePc": 170,
+      "volumeMobile": 620,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "세곡동미용실",
+      "from": "미용실",
+      "volume": 790,
+      "volumePc": 80,
+      "volumeMobile": 710,
+      "adComp": "중간",
+      "adDepth": 4
+    },
+    {
+      "keyword": "남부터미널미용실",
+      "from": "미용실",
+      "volume": 790,
+      "volumePc": 120,
+      "volumeMobile": 670,
       "adComp": "중간",
       "adDepth": 2
     },
     {
       "keyword": "천안방탈출카페",
       "from": "천안술집",
-      "volume": 800,
+      "volume": 770,
       "volumePc": 70,
-      "volumeMobile": 730,
+      "volumeMobile": 700,
       "adComp": "중간",
       "adDepth": 4
     },
     {
-      "keyword": "세곡동미용실",
-      "from": "미용실",
-      "volume": 800,
-      "volumePc": 80,
-      "volumeMobile": 720,
-      "adComp": "중간",
-      "adDepth": 4
-    },
-    {
-      "keyword": "금호동헬스장",
-      "from": "미용실",
-      "volume": 800,
-      "volumePc": 280,
-      "volumeMobile": 520,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "천안브런치맛집",
-      "from": "천안모텔",
-      "volume": 780,
-      "volumePc": 40,
-      "volumeMobile": 740,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "남부터미널미용실",
-      "from": "미용실",
-      "volume": 780,
-      "volumePc": 120,
-      "volumeMobile": 660,
-      "adComp": "중간",
-      "adDepth": 2
+      "keyword": "안서동",
+      "from": "신방동",
+      "volume": 760,
+      "volumePc": 150,
+      "volumeMobile": 610,
+      "adComp": "낮음",
+      "adDepth": 0
     },
     {
       "keyword": "천안호텔추천",
@@ -2217,13 +2217,31 @@
       "adDepth": 10
     },
     {
-      "keyword": "천안점심",
+      "keyword": "천안상견례",
       "from": "천안모텔",
       "volume": 760,
-      "volumePc": 150,
-      "volumeMobile": 610,
+      "volumePc": 170,
+      "volumeMobile": 590,
+      "adComp": "중간",
+      "adDepth": 8
+    },
+    {
+      "keyword": "천안브런치맛집",
+      "from": "천안모텔",
+      "volume": 760,
+      "volumePc": 50,
+      "volumeMobile": 710,
       "adComp": "높음",
       "adDepth": 3
+    },
+    {
+      "keyword": "정자동이비인후과",
+      "from": "미용실",
+      "volume": 760,
+      "volumePc": 120,
+      "volumeMobile": 640,
+      "adComp": "중간",
+      "adDepth": 7
     },
     {
       "keyword": "청수동",
@@ -2235,40 +2253,31 @@
       "adDepth": 0
     },
     {
-      "keyword": "안서동",
-      "from": "신방동",
-      "volume": 750,
-      "volumePc": 140,
-      "volumeMobile": 610,
-      "adComp": "낮음",
-      "adDepth": 0
-    },
-    {
-      "keyword": "천안상견례",
+      "keyword": "천안점심",
       "from": "천안모텔",
       "volume": 750,
-      "volumePc": 170,
-      "volumeMobile": 580,
-      "adComp": "중간",
-      "adDepth": 8
-    },
-    {
-      "keyword": "천안근교드라이브",
-      "from": "천안술집",
-      "volume": 750,
-      "volumePc": 80,
-      "volumeMobile": 670,
-      "adComp": "중간",
-      "adDepth": 1
+      "volumePc": 150,
+      "volumeMobile": 600,
+      "adComp": "높음",
+      "adDepth": 3
     },
     {
       "keyword": "유량동",
       "from": "신방동",
       "volume": 740,
-      "volumePc": 130,
-      "volumeMobile": 610,
+      "volumePc": 140,
+      "volumeMobile": 600,
       "adComp": "낮음",
       "adDepth": 0
+    },
+    {
+      "keyword": "남천동헬스장",
+      "from": "미용실",
+      "volume": 740,
+      "volumePc": 420,
+      "volumeMobile": 320,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "이비인후과진료",
@@ -2280,53 +2289,53 @@
       "adDepth": 3
     },
     {
-      "keyword": "정자동이비인후과",
-      "from": "미용실",
-      "volume": 740,
-      "volumePc": 120,
-      "volumeMobile": 620,
-      "adComp": "중간",
-      "adDepth": 7
-    },
-    {
-      "keyword": "천안신방동",
-      "from": "천안 쌍용동",
-      "volume": 740,
-      "volumePc": 200,
-      "volumeMobile": 540,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "천안바베큐",
-      "from": "천안술집",
-      "volume": 730,
-      "volumePc": 120,
-      "volumeMobile": 610,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
       "keyword": "천안아산숙소",
       "from": "목천",
-      "volume": 720,
-      "volumePc": 100,
+      "volume": 730,
+      "volumePc": 110,
       "volumeMobile": 620,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "남천동헬스장",
-      "from": "미용실",
-      "volume": 720,
-      "volumePc": 400,
-      "volumeMobile": 320,
       "adComp": "높음",
       "adDepth": 10
     },
     {
       "keyword": "천안카라반",
       "from": "천안술집",
+      "volume": 730,
+      "volumePc": 90,
+      "volumeMobile": 640,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안신방동",
+      "from": "천안 쌍용동",
+      "volume": 730,
+      "volumePc": 210,
+      "volumeMobile": 520,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안바베큐",
+      "from": "천안술집",
+      "volume": 720,
+      "volumePc": 120,
+      "volumeMobile": 600,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안근교드라이브",
+      "from": "천안술집",
+      "volume": 720,
+      "volumePc": 80,
+      "volumeMobile": 640,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "이비인후과의원",
+      "from": "미용실",
       "volume": 710,
       "volumePc": 80,
       "volumeMobile": 630,
@@ -2334,13 +2343,22 @@
       "adDepth": 10
     },
     {
-      "keyword": "이비인후과의원",
+      "keyword": "이비인후과명의",
       "from": "미용실",
-      "volume": 700,
+      "volume": 710,
       "volumePc": 80,
-      "volumeMobile": 620,
+      "volumeMobile": 630,
       "adComp": "높음",
       "adDepth": 10
+    },
+    {
+      "keyword": "천안목천",
+      "from": "천안 유량동",
+      "volume": 700,
+      "volumePc": 170,
+      "volumeMobile": 530,
+      "adComp": "높음",
+      "adDepth": 3
     },
     {
       "keyword": "문산헬스장",
@@ -2352,24 +2370,6 @@
       "adDepth": 2
     },
     {
-      "keyword": "이비인후과명의",
-      "from": "미용실",
-      "volume": 690,
-      "volumePc": 80,
-      "volumeMobile": 610,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "천안목천",
-      "from": "천안 유량동",
-      "volume": 690,
-      "volumePc": 160,
-      "volumeMobile": 530,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
       "keyword": "대흥동미용실",
       "from": "미용실",
       "volume": 680,
@@ -2379,29 +2379,11 @@
       "adDepth": 3
     },
     {
-      "keyword": "드로잉키즈카페",
-      "from": "천안술집",
-      "volume": 670,
-      "volumePc": 40,
-      "volumeMobile": 630,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "원당헬스장",
+      "keyword": "운남동헬스장",
       "from": "미용실",
-      "volume": 670,
-      "volumePc": 270,
-      "volumeMobile": 400,
-      "adComp": "중간",
-      "adDepth": 5
-    },
-    {
-      "keyword": "키즈카페추천",
-      "from": "천안술집",
       "volume": 660,
-      "volumePc": 30,
-      "volumeMobile": 630,
+      "volumePc": 360,
+      "volumeMobile": 300,
       "adComp": "높음",
       "adDepth": 10
     },
@@ -2409,64 +2391,82 @@
       "keyword": "천안숙소추천",
       "from": "목천",
       "volume": 650,
-      "volumePc": 90,
-      "volumeMobile": 560,
+      "volumePc": 100,
+      "volumeMobile": 550,
       "adComp": "높음",
       "adDepth": 7
     },
     {
-      "keyword": "천안아구찜맛집",
-      "from": "천안모텔",
+      "keyword": "드로잉키즈카페",
+      "from": "천안술집",
       "volume": 650,
       "volumePc": 40,
       "volumeMobile": 610,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "원당헬스장",
+      "from": "미용실",
+      "volume": 650,
+      "volumePc": 270,
+      "volumeMobile": 380,
       "adComp": "중간",
-      "adDepth": 6
+      "adDepth": 5
     },
     {
-      "keyword": "운남동헬스장",
-      "from": "미용실",
-      "volume": 650,
-      "volumePc": 350,
-      "volumeMobile": 300,
+      "keyword": "키즈카페추천",
+      "from": "천안술집",
+      "volume": 640,
+      "volumePc": 30,
+      "volumeMobile": 610,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "신창동헬스장",
-      "from": "미용실",
-      "volume": 650,
-      "volumePc": 290,
-      "volumeMobile": 360,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "천안아침식사",
-      "from": "천안모텔",
-      "volume": 640,
-      "volumePc": 40,
-      "volumeMobile": 600,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "두정동밥집",
-      "from": "천안모텔",
-      "volume": 640,
-      "volumePc": 60,
-      "volumeMobile": 580,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "두정동부대찌개",
+      "keyword": "천안아구찜맛집",
       "from": "천안모텔",
       "volume": 630,
       "volumePc": 40,
       "volumeMobile": 590,
       "adComp": "중간",
+      "adDepth": 6
+    },
+    {
+      "keyword": "두정동밥집",
+      "from": "천안모텔",
+      "volume": 630,
+      "volumePc": 60,
+      "volumeMobile": 570,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "신창동헬스장",
+      "from": "미용실",
+      "volume": 630,
+      "volumePc": 290,
+      "volumeMobile": 340,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "두정동부대찌개",
+      "from": "천안모텔",
+      "volume": 620,
+      "volumePc": 50,
+      "volumeMobile": 570,
+      "adComp": "중간",
       "adDepth": 2
+    },
+    {
+      "keyword": "천안아침식사",
+      "from": "천안모텔",
+      "volume": 620,
+      "volumePc": 40,
+      "volumeMobile": 580,
+      "adComp": "높음",
+      "adDepth": 3
     },
     {
       "keyword": "변산소노벨조식",
@@ -2475,6 +2475,15 @@
       "volumePc": 60,
       "volumeMobile": 560,
       "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안셀프스튜디오",
+      "from": "천안술집",
+      "volume": 620,
+      "volumePc": 60,
+      "volumeMobile": 560,
+      "adComp": "중간",
       "adDepth": 7
     },
     {
@@ -2487,15 +2496,6 @@
       "adDepth": 3
     },
     {
-      "keyword": "천안셀프스튜디오",
-      "from": "천안술집",
-      "volume": 610,
-      "volumePc": 60,
-      "volumeMobile": 550,
-      "adComp": "중간",
-      "adDepth": 7
-    },
-    {
       "keyword": "수성구헬스장",
       "from": "미용실",
       "volume": 610,
@@ -2503,15 +2503,6 @@
       "volumeMobile": 340,
       "adComp": "높음",
       "adDepth": 10
-    },
-    {
-      "keyword": "불당동스테이크",
-      "from": "천안모텔",
-      "volume": 600,
-      "volumePc": 30,
-      "volumeMobile": 570,
-      "adComp": "높음",
-      "adDepth": 3
     },
     {
       "keyword": "천안저녁맛집",
@@ -2523,20 +2514,11 @@
       "adDepth": 7
     },
     {
-      "keyword": "천안롤러장",
-      "from": "천안술집",
-      "volume": 600,
-      "volumePc": 20,
-      "volumeMobile": 580,
-      "adComp": "중간",
-      "adDepth": 1
-    },
-    {
       "keyword": "키즈카페창업",
       "from": "천안술집",
-      "volume": 590,
+      "volume": 600,
       "volumePc": 140,
-      "volumeMobile": 450,
+      "volumeMobile": 460,
       "adComp": "높음",
       "adDepth": 3
     },
@@ -2550,15 +2532,6 @@
       "adDepth": 10
     },
     {
-      "keyword": "천안두부맛집",
-      "from": "천안모텔",
-      "volume": 580,
-      "volumePc": 40,
-      "volumeMobile": 540,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
       "keyword": "천안먹거리",
       "from": "천안모텔",
       "volume": 580,
@@ -2566,6 +2539,15 @@
       "volumeMobile": 530,
       "adComp": "높음",
       "adDepth": 7
+    },
+    {
+      "keyword": "덕정헬스장",
+      "from": "미용실",
+      "volume": 580,
+      "volumePc": 70,
+      "volumeMobile": 510,
+      "adComp": "높음",
+      "adDepth": 3
     },
     {
       "keyword": "광덕",
@@ -2586,25 +2568,34 @@
       "adDepth": 7
     },
     {
-      "keyword": "가평헬스장",
-      "from": "미용실",
+      "keyword": "불당동오마카세",
+      "from": "천안모텔",
       "volume": 570,
-      "volumePc": 120,
-      "volumeMobile": 450,
+      "volumePc": 100,
+      "volumeMobile": 470,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "덕정헬스장",
-      "from": "미용실",
+      "keyword": "천안롤러장",
+      "from": "천안술집",
       "volume": 570,
-      "volumePc": 70,
-      "volumeMobile": 500,
-      "adComp": "높음",
-      "adDepth": 3
+      "volumePc": 20,
+      "volumeMobile": 550,
+      "adComp": "중간",
+      "adDepth": 1
     },
     {
-      "keyword": "두정동한우",
+      "keyword": "저렴한미용실",
+      "from": "미용실",
+      "volume": 570,
+      "volumePc": 30,
+      "volumeMobile": 540,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안두부맛집",
       "from": "천안모텔",
       "volume": 560,
       "volumePc": 40,
@@ -2613,37 +2604,46 @@
       "adDepth": 3
     },
     {
-      "keyword": "저렴한미용실",
-      "from": "미용실",
-      "volume": 560,
-      "volumePc": 30,
-      "volumeMobile": 530,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "천안한우오마카세",
+      "keyword": "두정동한우",
       "from": "천안모텔",
       "volume": 550,
-      "volumePc": 80,
-      "volumeMobile": 470,
-      "adComp": "중간",
-      "adDepth": 6
-    },
-    {
-      "keyword": "불당동오마카세",
-      "from": "천안모텔",
-      "volume": 550,
-      "volumePc": 90,
-      "volumeMobile": 460,
+      "volumePc": 40,
+      "volumeMobile": 510,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "천안고기무한리필",
+      "keyword": "가평헬스장",
+      "from": "미용실",
+      "volume": 550,
+      "volumePc": 120,
+      "volumeMobile": 430,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안한우오마카세",
       "from": "천안모텔",
       "volume": 540,
-      "volumePc": 40,
+      "volumePc": 80,
+      "volumeMobile": 460,
+      "adComp": "중간",
+      "adDepth": 6
+    },
+    {
+      "keyword": "천안아산호텔",
+      "from": "목천",
+      "volume": 530,
+      "volumePc": 90,
+      "volumeMobile": 440,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "불당동스테이크",
+      "from": "천안모텔",
+      "volume": 530,
+      "volumePc": 30,
       "volumeMobile": 500,
       "adComp": "높음",
       "adDepth": 3
@@ -2651,38 +2651,47 @@
     {
       "keyword": "가성비미용실",
       "from": "미용실",
-      "volume": 540,
+      "volume": 530,
       "volumePc": 30,
-      "volumeMobile": 510,
+      "volumeMobile": 500,
       "adComp": "높음",
       "adDepth": 7
     },
     {
+      "keyword": "천안신불당",
+      "from": "천안 두정동",
+      "volume": 530,
+      "volumePc": 120,
+      "volumeMobile": 410,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안고기무한리필",
+      "from": "천안모텔",
+      "volume": 520,
+      "volumePc": 40,
+      "volumeMobile": 480,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
       "keyword": "천안고기",
       "from": "천안모텔",
-      "volume": 530,
+      "volume": 520,
       "volumePc": 50,
-      "volumeMobile": 480,
+      "volumeMobile": 470,
       "adComp": "높음",
       "adDepth": 3
     },
     {
       "keyword": "천안상록리조트맛집",
       "from": "천안모텔",
-      "volume": 530,
+      "volume": 520,
       "volumePc": 60,
-      "volumeMobile": 470,
+      "volumeMobile": 460,
       "adComp": "중간",
       "adDepth": 2
-    },
-    {
-      "keyword": "천안아산호텔",
-      "from": "목천",
-      "volume": 520,
-      "volumePc": 80,
-      "volumeMobile": 440,
-      "adComp": "높음",
-      "adDepth": 10
     },
     {
       "keyword": "천안스튜디오",
@@ -2694,49 +2703,49 @@
       "adDepth": 10
     },
     {
+      "keyword": "천안숙박",
+      "from": "목천",
+      "volume": 510,
+      "volumePc": 130,
+      "volumeMobile": 380,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안문화센터",
+      "from": "천안술집",
+      "volume": 510,
+      "volumePc": 70,
+      "volumeMobile": 440,
+      "adComp": "중간",
+      "adDepth": 6
+    },
+    {
       "keyword": "수원대형키즈카페",
       "from": "천안술집",
-      "volume": 520,
-      "volumePc": 40,
-      "volumeMobile": 480,
+      "volume": 510,
+      "volumePc": 50,
+      "volumeMobile": 460,
       "adComp": "중간",
       "adDepth": 5
     },
     {
       "keyword": "기장헬스장",
       "from": "미용실",
-      "volume": 520,
+      "volume": 510,
       "volumePc": 80,
-      "volumeMobile": 440,
+      "volumeMobile": 430,
       "adComp": "높음",
       "adDepth": 7
-    },
-    {
-      "keyword": "천안신불당",
-      "from": "천안 두정동",
-      "volume": 520,
-      "volumePc": 110,
-      "volumeMobile": 410,
-      "adComp": "높음",
-      "adDepth": 3
     },
     {
       "keyword": "천안이색데이트",
       "from": "천안모텔",
-      "volume": 510,
+      "volume": 500,
       "volumePc": 70,
-      "volumeMobile": 440,
+      "volumeMobile": 430,
       "adComp": "중간",
       "adDepth": 7
-    },
-    {
-      "keyword": "천안숙박",
-      "from": "목천",
-      "volume": 500,
-      "volumePc": 120,
-      "volumeMobile": 380,
-      "adComp": "높음",
-      "adDepth": 10
     },
     {
       "keyword": "소노벨청송스위트",
@@ -2748,15 +2757,6 @@
       "adDepth": 10
     },
     {
-      "keyword": "천안문화센터",
-      "from": "천안술집",
-      "volume": 500,
-      "volumePc": 70,
-      "volumeMobile": 430,
-      "adComp": "중간",
-      "adDepth": 6
-    },
-    {
       "keyword": "수영역헬스장",
       "from": "미용실",
       "volume": 500,
@@ -2764,24 +2764,6 @@
       "volumeMobile": 340,
       "adComp": "중간",
       "adDepth": 8
-    },
-    {
-      "keyword": "진영읍미용실",
-      "from": "미용실",
-      "volume": 500,
-      "volumePc": 50,
-      "volumeMobile": 450,
-      "adComp": "중간",
-      "adDepth": 1
-    },
-    {
-      "keyword": "천안실내데이트",
-      "from": "목천",
-      "volume": 490,
-      "volumePc": 40,
-      "volumeMobile": 450,
-      "adComp": "높음",
-      "adDepth": 7
     },
     {
       "keyword": "천안데이트맛집",
@@ -2793,13 +2775,13 @@
       "adDepth": 3
     },
     {
-      "keyword": "신불당이자카야",
-      "from": "천안모텔",
+      "keyword": "진영읍미용실",
+      "from": "미용실",
       "volume": 490,
       "volumePc": 50,
       "volumeMobile": 440,
       "adComp": "중간",
-      "adDepth": 2
+      "adDepth": 1
     },
     {
       "keyword": "범어동헬스장",
@@ -2809,6 +2791,42 @@
       "volumeMobile": 340,
       "adComp": "높음",
       "adDepth": 9
+    },
+    {
+      "keyword": "신불당이자카야",
+      "from": "천안모텔",
+      "volume": 480,
+      "volumePc": 50,
+      "volumeMobile": 430,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안봉명동",
+      "from": "천안 유량동",
+      "volume": 480,
+      "volumePc": 100,
+      "volumeMobile": 380,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안실내데이트",
+      "from": "목천",
+      "volume": 470,
+      "volumePc": 40,
+      "volumeMobile": 430,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "이비인후과추천",
+      "from": "미용실",
+      "volume": 470,
+      "volumePc": 50,
+      "volumeMobile": 420,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "중곡역미용실",
@@ -2829,29 +2847,29 @@
       "adDepth": 3
     },
     {
-      "keyword": "천안봉명동",
-      "from": "천안 유량동",
-      "volume": 470,
-      "volumePc": 100,
-      "volumeMobile": 370,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
       "keyword": "천안가족외식",
       "from": "천안모텔",
-      "volume": 450,
-      "volumePc": 50,
+      "volume": 460,
+      "volumePc": 60,
       "volumeMobile": 400,
       "adComp": "높음",
       "adDepth": 10
     },
     {
+      "keyword": "천안체험",
+      "from": "천안술집",
+      "volume": 450,
+      "volumePc": 70,
+      "volumeMobile": 380,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
       "keyword": "보정동헬스장",
       "from": "미용실",
       "volume": 450,
-      "volumePc": 120,
-      "volumeMobile": 330,
+      "volumePc": 130,
+      "volumeMobile": 320,
       "adComp": "높음",
       "adDepth": 10
     },
@@ -2859,82 +2877,73 @@
       "keyword": "구갈동미용실",
       "from": "미용실",
       "volume": 450,
-      "volumePc": 60,
-      "volumeMobile": 390,
+      "volumePc": 70,
+      "volumeMobile": 380,
       "adComp": "중간",
       "adDepth": 1
     },
     {
-      "keyword": "이비인후과추천",
-      "from": "미용실",
-      "volume": 450,
-      "volumePc": 40,
-      "volumeMobile": 410,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "천안체험",
-      "from": "천안술집",
-      "volume": 440,
-      "volumePc": 60,
-      "volumeMobile": 380,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
-      "keyword": "칠곡3지구헬스장",
-      "from": "미용실",
-      "volume": 440,
-      "volumePc": 80,
-      "volumeMobile": 360,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
       "keyword": "천안아산역숙소",
       "from": "목천",
-      "volume": 420,
-      "volumePc": 100,
+      "volume": 430,
+      "volumePc": 110,
       "volumeMobile": 320,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "신불당동맛집",
-      "from": "천안모텔",
-      "volume": 420,
-      "volumePc": 70,
+      "keyword": "칠곡3지구헬스장",
+      "from": "미용실",
+      "volume": 430,
+      "volumePc": 80,
       "volumeMobile": 350,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "천안놀만한곳",
-      "from": "천안모텔",
-      "volume": 410,
-      "volumePc": 60,
-      "volumeMobile": 350,
-      "adComp": "높음",
-      "adDepth": 7
+      "keyword": "이비인후과전문병원",
+      "from": "미용실",
+      "volume": 420,
+      "volumePc": 50,
+      "volumeMobile": 370,
+      "adComp": "낮음",
+      "adDepth": 1
     },
     {
-      "keyword": "천안해물탕",
+      "keyword": "수락산미용실",
+      "from": "미용실",
+      "volume": 420,
+      "volumePc": 40,
+      "volumeMobile": 380,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안아산역호텔",
+      "from": "목천",
+      "volume": 410,
+      "volumePc": 110,
+      "volumeMobile": 300,
+      "adComp": "높음",
+      "adDepth": 9
+    },
+    {
+      "keyword": "신불당동맛집",
       "from": "천안모텔",
+      "volume": 410,
+      "volumePc": 70,
+      "volumeMobile": 340,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "불당동디저트",
+      "from": "천안술집",
       "volume": 410,
       "volumePc": 30,
       "volumeMobile": 380,
       "adComp": "높음",
       "adDepth": 3
-    },
-    {
-      "keyword": "이비인후과전문병원",
-      "from": "미용실",
-      "volume": 410,
-      "volumePc": 50,
-      "volumeMobile": 360,
-      "adComp": "낮음",
-      "adDepth": 1
     },
     {
       "keyword": "연산역미용실",
@@ -2946,8 +2955,26 @@
       "adDepth": 3
     },
     {
-      "keyword": "불당동디저트",
-      "from": "천안술집",
+      "keyword": "천안감성숙소",
+      "from": "천안모텔",
+      "volume": 400,
+      "volumePc": 70,
+      "volumeMobile": 330,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안놀만한곳",
+      "from": "천안모텔",
+      "volume": 400,
+      "volumePc": 60,
+      "volumeMobile": 340,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안해물탕",
+      "from": "천안모텔",
       "volume": 400,
       "volumePc": 30,
       "volumeMobile": 370,
@@ -2955,38 +2982,20 @@
       "adDepth": 3
     },
     {
-      "keyword": "헬스장PT가격",
-      "from": "미용실",
-      "volume": 400,
-      "volumePc": 70,
-      "volumeMobile": 330,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "수락산미용실",
-      "from": "미용실",
-      "volume": 400,
-      "volumePc": 30,
-      "volumeMobile": 370,
-      "adComp": "중간",
-      "adDepth": 2
-    },
-    {
-      "keyword": "천안아산역호텔",
+      "keyword": "천안공간대여",
       "from": "목천",
       "volume": 390,
-      "volumePc": 100,
-      "volumeMobile": 290,
+      "volumePc": 70,
+      "volumeMobile": 320,
       "adComp": "높음",
-      "adDepth": 9
+      "adDepth": 10
     },
     {
       "keyword": "천안불당지웰푸르지오",
       "from": "천안모텔",
       "volume": 390,
-      "volumePc": 80,
-      "volumeMobile": 310,
+      "volumePc": 90,
+      "volumeMobile": 300,
       "adComp": "높음",
       "adDepth": 3
     },
@@ -3000,47 +3009,83 @@
       "adDepth": 2
     },
     {
-      "keyword": "천안공간대여",
-      "from": "목천",
-      "volume": 380,
+      "keyword": "헬스장PT가격",
+      "from": "미용실",
+      "volume": 390,
       "volumePc": 70,
-      "volumeMobile": 310,
+      "volumeMobile": 320,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "천안감성숙소",
-      "from": "천안모텔",
-      "volume": 380,
-      "volumePc": 70,
-      "volumeMobile": 310,
+      "keyword": "합정동미용실",
+      "from": "미용실",
+      "volume": 390,
+      "volumePc": 40,
+      "volumeMobile": 350,
       "adComp": "높음",
       "adDepth": 3
     },
     {
       "keyword": "천안병천",
       "from": "천안 병천",
-      "volume": 380,
-      "volumePc": 80,
+      "volume": 390,
+      "volumePc": 90,
       "volumeMobile": 300,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "천안디저트카페",
-      "from": "천안술집",
-      "volume": 370,
-      "volumePc": 30,
+      "keyword": "천안흑염소맛집",
+      "from": "천안모텔",
+      "volume": 380,
+      "volumePc": 40,
       "volumeMobile": 340,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "합정동미용실",
+      "keyword": "천안회식장소",
+      "from": "천안모텔",
+      "volume": 370,
+      "volumePc": 150,
+      "volumeMobile": 220,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "불당동회식",
+      "from": "천안모텔",
+      "volume": 370,
+      "volumePc": 190,
+      "volumeMobile": 180,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "불당동모텔",
+      "from": "천안모텔",
+      "volume": 370,
+      "volumePc": 50,
+      "volumeMobile": 320,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "소하동벗이비인후과",
       "from": "미용실",
       "volume": 370,
       "volumePc": 40,
       "volumeMobile": 330,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "답십리역미용실",
+      "from": "미용실",
+      "volume": 370,
+      "volumePc": 50,
+      "volumeMobile": 320,
       "adComp": "높음",
       "adDepth": 3
     },
@@ -3054,67 +3099,22 @@
       "adDepth": 3
     },
     {
-      "keyword": "천안회식장소",
-      "from": "천안모텔",
-      "volume": 360,
-      "volumePc": 140,
-      "volumeMobile": 220,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "불당동모텔",
-      "from": "천안모텔",
-      "volume": 360,
-      "volumePc": 50,
-      "volumeMobile": 310,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "소하동벗이비인후과",
-      "from": "미용실",
-      "volume": 360,
-      "volumePc": 40,
-      "volumeMobile": 320,
-      "adComp": "중간",
-      "adDepth": 1
-    },
-    {
-      "keyword": "답십리역미용실",
-      "from": "미용실",
-      "volume": 360,
-      "volumePc": 40,
-      "volumeMobile": 320,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
       "keyword": "천안호캉스",
       "from": "목천",
-      "volume": 350,
-      "volumePc": 80,
+      "volume": 360,
+      "volumePc": 90,
       "volumeMobile": 270,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "천안흑염소맛집",
-      "from": "천안모텔",
+      "keyword": "천안디저트카페",
+      "from": "천안술집",
       "volume": 350,
-      "volumePc": 40,
-      "volumeMobile": 310,
+      "volumePc": 30,
+      "volumeMobile": 320,
       "adComp": "높음",
       "adDepth": 3
-    },
-    {
-      "keyword": "불당동회식",
-      "from": "천안모텔",
-      "volume": 350,
-      "volumePc": 180,
-      "volumeMobile": 170,
-      "adComp": "높음",
-      "adDepth": 7
     },
     {
       "keyword": "이비인후과비염",
@@ -3126,6 +3126,24 @@
       "adDepth": 7
     },
     {
+      "keyword": "은행사거리미용실",
+      "from": "미용실",
+      "volume": 350,
+      "volumePc": 30,
+      "volumeMobile": 320,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안안서동",
+      "from": "천안 쌍용동",
+      "volume": 350,
+      "volumePc": 70,
+      "volumeMobile": 280,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
       "keyword": "천안소규모돌잔치",
       "from": "천안모텔",
       "volume": 340,
@@ -3135,58 +3153,40 @@
       "adDepth": 10
     },
     {
-      "keyword": "천안로컬맛집",
-      "from": "천안모텔",
-      "volume": 340,
-      "volumePc": 50,
-      "volumeMobile": 290,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
-      "keyword": "향동키즈카페",
-      "from": "천안술집",
-      "volume": 340,
-      "volumePc": 10,
-      "volumeMobile": 330,
-      "adComp": "중간",
-      "adDepth": 1
-    },
-    {
-      "keyword": "검단신도시키즈카페",
-      "from": "천안술집",
-      "volume": 340,
-      "volumePc": 20,
-      "volumeMobile": 320,
-      "adComp": "중간",
-      "adDepth": 5
-    },
-    {
-      "keyword": "은행사거리미용실",
+      "keyword": "교대이비인후과",
       "from": "미용실",
       "volume": 340,
-      "volumePc": 20,
-      "volumeMobile": 320,
+      "volumePc": 80,
+      "volumeMobile": 260,
       "adComp": "중간",
-      "adDepth": 2
+      "adDepth": 6
     },
     {
-      "keyword": "천안안서동",
-      "from": "천안 쌍용동",
+      "keyword": "지산동헬스장",
+      "from": "미용실",
       "volume": 340,
-      "volumePc": 70,
-      "volumeMobile": 270,
+      "volumePc": 80,
+      "volumeMobile": 260,
       "adComp": "높음",
-      "adDepth": 3
+      "adDepth": 9
     },
     {
       "keyword": "천안에어비앤비",
       "from": "천안모텔",
       "volume": 330,
-      "volumePc": 60,
-      "volumeMobile": 270,
+      "volumePc": 70,
+      "volumeMobile": 260,
       "adComp": "낮음",
       "adDepth": 1
+    },
+    {
+      "keyword": "천안로컬맛집",
+      "from": "천안모텔",
+      "volume": 330,
+      "volumePc": 50,
+      "volumeMobile": 280,
+      "adComp": "높음",
+      "adDepth": 7
     },
     {
       "keyword": "천안보쌈",
@@ -3198,15 +3198,6 @@
       "adDepth": 3
     },
     {
-      "keyword": "수영장키즈카페",
-      "from": "천안술집",
-      "volume": 330,
-      "volumePc": 20,
-      "volumeMobile": 310,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
       "keyword": "천안돌사진",
       "from": "천안술집",
       "volume": 330,
@@ -3216,11 +3207,20 @@
       "adDepth": 10
     },
     {
+      "keyword": "검단신도시키즈카페",
+      "from": "천안술집",
+      "volume": 330,
+      "volumePc": 20,
+      "volumeMobile": 310,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
       "keyword": "천안스몰웨딩",
       "from": "천안술집",
       "volume": 330,
-      "volumePc": 50,
-      "volumeMobile": 280,
+      "volumePc": 60,
+      "volumeMobile": 270,
       "adComp": "높음",
       "adDepth": 10
     },
@@ -3234,13 +3234,13 @@
       "adDepth": 3
     },
     {
-      "keyword": "지산동헬스장",
+      "keyword": "이명이비인후과",
       "from": "미용실",
       "volume": 330,
-      "volumePc": 70,
-      "volumeMobile": 260,
+      "volumePc": 50,
+      "volumeMobile": 280,
       "adComp": "높음",
-      "adDepth": 9
+      "adDepth": 10
     },
     {
       "keyword": "두정동모텔",
@@ -3252,58 +3252,40 @@
       "adDepth": 10
     },
     {
+      "keyword": "향동키즈카페",
+      "from": "천안술집",
+      "volume": 320,
+      "volumePc": 10,
+      "volumeMobile": 310,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안유량동",
+      "from": "천안 유량동",
+      "volume": 320,
+      "volumePc": 70,
+      "volumeMobile": 250,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
       "keyword": "천안일식집",
       "from": "천안모텔",
-      "volume": 320,
+      "volume": 310,
       "volumePc": 50,
-      "volumeMobile": 270,
+      "volumeMobile": 260,
       "adComp": "높음",
       "adDepth": 3
     },
     {
       "keyword": "천안신불당술집",
       "from": "천안모텔",
-      "volume": 320,
-      "volumePc": 30,
-      "volumeMobile": 290,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "천안나들이",
-      "from": "천안술집",
-      "volume": 320,
-      "volumePc": 30,
-      "volumeMobile": 290,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "교대이비인후과",
-      "from": "미용실",
-      "volume": 320,
-      "volumePc": 80,
-      "volumeMobile": 240,
-      "adComp": "중간",
-      "adDepth": 6
-    },
-    {
-      "keyword": "이명이비인후과",
-      "from": "미용실",
-      "volume": 320,
-      "volumePc": 50,
-      "volumeMobile": 270,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "신부동데이트",
-      "from": "천안모텔",
       "volume": 310,
-      "volumePc": 50,
-      "volumeMobile": 260,
+      "volumePc": 30,
+      "volumeMobile": 280,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 3
     },
     {
       "keyword": "헬스장어플",
@@ -3324,13 +3306,22 @@
       "adDepth": 2
     },
     {
-      "keyword": "천안유량동",
-      "from": "천안 유량동",
+      "keyword": "이비인후과수술",
+      "from": "미용실",
       "volume": 310,
-      "volumePc": 60,
-      "volumeMobile": 250,
+      "volumePc": 80,
+      "volumeMobile": 230,
       "adComp": "높음",
-      "adDepth": 3
+      "adDepth": 10
+    },
+    {
+      "keyword": "동성로헬스장",
+      "from": "미용실",
+      "volume": 310,
+      "volumePc": 100,
+      "volumeMobile": 210,
+      "adComp": "높음",
+      "adDepth": 9
     },
     {
       "keyword": "천안시맛집",
@@ -3342,47 +3333,56 @@
       "adDepth": 10
     },
     {
-      "keyword": "이비인후과수술",
-      "from": "미용실",
+      "keyword": "천안소고기집",
+      "from": "천안모텔",
       "volume": 300,
-      "volumePc": 80,
-      "volumeMobile": 220,
+      "volumePc": 50,
+      "volumeMobile": 250,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "신부동데이트",
+      "from": "천안모텔",
+      "volume": 300,
+      "volumePc": 50,
+      "volumeMobile": 250,
       "adComp": "높음",
       "adDepth": 10
     },
     {
-      "keyword": "동성로헬스장",
+      "keyword": "수영장키즈카페",
+      "from": "천안술집",
+      "volume": 300,
+      "volumePc": 10,
+      "volumeMobile": 290,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안나들이",
+      "from": "천안술집",
+      "volume": 300,
+      "volumePc": 30,
+      "volumeMobile": 270,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "남자전용미용실",
       "from": "미용실",
       "volume": 300,
-      "volumePc": 90,
-      "volumeMobile": 210,
+      "volumePc": 20,
+      "volumeMobile": 280,
       "adComp": "높음",
-      "adDepth": 9
-    },
-    {
-      "keyword": "천안소고기집",
-      "from": "천안모텔",
-      "volume": 290,
-      "volumePc": 40,
-      "volumeMobile": 250,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
-      "keyword": "두정동삼겹살맛집",
-      "from": "천안모텔",
-      "volume": 290,
-      "volumePc": 40,
-      "volumeMobile": 250,
-      "adComp": "높음",
-      "adDepth": 7
+      "adDepth": 3
     },
     {
       "keyword": "키즈카페창업비용",
       "from": "천안술집",
       "volume": 290,
-      "volumePc": 40,
-      "volumeMobile": 250,
+      "volumePc": 50,
+      "volumeMobile": 240,
       "adComp": "높음",
       "adDepth": 10
     },
@@ -3405,22 +3405,31 @@
       "adDepth": 7
     },
     {
-      "keyword": "남자전용미용실",
-      "from": "미용실",
-      "volume": 290,
-      "volumePc": 20,
-      "volumeMobile": 270,
+      "keyword": "천안단기임대",
+      "from": "목천",
+      "volume": 280,
+      "volumePc": 70,
+      "volumeMobile": 210,
       "adComp": "높음",
-      "adDepth": 3
+      "adDepth": 10
     },
     {
-      "keyword": "천안렌탈스튜디오",
-      "from": "천안술집",
+      "keyword": "천안역모텔",
+      "from": "목천",
       "volume": 280,
       "volumePc": 20,
       "volumeMobile": 260,
       "adComp": "높음",
       "adDepth": 10
+    },
+    {
+      "keyword": "두정동삼겹살맛집",
+      "from": "천안모텔",
+      "volume": 280,
+      "volumePc": 40,
+      "volumeMobile": 240,
+      "adComp": "높음",
+      "adDepth": 7
     },
     {
       "keyword": "프라이빗키즈카페",
@@ -3450,49 +3459,31 @@
       "adDepth": 10
     },
     {
-      "keyword": "헬스장양도",
-      "from": "미용실",
-      "volume": 280,
-      "volumePc": 40,
+      "keyword": "천안축구센터맛집",
+      "from": "천안모텔",
+      "volume": 270,
+      "volumePc": 30,
       "volumeMobile": 240,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "서면야간미용실",
-      "from": "미용실",
-      "volume": 280,
-      "volumePc": 20,
-      "volumeMobile": 260,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "천안단기임대",
-      "from": "목천",
-      "volume": 270,
-      "volumePc": 60,
-      "volumeMobile": 210,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "소노벨회원권",
-      "from": "천안모텔",
-      "volume": 270,
-      "volumePc": 50,
-      "volumeMobile": 220,
-      "adComp": "높음",
-      "adDepth": 9
-    },
-    {
-      "keyword": "천안놀곳",
+      "keyword": "천안렌탈스튜디오",
       "from": "천안술집",
       "volume": 270,
       "volumePc": 20,
       "volumeMobile": 250,
       "adComp": "높음",
-      "adDepth": 3
+      "adDepth": 10
+    },
+    {
+      "keyword": "헬스장양도",
+      "from": "미용실",
+      "volume": 270,
+      "volumePc": 40,
+      "volumeMobile": 230,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "한남동헬스장",
@@ -3504,22 +3495,22 @@
       "adDepth": 9
     },
     {
-      "keyword": "천안역모텔",
-      "from": "목천",
-      "volume": 260,
+      "keyword": "서면야간미용실",
+      "from": "미용실",
+      "volume": 270,
       "volumePc": 20,
-      "volumeMobile": 240,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "천안축구센터맛집",
-      "from": "천안모텔",
-      "volume": 260,
-      "volumePc": 20,
-      "volumeMobile": 240,
+      "volumeMobile": 250,
       "adComp": "높음",
       "adDepth": 3
+    },
+    {
+      "keyword": "소노벨회원권",
+      "from": "천안모텔",
+      "volume": 260,
+      "volumePc": 50,
+      "volumeMobile": 210,
+      "adComp": "높음",
+      "adDepth": 9
     },
     {
       "keyword": "천안통정지구맛집",
@@ -3531,13 +3522,22 @@
       "adDepth": 3
     },
     {
-      "keyword": "실내키즈카페",
+      "keyword": "천안놀곳",
       "from": "천안술집",
       "volume": 260,
-      "volumePc": 10,
-      "volumeMobile": 250,
+      "volumePc": 20,
+      "volumeMobile": 240,
       "adComp": "높음",
-      "adDepth": 7
+      "adDepth": 3
+    },
+    {
+      "keyword": "수영구헬스장",
+      "from": "미용실",
+      "volume": 260,
+      "volumePc": 90,
+      "volumeMobile": 170,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "장항동미용실",
@@ -3547,15 +3547,6 @@
       "volumeMobile": 220,
       "adComp": "높음",
       "adDepth": 3
-    },
-    {
-      "keyword": "천안셜록홈즈",
-      "from": "천안술집",
-      "volume": 250,
-      "volumePc": 20,
-      "volumeMobile": 230,
-      "adComp": "낮음",
-      "adDepth": 1
     },
     {
       "keyword": "천안만삭사진",
@@ -3576,6 +3567,33 @@
       "adDepth": 3
     },
     {
+      "keyword": "실내키즈카페",
+      "from": "천안술집",
+      "volume": 250,
+      "volumePc": 10,
+      "volumeMobile": 240,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "헬스장가격비교",
+      "from": "미용실",
+      "volume": 250,
+      "volumePc": 50,
+      "volumeMobile": 200,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "귀전문이비인후과",
+      "from": "미용실",
+      "volume": 250,
+      "volumePc": 30,
+      "volumeMobile": 220,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
       "keyword": "천안역호텔",
       "from": "목천",
       "volume": 240,
@@ -3585,58 +3603,31 @@
       "adDepth": 10
     },
     {
-      "keyword": "천안이색카페",
+      "keyword": "천안회식",
+      "from": "천안모텔",
+      "volume": 240,
+      "volumePc": 90,
+      "volumeMobile": 150,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안셜록홈즈",
       "from": "천안술집",
       "volume": 240,
       "volumePc": 20,
       "volumeMobile": 220,
-      "adComp": "높음",
-      "adDepth": 7
+      "adComp": "낮음",
+      "adDepth": 1
     },
     {
-      "keyword": "불당동데이트",
-      "from": "천안술집",
-      "volume": 240,
-      "volumePc": 30,
-      "volumeMobile": 210,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
-      "keyword": "헬스장가격비교",
-      "from": "미용실",
-      "volume": 240,
-      "volumePc": 50,
-      "volumeMobile": 190,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "수영구헬스장",
-      "from": "미용실",
-      "volume": 240,
-      "volumePc": 80,
-      "volumeMobile": 160,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "귀전문이비인후과",
-      "from": "미용실",
-      "volume": 240,
-      "volumePc": 30,
-      "volumeMobile": 210,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
-      "keyword": "천안회식",
+      "keyword": "두정동회식",
       "from": "천안모텔",
       "volume": 230,
-      "volumePc": 80,
-      "volumeMobile": 150,
+      "volumePc": 100,
+      "volumeMobile": 130,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 7
     },
     {
       "keyword": "천안분위기맛집",
@@ -3657,6 +3648,33 @@
       "adDepth": 10
     },
     {
+      "keyword": "천안이색카페",
+      "from": "천안술집",
+      "volume": 230,
+      "volumePc": 20,
+      "volumeMobile": 210,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "불당동데이트",
+      "from": "천안술집",
+      "volume": 230,
+      "volumePc": 30,
+      "volumeMobile": 200,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "어지럼증이비인후과",
+      "from": "미용실",
+      "volume": 230,
+      "volumePc": 40,
+      "volumeMobile": 190,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
       "keyword": "풍향동미용실",
       "from": "미용실",
       "volume": 230,
@@ -3666,13 +3684,22 @@
       "adDepth": 1
     },
     {
-      "keyword": "천안단기월세",
-      "from": "목천",
+      "keyword": "두정동한식",
+      "from": "천안모텔",
       "volume": 220,
-      "volumePc": 30,
-      "volumeMobile": 190,
+      "volumePc": 20,
+      "volumeMobile": 200,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 3
+    },
+    {
+      "keyword": "불당동룸식당",
+      "from": "천안모텔",
+      "volume": 220,
+      "volumePc": 50,
+      "volumeMobile": 170,
+      "adComp": "높음",
+      "adDepth": 7
     },
     {
       "keyword": "천안룸고기집",
@@ -3684,13 +3711,13 @@
       "adDepth": 7
     },
     {
-      "keyword": "어지럼증이비인후과",
-      "from": "미용실",
+      "keyword": "천안역주변맛집",
+      "from": "천안모텔",
       "volume": 220,
-      "volumePc": 40,
-      "volumeMobile": 180,
+      "volumePc": 30,
+      "volumeMobile": 190,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 3
     },
     {
       "keyword": "만촌동헬스장",
@@ -3711,44 +3738,17 @@
       "adDepth": 7
     },
     {
-      "keyword": "천안역오피스텔",
+      "keyword": "천안단기월세",
       "from": "목천",
       "volume": 210,
-      "volumePc": 20,
-      "volumeMobile": 190,
+      "volumePc": 30,
+      "volumeMobile": 180,
       "adComp": "높음",
-      "adDepth": 3
+      "adDepth": 10
     },
     {
-      "keyword": "천안한정식집",
-      "from": "천안모텔",
-      "volume": 210,
-      "volumePc": 20,
-      "volumeMobile": 190,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
-      "keyword": "두정동한식",
-      "from": "천안모텔",
-      "volume": 210,
-      "volumePc": 10,
-      "volumeMobile": 200,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "두정동회식",
-      "from": "천안모텔",
-      "volume": 210,
-      "volumePc": 90,
-      "volumeMobile": 120,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
-      "keyword": "천안역주변맛집",
-      "from": "천안모텔",
+      "keyword": "천안역오피스텔",
+      "from": "목천",
       "volume": 210,
       "volumePc": 20,
       "volumeMobile": 190,
@@ -3774,15 +3774,6 @@
       "adDepth": 10
     },
     {
-      "keyword": "구운동헬스장",
-      "from": "미용실",
-      "volume": 210,
-      "volumePc": 30,
-      "volumeMobile": 180,
-      "adComp": "중간",
-      "adDepth": 2
-    },
-    {
       "keyword": "호구포역헬스장",
       "from": "미용실",
       "volume": 210,
@@ -3801,25 +3792,25 @@
       "adDepth": 10
     },
     {
-      "keyword": "불당동룸식당",
+      "keyword": "천안가족모임",
       "from": "천안모텔",
       "volume": 200,
       "volumePc": 40,
       "volumeMobile": 160,
       "adComp": "높음",
-      "adDepth": 7
+      "adDepth": 10
     },
     {
-      "keyword": "천안불당동삼겹살",
+      "keyword": "천안한정식집",
       "from": "천안모텔",
       "volume": 200,
       "volumePc": 20,
       "volumeMobile": 180,
       "adComp": "높음",
-      "adDepth": 3
+      "adDepth": 7
     },
     {
-      "keyword": "천안제육볶음",
+      "keyword": "천안불당동삼겹살",
       "from": "천안모텔",
       "volume": 200,
       "volumePc": 20,
@@ -3846,29 +3837,38 @@
       "adDepth": 3
     },
     {
-      "keyword": "천안가족모임",
+      "keyword": "구운동헬스장",
+      "from": "미용실",
+      "volume": 200,
+      "volumePc": 20,
+      "volumeMobile": 180,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안카페거리",
       "from": "천안모텔",
       "volume": 190,
-      "volumePc": 30,
-      "volumeMobile": 160,
-      "adComp": "높음",
-      "adDepth": 10
+      "volumePc": 20,
+      "volumeMobile": 170,
+      "adComp": "중간",
+      "adDepth": 4
     },
     {
       "keyword": "천안신라스테이맛집",
       "from": "천안모텔",
       "volume": 190,
-      "volumePc": 10,
-      "volumeMobile": 180,
+      "volumePc": 20,
+      "volumeMobile": 170,
       "adComp": "높음",
       "adDepth": 3
     },
     {
-      "keyword": "소노벨청송패밀리",
+      "keyword": "천안제육볶음",
       "from": "천안모텔",
       "volume": 190,
-      "volumePc": 60,
-      "volumeMobile": 130,
+      "volumePc": 20,
+      "volumeMobile": 170,
       "adComp": "높음",
       "adDepth": 3
     },
@@ -3880,6 +3880,15 @@
       "volumeMobile": 160,
       "adComp": "높음",
       "adDepth": 7
+    },
+    {
+      "keyword": "약수동미용실",
+      "from": "미용실",
+      "volume": 190,
+      "volumePc": 30,
+      "volumeMobile": 160,
+      "adComp": "중간",
+      "adDepth": 6
     },
     {
       "keyword": "천안아산역모텔",
@@ -3900,11 +3909,11 @@
       "adDepth": 3
     },
     {
-      "keyword": "천안콩국수맛집",
+      "keyword": "소노벨청송패밀리",
       "from": "천안모텔",
       "volume": 180,
-      "volumePc": 10,
-      "volumeMobile": 170,
+      "volumePc": 60,
+      "volumeMobile": 120,
       "adComp": "높음",
       "adDepth": 3
     },
@@ -3927,40 +3936,13 @@
       "adDepth": 10
     },
     {
-      "keyword": "약수동미용실",
-      "from": "미용실",
-      "volume": 180,
+      "keyword": "불당동숙소",
+      "from": "목천",
+      "volume": 170,
       "volumePc": 30,
-      "volumeMobile": 150,
-      "adComp": "중간",
-      "adDepth": 6
-    },
-    {
-      "keyword": "천안비지니스호텔",
-      "from": "목천",
-      "volume": 170,
-      "volumePc": 20,
-      "volumeMobile": 150,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
-      "keyword": "천안역숙소",
-      "from": "목천",
-      "volume": 170,
-      "volumePc": 40,
-      "volumeMobile": 130,
+      "volumeMobile": 140,
       "adComp": "높음",
       "adDepth": 10
-    },
-    {
-      "keyword": "천안소갈비맛집",
-      "from": "천안모텔",
-      "volume": 170,
-      "volumePc": 10,
-      "volumeMobile": 160,
-      "adComp": "높음",
-      "adDepth": 3
     },
     {
       "keyword": "신부동파스타맛집",
@@ -3990,15 +3972,6 @@
       "adDepth": 3
     },
     {
-      "keyword": "천안카페거리",
-      "from": "천안모텔",
-      "volume": 170,
-      "volumePc": 10,
-      "volumeMobile": 160,
-      "adComp": "중간",
-      "adDepth": 4
-    },
-    {
       "keyword": "천안방탈출추천",
       "from": "천안술집",
       "volume": 170,
@@ -4006,24 +3979,6 @@
       "volumeMobile": 150,
       "adComp": "중간",
       "adDepth": 2
-    },
-    {
-      "keyword": "천안실내가볼만한곳",
-      "from": "천안술집",
-      "volume": 170,
-      "volumePc": 10,
-      "volumeMobile": 160,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "물놀이키즈카페",
-      "from": "천안술집",
-      "volume": 170,
-      "volumePc": 10,
-      "volumeMobile": 160,
-      "adComp": "높음",
-      "adDepth": 3
     },
     {
       "keyword": "첨단남자미용실",
@@ -4035,16 +3990,34 @@
       "adDepth": 3
     },
     {
-      "keyword": "두정동호텔",
-      "from": "목천",
-      "volume": 160,
-      "volumePc": 30,
+      "keyword": "난청이비인후과",
+      "from": "미용실",
+      "volume": 170,
+      "volumePc": 40,
       "volumeMobile": 130,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 7
     },
     {
-      "keyword": "불당동숙소",
+      "keyword": "천안대흥동",
+      "from": "천안 유량동",
+      "volume": 170,
+      "volumePc": 40,
+      "volumeMobile": 130,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안비지니스호텔",
+      "from": "목천",
+      "volume": 160,
+      "volumePc": 20,
+      "volumeMobile": 140,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "두정동호텔",
       "from": "목천",
       "volume": 160,
       "volumePc": 30,
@@ -4062,6 +4035,60 @@
       "adDepth": 7
     },
     {
+      "keyword": "천안역숙소",
+      "from": "목천",
+      "volume": 160,
+      "volumePc": 40,
+      "volumeMobile": 120,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안소갈비맛집",
+      "from": "천안모텔",
+      "volume": 160,
+      "volumePc": 10,
+      "volumeMobile": 150,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안단체식당",
+      "from": "천안모텔",
+      "volume": 160,
+      "volumePc": 50,
+      "volumeMobile": 110,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안불당동오마카세",
+      "from": "천안모텔",
+      "volume": 160,
+      "volumePc": 20,
+      "volumeMobile": 140,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안콩국수맛집",
+      "from": "천안모텔",
+      "volume": 160,
+      "volumePc": 10,
+      "volumeMobile": 150,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안실내가볼만한곳",
+      "from": "천안술집",
+      "volume": 160,
+      "volumePc": 10,
+      "volumeMobile": 150,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
       "keyword": "불당동방탈출",
       "from": "천안술집",
       "volume": 160,
@@ -4071,22 +4098,22 @@
       "adDepth": 3
     },
     {
-      "keyword": "천안아산역근처",
+      "keyword": "무인키즈카페창업",
       "from": "천안술집",
       "volume": 160,
-      "volumePc": 20,
-      "volumeMobile": 140,
+      "volumePc": 30,
+      "volumeMobile": 130,
       "adComp": "높음",
-      "adDepth": 3
+      "adDepth": 10
     },
     {
-      "keyword": "트램폴린키즈카페",
+      "keyword": "물놀이키즈카페",
       "from": "천안술집",
       "volume": 160,
       "volumePc": 10,
       "volumeMobile": 150,
-      "adComp": "중간",
-      "adDepth": 4
+      "adComp": "높음",
+      "adDepth": 3
     },
     {
       "keyword": "미용실이벤트",
@@ -4098,15 +4125,6 @@
       "adDepth": 10
     },
     {
-      "keyword": "난청이비인후과",
-      "from": "미용실",
-      "volume": 160,
-      "volumePc": 30,
-      "volumeMobile": 130,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
       "keyword": "황금동헬스장",
       "from": "미용실",
       "volume": 160,
@@ -4114,15 +4132,6 @@
       "volumeMobile": 120,
       "adComp": "중간",
       "adDepth": 5
-    },
-    {
-      "keyword": "천안대흥동",
-      "from": "천안 유량동",
-      "volume": 160,
-      "volumePc": 40,
-      "volumeMobile": 120,
-      "adComp": "높음",
-      "adDepth": 3
     },
     {
       "keyword": "천안아산역주변맛집",
@@ -4134,22 +4143,22 @@
       "adDepth": 6
     },
     {
-      "keyword": "천안불당동오마카세",
+      "keyword": "청당동점심맛집",
       "from": "천안모텔",
-      "volume": 150,
-      "volumePc": 20,
-      "volumeMobile": 130,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "무인키즈카페창업",
-      "from": "천안술집",
       "volume": 150,
       "volumePc": 30,
       "volumeMobile": 120,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 3
+    },
+    {
+      "keyword": "청당동모텔",
+      "from": "천안모텔",
+      "volume": 150,
+      "volumePc": 10,
+      "volumeMobile": 140,
+      "adComp": "중간",
+      "adDepth": 2
     },
     {
       "keyword": "상암키즈카페",
@@ -4159,6 +4168,33 @@
       "volumeMobile": 140,
       "adComp": "중간",
       "adDepth": 2
+    },
+    {
+      "keyword": "천안아산역근처",
+      "from": "천안술집",
+      "volume": 150,
+      "volumePc": 20,
+      "volumeMobile": 130,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "트램폴린키즈카페",
+      "from": "천안술집",
+      "volume": 150,
+      "volumePc": 10,
+      "volumeMobile": 140,
+      "adComp": "중간",
+      "adDepth": 4
+    },
+    {
+      "keyword": "이비인후과코성형",
+      "from": "미용실",
+      "volume": 150,
+      "volumePc": 20,
+      "volumeMobile": 130,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "녹번역헬스장",
@@ -4197,6 +4233,15 @@
       "adDepth": 4
     },
     {
+      "keyword": "구월동1인미용실",
+      "from": "미용실",
+      "volume": 150,
+      "volumePc": 10,
+      "volumeMobile": 140,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
       "keyword": "천안단체숙소",
       "from": "목천",
       "volume": 140,
@@ -4204,24 +4249,6 @@
       "volumeMobile": 100,
       "adComp": "높음",
       "adDepth": 10
-    },
-    {
-      "keyword": "천안스파게티",
-      "from": "천안모텔",
-      "volume": 140,
-      "volumePc": 10,
-      "volumeMobile": 130,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
-      "keyword": "천안단체식당",
-      "from": "천안모텔",
-      "volume": 140,
-      "volumePc": 40,
-      "volumeMobile": 100,
-      "adComp": "높음",
-      "adDepth": 7
     },
     {
       "keyword": "천안점심맛집추천",
@@ -4233,13 +4260,22 @@
       "adDepth": 7
     },
     {
-      "keyword": "청당동모텔",
+      "keyword": "천안점심추천",
+      "from": "천안모텔",
+      "volume": 140,
+      "volumePc": 30,
+      "volumeMobile": 110,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안모텔달방",
       "from": "천안모텔",
       "volume": 140,
       "volumePc": 10,
       "volumeMobile": 130,
-      "adComp": "중간",
-      "adDepth": 2
+      "adComp": "높음",
+      "adDepth": 9
     },
     {
       "keyword": "천안롤러스케이트장",
@@ -4251,11 +4287,38 @@
       "adDepth": 1
     },
     {
+      "keyword": "천안스튜디오대여",
+      "from": "천안술집",
+      "volume": 140,
+      "volumePc": 20,
+      "volumeMobile": 120,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안시캠핑장",
+      "from": "천안술집",
+      "volume": 140,
+      "volumePc": 30,
+      "volumeMobile": 110,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
       "keyword": "천안파티룸대여",
       "from": "천안술집",
       "volume": 140,
       "volumePc": 20,
       "volumeMobile": 120,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "헬스장이벤트",
+      "from": "미용실",
+      "volume": 140,
+      "volumePc": 100,
+      "volumeMobile": 40,
       "adComp": "높음",
       "adDepth": 7
     },
@@ -4287,13 +4350,31 @@
       "adDepth": 10
     },
     {
-      "keyword": "구월동1인미용실",
+      "keyword": "마곡동미용실",
       "from": "미용실",
       "volume": 140,
-      "volumePc": 10,
-      "volumeMobile": 130,
+      "volumePc": 20,
+      "volumeMobile": 120,
       "adComp": "높음",
-      "adDepth": 3
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안단기원룸",
+      "from": "목천",
+      "volume": 130,
+      "volumePc": 30,
+      "volumeMobile": 100,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안시호텔",
+      "from": "목천",
+      "volume": 130,
+      "volumePc": 40,
+      "volumeMobile": 90,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "천안가족식사",
@@ -4305,16 +4386,16 @@
       "adDepth": 7
     },
     {
-      "keyword": "쌍용동점심맛집",
+      "keyword": "천안스파게티",
       "from": "천안모텔",
       "volume": 130,
-      "volumePc": 20,
-      "volumeMobile": 110,
+      "volumePc": 10,
+      "volumeMobile": 120,
       "adComp": "높음",
-      "adDepth": 3
+      "adDepth": 7
     },
     {
-      "keyword": "청당동점심맛집",
+      "keyword": "쌍용동점심맛집",
       "from": "천안모텔",
       "volume": 130,
       "volumePc": 20,
@@ -4332,24 +4413,6 @@
       "adDepth": 2
     },
     {
-      "keyword": "천안점심추천",
-      "from": "천안모텔",
-      "volume": 130,
-      "volumePc": 20,
-      "volumeMobile": 110,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "천안모텔달방",
-      "from": "천안모텔",
-      "volume": 130,
-      "volumePc": 10,
-      "volumeMobile": 120,
-      "adComp": "높음",
-      "adDepth": 9
-    },
-    {
       "keyword": "천안장소대여",
       "from": "천안술집",
       "volume": 130,
@@ -4359,22 +4422,13 @@
       "adDepth": 7
     },
     {
-      "keyword": "천안스튜디오대여",
+      "keyword": "키즈카페인테리어",
       "from": "천안술집",
       "volume": 130,
-      "volumePc": 20,
-      "volumeMobile": 110,
+      "volumePc": 50,
+      "volumeMobile": 80,
       "adComp": "높음",
       "adDepth": 10
-    },
-    {
-      "keyword": "천안시캠핑장",
-      "from": "천안술집",
-      "volume": 130,
-      "volumePc": 30,
-      "volumeMobile": 100,
-      "adComp": "높음",
-      "adDepth": 3
     },
     {
       "keyword": "천안근교데이트",
@@ -4384,24 +4438,6 @@
       "volumeMobile": 110,
       "adComp": "높음",
       "adDepth": 3
-    },
-    {
-      "keyword": "이비인후과코성형",
-      "from": "미용실",
-      "volume": 130,
-      "volumePc": 10,
-      "volumeMobile": 120,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "헬스장이벤트",
-      "from": "미용실",
-      "volume": 130,
-      "volumePc": 90,
-      "volumeMobile": 40,
-      "adComp": "높음",
-      "adDepth": 7
     },
     {
       "keyword": "개인헬스장",
@@ -4458,15 +4494,6 @@
       "adDepth": 8
     },
     {
-      "keyword": "마곡동미용실",
-      "from": "미용실",
-      "volume": 130,
-      "volumePc": 20,
-      "volumeMobile": 110,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
       "keyword": "천안광덕",
       "from": "천안 유량동",
       "volume": 130,
@@ -4474,24 +4501,6 @@
       "volumeMobile": 100,
       "adComp": "중간",
       "adDepth": 2
-    },
-    {
-      "keyword": "천안단기원룸",
-      "from": "목천",
-      "volume": 120,
-      "volumePc": 30,
-      "volumeMobile": 90,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "천안시호텔",
-      "from": "목천",
-      "volume": 120,
-      "volumePc": 30,
-      "volumeMobile": 90,
-      "adComp": "높음",
-      "adDepth": 10
     },
     {
       "keyword": "천안프로포즈",
@@ -4504,6 +4513,15 @@
     },
     {
       "keyword": "천안근처맛집",
+      "from": "천안모텔",
+      "volume": 120,
+      "volumePc": 10,
+      "volumeMobile": 110,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안생일맛집",
       "from": "천안모텔",
       "volume": 120,
       "volumePc": 10,
@@ -4539,15 +4557,6 @@
       "adDepth": 10
     },
     {
-      "keyword": "키즈카페인테리어",
-      "from": "천안술집",
-      "volume": 120,
-      "volumePc": 40,
-      "volumeMobile": 80,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
       "keyword": "천안실내놀거리",
       "from": "천안술집",
       "volume": 120,
@@ -4557,20 +4566,29 @@
       "adDepth": 3
     },
     {
-      "keyword": "광안역헬스장",
+      "keyword": "천안바디프로필",
+      "from": "천안술집",
+      "volume": 120,
+      "volumePc": 10,
+      "volumeMobile": 110,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "칠곡헬스장",
       "from": "미용실",
       "volume": 120,
-      "volumePc": 40,
-      "volumeMobile": 80,
-      "adComp": "중간",
-      "adDepth": 4
+      "volumePc": 20,
+      "volumeMobile": 100,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "천안이석증",
       "from": "미용실",
       "volume": 120,
-      "volumePc": 30,
-      "volumeMobile": 90,
+      "volumePc": 40,
+      "volumeMobile": 80,
       "adComp": "높음",
       "adDepth": 3
     },
@@ -4582,15 +4600,6 @@
       "volumeMobile": 90,
       "adComp": "높음",
       "adDepth": 3
-    },
-    {
-      "keyword": "천안생일맛집",
-      "from": "천안모텔",
-      "volume": 110,
-      "volumePc": 10,
-      "volumeMobile": 100,
-      "adComp": "높음",
-      "adDepth": 7
     },
     {
       "keyword": "천안모텔추천",
@@ -4620,22 +4629,13 @@
       "adDepth": 8
     },
     {
-      "keyword": "천안바디프로필",
-      "from": "천안술집",
+      "keyword": "광안역헬스장",
+      "from": "미용실",
       "volume": 110,
-      "volumePc": 10,
-      "volumeMobile": 100,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "옥토넛무인키즈카페",
-      "from": "천안술집",
-      "volume": 110,
-      "volumePc": 10,
-      "volumeMobile": 100,
-      "adComp": "낮음",
-      "adDepth": 0
+      "volumePc": 40,
+      "volumeMobile": 70,
+      "adComp": "중간",
+      "adDepth": 4
     },
     {
       "keyword": "법동헬스장",
@@ -4647,13 +4647,31 @@
       "adDepth": 2
     },
     {
-      "keyword": "칠곡헬스장",
+      "keyword": "판교연세맑은이비인후과",
       "from": "미용실",
       "volume": 110,
+      "volumePc": 10,
+      "volumeMobile": 100,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "미아동이비인후과",
+      "from": "미용실",
+      "volume": 110,
+      "volumePc": 10,
+      "volumeMobile": 100,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "두정동숙소",
+      "from": "목천",
+      "volume": 100,
       "volumePc": 20,
-      "volumeMobile": 90,
+      "volumeMobile": 80,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 3
     },
     {
       "keyword": "쌍용동점심",
@@ -4701,13 +4719,13 @@
       "adDepth": 2
     },
     {
-      "keyword": "천안모임",
+      "keyword": "옥토넛무인키즈카페",
       "from": "천안술집",
       "volume": 100,
-      "volumePc": 20,
-      "volumeMobile": 80,
-      "adComp": "높음",
-      "adDepth": 10
+      "volumePc": 10,
+      "volumeMobile": 90,
+      "adComp": "낮음",
+      "adDepth": 0
     },
     {
       "keyword": "남성전용헬스장",
@@ -4728,15 +4746,6 @@
       "adDepth": 7
     },
     {
-      "keyword": "계양헬스장",
-      "from": "미용실",
-      "volume": 100,
-      "volumePc": 20,
-      "volumeMobile": 80,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
       "keyword": "일인미용실",
       "from": "미용실",
       "volume": 100,
@@ -4744,15 +4753,6 @@
       "volumeMobile": 90,
       "adComp": "높음",
       "adDepth": 3
-    },
-    {
-      "keyword": "판교연세맑은이비인후과",
-      "from": "미용실",
-      "volume": 100,
-      "volumePc": 10,
-      "volumeMobile": 90,
-      "adComp": "중간",
-      "adDepth": 2
     },
     {
       "keyword": "모라동헬스장",
@@ -4764,13 +4764,13 @@
       "adDepth": 2
     },
     {
-      "keyword": "미아동이비인후과",
+      "keyword": "진사리헬스장",
       "from": "미용실",
       "volume": 100,
       "volumePc": 10,
       "volumeMobile": 90,
       "adComp": "중간",
-      "adDepth": 2
+      "adDepth": 1
     },
     {
       "keyword": "옥수역헬스장",
@@ -4780,24 +4780,6 @@
       "volumeMobile": 80,
       "adComp": "중간",
       "adDepth": 3
-    },
-    {
-      "keyword": "두정동숙소",
-      "from": "목천",
-      "volume": 90,
-      "volumePc": 10,
-      "volumeMobile": 80,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "천안칠순",
-      "from": "천안모텔",
-      "volume": 90,
-      "volumePc": 10,
-      "volumeMobile": 80,
-      "adComp": "높음",
-      "adDepth": 7
     },
     {
       "keyword": "키즈카페놀이기구",
@@ -4827,6 +4809,15 @@
       "adDepth": 7
     },
     {
+      "keyword": "천안모임",
+      "from": "천안술집",
+      "volume": 90,
+      "volumePc": 20,
+      "volumeMobile": 70,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
       "keyword": "이색키즈카페",
       "from": "천안술집",
       "volume": 90,
@@ -4834,6 +4825,15 @@
       "volumeMobile": 80,
       "adComp": "높음",
       "adDepth": 3
+    },
+    {
+      "keyword": "계양헬스장",
+      "from": "미용실",
+      "volume": 90,
+      "volumePc": 20,
+      "volumeMobile": 70,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "반송헬스장",
@@ -4854,15 +4854,6 @@
       "adDepth": 7
     },
     {
-      "keyword": "부평구청역헬스장",
-      "from": "미용실",
-      "volume": 90,
-      "volumePc": 30,
-      "volumeMobile": 60,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
       "keyword": "옥수헬스장",
       "from": "미용실",
       "volume": 90,
@@ -4870,15 +4861,6 @@
       "volumeMobile": 70,
       "adComp": "중간",
       "adDepth": 3
-    },
-    {
-      "keyword": "진사리헬스장",
-      "from": "미용실",
-      "volume": 90,
-      "volumePc": 10,
-      "volumeMobile": 80,
-      "adComp": "중간",
-      "adDepth": 1
     },
     {
       "keyword": "천안레지던스",
@@ -4890,6 +4872,15 @@
       "adDepth": 10
     },
     {
+      "keyword": "천안아산역근처호텔",
+      "from": "목천",
+      "volume": 80,
+      "volumePc": 10,
+      "volumeMobile": 70,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
       "keyword": "천안역근처숙소",
       "from": "목천",
       "volume": 80,
@@ -4899,13 +4890,22 @@
       "adDepth": 10
     },
     {
-      "keyword": "천안팔순잔치",
+      "keyword": "천안칠순",
       "from": "천안모텔",
       "volume": 80,
       "volumePc": 10,
       "volumeMobile": 70,
       "adComp": "높음",
       "adDepth": 7
+    },
+    {
+      "keyword": "천안대관",
+      "from": "천안모텔",
+      "volume": 80,
+      "volumePc": 40,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 10
     },
     {
       "keyword": "천안모임장소",
@@ -4971,6 +4971,24 @@
       "adDepth": 7
     },
     {
+      "keyword": "천안스터디룸",
+      "from": "천안술집",
+      "volume": 80,
+      "volumePc": 10,
+      "volumeMobile": 70,
+      "adComp": "중간",
+      "adDepth": 8
+    },
+    {
+      "keyword": "천안프라이빗",
+      "from": "천안술집",
+      "volume": 80,
+      "volumePc": 20,
+      "volumeMobile": 60,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
       "keyword": "야당키즈카페",
       "from": "천안술집",
       "volume": 80,
@@ -4980,31 +4998,22 @@
       "adDepth": 1
     },
     {
-      "keyword": "소노벨천안패키지",
-      "from": "목천",
-      "volume": 70,
+      "keyword": "녹번동헬스장",
+      "from": "미용실",
+      "volume": 80,
       "volumePc": 10,
-      "volumeMobile": 60,
+      "volumeMobile": 70,
       "adComp": "높음",
-      "adDepth": 8
+      "adDepth": 3
     },
     {
-      "keyword": "천안시원룸",
-      "from": "목천",
-      "volume": 70,
-      "volumePc": 20,
+      "keyword": "부평구청역헬스장",
+      "from": "미용실",
+      "volume": 80,
+      "volumePc": 30,
       "volumeMobile": 50,
       "adComp": "높음",
-      "adDepth": 10
-    },
-    {
-      "keyword": "천안아산역근처호텔",
-      "from": "목천",
-      "volume": 70,
-      "volumePc": 10,
-      "volumeMobile": 60,
-      "adComp": "높음",
-      "adDepth": 7
+      "adDepth": 3
     },
     {
       "keyword": "천안터미널호텔",
@@ -5016,7 +5025,7 @@
       "adDepth": 10
     },
     {
-      "keyword": "천안맛집베스트",
+      "keyword": "천안생일파티",
       "from": "천안모텔",
       "volume": 70,
       "volumePc": 10,
@@ -5034,13 +5043,13 @@
       "adDepth": 7
     },
     {
-      "keyword": "천안대관",
+      "keyword": "천안팔순잔치",
       "from": "천안모텔",
       "volume": 70,
-      "volumePc": 40,
-      "volumeMobile": 30,
+      "volumePc": 10,
+      "volumeMobile": 60,
       "adComp": "높음",
-      "adDepth": 10
+      "adDepth": 7
     },
     {
       "keyword": "천안백석동소고기",
@@ -5061,13 +5070,13 @@
       "adDepth": 3
     },
     {
-      "keyword": "천안스터디룸",
+      "keyword": "무인키즈카페창업비용",
       "from": "천안술집",
       "volume": 70,
       "volumePc": 10,
       "volumeMobile": 60,
-      "adComp": "중간",
-      "adDepth": 8
+      "adComp": "높음",
+      "adDepth": 7
     },
     {
       "keyword": "의왕대형키즈카페",
@@ -5088,6 +5097,15 @@
       "adDepth": 3
     },
     {
+      "keyword": "헬스장인수",
+      "from": "미용실",
+      "volume": 70,
+      "volumePc": 10,
+      "volumeMobile": 60,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
       "keyword": "코전문이비인후과",
       "from": "미용실",
       "volume": 70,
@@ -5095,24 +5113,6 @@
       "volumeMobile": 60,
       "adComp": "높음",
       "adDepth": 7
-    },
-    {
-      "keyword": "인천이비인후과전문병원",
-      "from": "미용실",
-      "volume": 70,
-      "volumePc": 10,
-      "volumeMobile": 60,
-      "adComp": "중간",
-      "adDepth": 4
-    },
-    {
-      "keyword": "녹번동헬스장",
-      "from": "미용실",
-      "volume": 70,
-      "volumePc": 10,
-      "volumeMobile": 60,
-      "adComp": "높음",
-      "adDepth": 3
     },
     {
       "keyword": "외도헬스장",
@@ -5151,7 +5151,25 @@
       "adDepth": 3
     },
     {
-      "keyword": "천안생일파티",
+      "keyword": "소노벨천안패키지",
+      "from": "목천",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 8
+    },
+    {
+      "keyword": "천안시원룸",
+      "from": "목천",
+      "volume": 60,
+      "volumePc": 20,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안맛집베스트",
       "from": "천안모텔",
       "volume": 60,
       "volumePc": 10,
@@ -5196,6 +5214,15 @@
       "adDepth": 3
     },
     {
+      "keyword": "불당동룸고기집",
+      "from": "천안모텔",
+      "volume": 60,
+      "volumePc": 20,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
       "keyword": "천안튀김맛집",
       "from": "천안모텔",
       "volume": 60,
@@ -5214,6 +5241,15 @@
       "adDepth": 7
     },
     {
+      "keyword": "천안아산모텔",
+      "from": "천안모텔",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
       "keyword": "에어비앤비천안",
       "from": "천안모텔",
       "volume": 60,
@@ -5221,15 +5257,6 @@
       "volumeMobile": 50,
       "adComp": "낮음",
       "adDepth": 1
-    },
-    {
-      "keyword": "천안마스터키",
-      "from": "천안술집",
-      "volume": 60,
-      "volumePc": 10,
-      "volumeMobile": 50,
-      "adComp": "낮음",
-      "adDepth": 0
     },
     {
       "keyword": "천안실내낚시",
@@ -5250,22 +5277,13 @@
       "adDepth": 1
     },
     {
-      "keyword": "무인키즈카페창업비용",
+      "keyword": "키즈카페정글짐",
       "from": "천안술집",
       "volume": 60,
-      "volumePc": 10,
-      "volumeMobile": 50,
+      "volumePc": 20,
+      "volumeMobile": 40,
       "adComp": "높음",
-      "adDepth": 7
-    },
-    {
-      "keyword": "천안프라이빗",
-      "from": "천안술집",
-      "volume": 60,
-      "volumePc": 10,
-      "volumeMobile": 50,
-      "adComp": "높음",
-      "adDepth": 3
+      "adDepth": 10
     },
     {
       "keyword": "천안아산카라반",
@@ -5275,15 +5293,6 @@
       "volumeMobile": 50,
       "adComp": "높음",
       "adDepth": 3
-    },
-    {
-      "keyword": "헬스장인수",
-      "from": "미용실",
-      "volume": 60,
-      "volumePc": 10,
-      "volumeMobile": 50,
-      "adComp": "높음",
-      "adDepth": 10
     },
     {
       "keyword": "헬스장앱",
@@ -5302,6 +5311,15 @@
       "volumeMobile": 40,
       "adComp": "높음",
       "adDepth": 10
+    },
+    {
+      "keyword": "인천이비인후과전문병원",
+      "from": "미용실",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "중간",
+      "adDepth": 4
     },
     {
       "keyword": "코성형이비인후과",
@@ -5340,13 +5358,31 @@
       "adDepth": 2
     },
     {
-      "keyword": "천안소노벨패키지",
-      "from": "목천",
-      "volume": 50,
-      "volumePc": 10,
-      "volumeMobile": 40,
-      "adComp": "중간",
+      "keyword": "헬스장홍보",
+      "from": "미용실",
+      "volume": 60,
+      "volumePc": 50,
+      "volumeMobile": 10,
+      "adComp": "높음",
       "adDepth": 7
+    },
+    {
+      "keyword": "군자동이비인후과",
+      "from": "미용실",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "두정동회식장소",
+      "from": "천안모텔",
+      "volume": 50,
+      "volumePc": 20,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 3
     },
     {
       "keyword": "천안아산레스토랑",
@@ -5376,11 +5412,11 @@
       "adDepth": 3
     },
     {
-      "keyword": "불당동룸고기집",
+      "keyword": "청당동회식",
       "from": "천안모텔",
       "volume": 50,
-      "volumePc": 10,
-      "volumeMobile": 40,
+      "volumePc": 20,
+      "volumeMobile": 30,
       "adComp": "높음",
       "adDepth": 3
     },
@@ -5421,13 +5457,13 @@
       "adDepth": 3
     },
     {
-      "keyword": "천안아산모텔",
+      "keyword": "청수동모텔",
       "from": "천안모텔",
       "volume": 50,
       "volumePc": 10,
       "volumeMobile": 40,
-      "adComp": "높음",
-      "adDepth": 7
+      "adComp": "중간",
+      "adDepth": 4
     },
     {
       "keyword": "신부동데이트코스",
@@ -5448,6 +5484,15 @@
       "adDepth": 3
     },
     {
+      "keyword": "천안마스터키",
+      "from": "천안술집",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
       "keyword": "천안역근처호텔",
       "from": "천안술집",
       "volume": 50,
@@ -5466,24 +5511,6 @@
       "adDepth": 3
     },
     {
-      "keyword": "천안아산공방",
-      "from": "천안술집",
-      "volume": 50,
-      "volumePc": 10,
-      "volumeMobile": 40,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "키즈카페정글짐",
-      "from": "천안술집",
-      "volume": 50,
-      "volumePc": 10,
-      "volumeMobile": 40,
-      "adComp": "높음",
-      "adDepth": 10
-    },
-    {
       "keyword": "천안셀프사진",
       "from": "천안술집",
       "volume": 50,
@@ -5500,6 +5527,15 @@
       "volumeMobile": 40,
       "adComp": "높음",
       "adDepth": 9
+    },
+    {
+      "keyword": "천안아산파티룸",
+      "from": "천안술집",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 7
     },
     {
       "keyword": "운정무인키즈카페",
@@ -5574,6 +5610,15 @@
       "adDepth": 2
     },
     {
+      "keyword": "이비인후과귀검사",
+      "from": "미용실",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
       "keyword": "난청전문이비인후과",
       "from": "미용실",
       "volume": 50,
@@ -5592,25 +5637,7 @@
       "adDepth": 7
     },
     {
-      "keyword": "헬스장홍보",
-      "from": "미용실",
-      "volume": 50,
-      "volumePc": 40,
-      "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
       "keyword": "프리미엄미용실",
-      "from": "미용실",
-      "volume": 50,
-      "volumePc": 10,
-      "volumeMobile": 40,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "군자동이비인후과",
       "from": "미용실",
       "volume": 50,
       "volumePc": 10,
@@ -5626,6 +5653,15 @@
       "volumeMobile": 30,
       "adComp": "높음",
       "adDepth": 9
+    },
+    {
+      "keyword": "천안소노벨패키지",
+      "from": "목천",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "중간",
+      "adDepth": 7
     },
     {
       "keyword": "천안아산역숙박",
@@ -5655,20 +5691,11 @@
       "adDepth": 3
     },
     {
-      "keyword": "두정동회식장소",
+      "keyword": "불당동분위기맛집",
       "from": "천안모텔",
       "volume": 40,
-      "volumePc": 20,
-      "volumeMobile": 20,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "청당동회식",
-      "from": "천안모텔",
-      "volume": 40,
-      "volumePc": 20,
-      "volumeMobile": 20,
+      "volumePc": 10,
+      "volumeMobile": 30,
       "adComp": "높음",
       "adDepth": 3
     },
@@ -5700,15 +5727,6 @@
       "adDepth": 6
     },
     {
-      "keyword": "청수동모텔",
-      "from": "천안모텔",
-      "volume": 40,
-      "volumePc": 10,
-      "volumeMobile": 30,
-      "adComp": "중간",
-      "adDepth": 4
-    },
-    {
       "keyword": "천안역근처모텔",
       "from": "천안모텔",
       "volume": 40,
@@ -5727,6 +5745,15 @@
       "adDepth": 10
     },
     {
+      "keyword": "키즈카페시공",
+      "from": "천안술집",
+      "volume": 40,
+      "volumePc": 20,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
       "keyword": "천안가족호텔",
       "from": "천안술집",
       "volume": 40,
@@ -5737,6 +5764,15 @@
     },
     {
       "keyword": "키즈카페양도양수",
+      "from": "천안술집",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안아산공방",
       "from": "천안술집",
       "volume": 40,
       "volumePc": 10,
@@ -5770,15 +5806,6 @@
       "volumeMobile": 30,
       "adComp": "높음",
       "adDepth": 10
-    },
-    {
-      "keyword": "천안아산파티룸",
-      "from": "천안술집",
-      "volume": 40,
-      "volumePc": 10,
-      "volumeMobile": 30,
-      "adComp": "높음",
-      "adDepth": 7
     },
     {
       "keyword": "야당역키즈카페",
@@ -5826,15 +5853,6 @@
       "adDepth": 5
     },
     {
-      "keyword": "교대역근처이비인후과",
-      "from": "미용실",
-      "volume": 40,
-      "volumePc": 10,
-      "volumeMobile": 30,
-      "adComp": "중간",
-      "adDepth": 1
-    },
-    {
       "keyword": "건국대헬스장",
       "from": "미용실",
       "volume": 40,
@@ -5871,13 +5889,13 @@
       "adDepth": 7
     },
     {
-      "keyword": "이비인후과귀검사",
+      "keyword": "헬스장요가",
       "from": "미용실",
       "volume": 40,
       "volumePc": 10,
       "volumeMobile": 30,
       "adComp": "높음",
-      "adDepth": 7
+      "adDepth": 3
     },
     {
       "keyword": "박촌헬스장",
@@ -5935,15 +5953,6 @@
     },
     {
       "keyword": "천안한식코스요리",
-      "from": "천안모텔",
-      "volume": 30,
-      "volumePc": 10,
-      "volumeMobile": 20,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "불당동분위기맛집",
       "from": "천안모텔",
       "volume": 30,
       "volumePc": 10,
@@ -6024,25 +6033,7 @@
       "adDepth": 7
     },
     {
-      "keyword": "키즈카페시공",
-      "from": "천안술집",
-      "volume": 30,
-      "volumePc": 10,
-      "volumeMobile": 20,
-      "adComp": "높음",
-      "adDepth": 7
-    },
-    {
       "keyword": "천안커플데이트",
-      "from": "천안술집",
-      "volume": 30,
-      "volumePc": 10,
-      "volumeMobile": 20,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "천안카페대관",
       "from": "천안술집",
       "volume": 30,
       "volumePc": 10,
@@ -6087,6 +6078,15 @@
       "adDepth": 2
     },
     {
+      "keyword": "키즈카페용품",
+      "from": "천안술집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
       "keyword": "천안우정사진",
       "from": "천안술집",
       "volume": 30,
@@ -6094,6 +6094,15 @@
       "volumeMobile": 20,
       "adComp": "높음",
       "adDepth": 10
+    },
+    {
+      "keyword": "두정동스튜디오",
+      "from": "천안술집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 3
     },
     {
       "keyword": "헬스장임대",
@@ -6112,6 +6121,15 @@
       "volumeMobile": 20,
       "adComp": "높음",
       "adDepth": 7
+    },
+    {
+      "keyword": "교대역근처이비인후과",
+      "from": "미용실",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "중간",
+      "adDepth": 1
     },
     {
       "keyword": "비염수술이비인후과",
@@ -6133,15 +6151,6 @@
     },
     {
       "keyword": "국우동헬스장",
-      "from": "미용실",
-      "volume": 30,
-      "volumePc": 10,
-      "volumeMobile": 20,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "헬스장요가",
       "from": "미용실",
       "volume": 30,
       "volumePc": 10,
@@ -6618,6 +6627,15 @@
       "adDepth": 2
     },
     {
+      "keyword": "천안카페대관",
+      "from": "천안술집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
       "keyword": "유명한키즈카페",
       "from": "천안술집",
       "volume": 20,
@@ -6868,24 +6886,6 @@
       "volumeMobile": 10,
       "adComp": "높음",
       "adDepth": 7
-    },
-    {
-      "keyword": "키즈카페용품",
-      "from": "천안술집",
-      "volume": 20,
-      "volumePc": 10,
-      "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 3
-    },
-    {
-      "keyword": "두정동스튜디오",
-      "from": "천안술집",
-      "volume": 20,
-      "volumePc": 10,
-      "volumeMobile": 10,
-      "adComp": "높음",
-      "adDepth": 3
     },
     {
       "keyword": "천안리마인드",
