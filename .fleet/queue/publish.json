@@ -1,0 +1,157 @@
+{
+  "site": "choan",
+  "label": "천안놀러가",
+  "domain": "cheonan.noluga.com",
+  "repo": "playskang-svg/cheonan-noluga",
+  "type": "publish",
+  "createdAt": "2026-10-06T23:08:32.575Z",
+  "updatedAt": "2026-10-06T23:08:32.575Z",
+  "createdBy": "actions/37544548976",
+  "titles": [
+    {
+      "keyword": "청당동롯데시네마",
+      "volume": 1170,
+      "grade": "1위가능",
+      "title": "청당동롯데시네마, 아이와 가기 좋은 곳과 비 오는 날 대안",
+      "hook": "가족 동선·우천 대안",
+      "intent": "가족 나들이를 계획하는 독자",
+      "alternatives": [
+        "청당동롯데시네마, 주차 되는 곳과 웨이팅 피하는 시간대",
+        "청당동롯데시네마, 동남구 vs 서북구 동선별로 고르는 법"
+      ]
+    },
+    {
+      "keyword": "여성헬스장",
+      "volume": 1280,
+      "grade": "1위가능",
+      "title": "여성헬스장, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "여성헬스장, 동남구 vs 서북구 동선별로 고르는 법",
+        "여성헬스장, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "아산키즈카페",
+      "volume": 1470,
+      "grade": "상위가능",
+      "title": "아산키즈카페, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "아산키즈카페, 동남구 vs 서북구 동선별로 고르는 법",
+        "아산키즈카페, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안쌍용도서관",
+      "volume": 1310,
+      "grade": "1위가능",
+      "title": "천안쌍용도서관, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안쌍용도서관, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안쌍용도서관, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "서현이비인후과",
+      "volume": 1270,
+      "grade": "상위가능",
+      "title": "서현이비인후과, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "서현이비인후과, 동남구 vs 서북구 동선별로 고르는 법",
+        "서현이비인후과, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "소노벨청송조식",
+      "volume": 1330,
+      "grade": "상위가능",
+      "title": "소노벨청송조식, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "소노벨청송조식, 동남구 vs 서북구 동선별로 고르는 법",
+        "소노벨청송조식, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "collected_at": "2026-10-06T23:08:32.314Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "청당동롯데시네마",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-06T23:08:32.356Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "여성헬스장",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-06T23:08:32.397Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "아산키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-06T23:08:32.438Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안쌍용도서관",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-06T23:08:32.480Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "서현이비인후과",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-06T23:08:32.539Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "소노벨청송조식",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    }
+  ]
+}
