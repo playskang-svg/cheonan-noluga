@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-10-06T23:08:32.575Z",
-  "updatedAt": "2026-10-06T23:08:32.575Z",
-  "createdBy": "actions/37544548976",
+  "updatedAt": "2026-10-07T23:39:12.256Z",
+  "createdBy": "actions/37703181251",
   "titles": [
     {
       "keyword": "청당동롯데시네마",
@@ -79,6 +79,30 @@
         "소노벨청송조식, 동남구 vs 서북구 동선별로 고르는 법",
         "소노벨청송조식, 아이와 가기 좋은 곳과 비 오는 날 대안"
       ]
+    },
+    {
+      "keyword": "천안룸식당",
+      "volume": 1480,
+      "grade": "상위가능",
+      "title": "천안룸식당, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안룸식당, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안룸식당, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "불광역미용실",
+      "volume": 1290,
+      "grade": "상위가능",
+      "title": "불광역미용실, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "불광역미용실, 동남구 vs 서북구 동선별로 고르는 법",
+        "불광역미용실, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
     }
   ],
   "links": [
@@ -147,6 +171,82 @@
       "site": "choan",
       "domain": "cheonan.noluga.com",
       "keyword": "소노벨청송조식",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-07T23:39:11.972Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "청당동롯데시네마",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-07T23:39:12.017Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "여성헬스장",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-07T23:39:12.066Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안쌍용도서관",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-07T23:39:12.110Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "서현이비인후과",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-07T23:39:12.164Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안룸식당",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-07T23:39:12.219Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "불광역미용실",
       "slug": null,
       "internal": [],
       "external": [],
