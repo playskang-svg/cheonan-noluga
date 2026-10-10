@@ -1,7 +1,7 @@
 {
   "site": "choan",
   "domain": "cheonan.noluga.com",
-  "checkedAt": "2026-10-03T22:10:05.750Z",
+  "checkedAt": "2026-10-10T22:37:10.776Z",
   "engine": "naver",
   "results": [
     {
@@ -94,7 +94,28 @@
     },
     {
       "keyword": "천안감성숙소",
-      "hit": false
+      "hit": true,
+      "rank": 4,
+      "block": "웹사이트",
+      "title": "천안감성숙소, 실내 대형 자쿠지와 독채 테라스 예약 전 온수 추가금 확인법 | 천안놀러가 (noluga)",
+      "urls": [
+        "https://cheonan.noluga.com/articles/cheonan-emotional-stay-airbnb-guide",
+        "https://cheonan.noluga.com/stay"
+      ],
+      "items": [
+        {
+          "url": "https://cheonan.noluga.com/articles/cheonan-emotional-stay-airbnb-guide",
+          "title": "천안감성숙소, 실내 대형 자쿠지와 독채 테라스 예약 전 온수 추가금 확인법 | 천안놀러가 (noluga)",
+          "rank": 4,
+          "block": "웹사이트"
+        },
+        {
+          "url": "https://cheonan.noluga.com/stay",
+          "title": "천안 숙소·호텔 실시간 가격비교 &amp; 감성스테이 | 천안놀러가 (noluga)",
+          "rank": 5,
+          "block": "기타"
+        }
+      ]
     },
     {
       "keyword": "소노벨",
