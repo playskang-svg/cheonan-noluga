@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-10-10T22:39:09.597Z",
-  "updatedAt": "2026-10-10T22:39:09.597Z",
-  "createdBy": "actions/38092027414",
+  "updatedAt": "2026-10-11T23:00:08.480Z",
+  "createdBy": "actions/38182414271",
   "titles": [
     {
       "keyword": "천안쌍용도서관",
@@ -67,6 +67,18 @@
         "서현이비인후과, 동남구 vs 서북구 동선별로 고르는 법",
         "서현이비인후과, 아이와 가기 좋은 곳과 비 오는 날 대안"
       ]
+    },
+    {
+      "keyword": "목천맛집",
+      "volume": 1220,
+      "grade": "1위가능",
+      "title": "목천맛집, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "목천맛집, 동남구 vs 서북구 동선별로 고르는 법",
+        "목천맛집, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
     }
   ],
   "links": [
@@ -126,6 +138,87 @@
     },
     {
       "collected_at": "2026-10-10T22:39:09.562Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "서현이비인후과",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-11T23:00:08.314Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안쌍용도서관",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-11T23:00:08.341Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "여성헬스장",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-11T23:00:08.370Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "목천맛집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "독립기념관 공식 사이트",
+          "url": "https://i815.or.kr"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-11T23:00:08.399Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "수원정자동미용실",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "수원시청 공식 포털 (생활/민원)",
+          "url": "https://www.suwon.go.kr"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-11T23:00:08.425Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "소노벨청송조식",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-11T23:00:08.454Z",
       "site": "choan",
       "domain": "cheonan.noluga.com",
       "keyword": "서현이비인후과",
