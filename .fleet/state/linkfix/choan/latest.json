@@ -3,23 +3,23 @@
   "label": "천안놀러가",
   "domain": "cheonan.noluga.com",
   "repo": "playskang-svg/cheonan-noluga",
-  "scannedAt": "2026-10-12T01:27:42.633Z",
+  "scannedAt": "2026-10-13T03:07:14.696Z",
   "pagesCrawled": 94,
   "sitemapUrls": 57,
   "externalChecked": 50,
   "summary": {
-    "high": 2,
+    "high": 1,
     "medium": 2
   },
-  "occurrences": 206,
+  "occurrences": 207,
   "findings": [
     {
       "severity": "high",
       "kind": "empty-href",
       "scope": "site-wide",
       "page": "https://cheonan.noluga.com (전역)",
-      "occurrences": 96,
-      "pages": 81,
+      "occurrences": 97,
+      "pages": 82,
       "hrefs": [
         "#"
       ],
@@ -49,23 +49,15 @@
           "nav": true
         }
       ],
-      "note": "81쪽 96건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
-    },
-    {
-      "severity": "high",
-      "kind": "page-dead",
-      "page": "https://cheonan.noluga.com/theme/아이와가볼만한곳",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+      "note": "82쪽 97건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
     },
     {
       "severity": "medium",
       "kind": "canonical-mismatch",
       "scope": "site-wide",
       "page": "https://cheonan.noluga.com (전역)",
-      "occurrences": 72,
-      "pages": 72,
+      "occurrences": 73,
+      "pages": 73,
       "hrefs": [],
       "examples": [
         {
@@ -93,7 +85,7 @@
           "nav": false
         }
       ],
-      "note": "72쪽 72건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
+      "note": "73쪽 73건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
     },
     {
       "severity": "medium",
@@ -597,6 +589,15 @@
         "severity": "high",
         "kind": "empty-href",
         "page": "https://cheonan.noluga.com/dong/수신면",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/theme/아이와가볼만한곳",
         "href": "#",
         "text": "제휴·광고 문의",
         "nav": true,
@@ -1222,6 +1223,13 @@
         "kind": "canonical-mismatch",
         "page": "https://cheonan.noluga.com/dong/수신면",
         "canonical": "https://chonan-dongnamgu.noluga.com/dong",
+        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+      },
+      {
+        "severity": "medium",
+        "kind": "canonical-mismatch",
+        "page": "https://cheonan.noluga.com/theme/아이와가볼만한곳",
+        "canonical": "https://cheonan.noluga.com/theme",
         "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
       },
       {
