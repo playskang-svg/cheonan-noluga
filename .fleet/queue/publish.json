@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-10-14T22:22:20.306Z",
-  "updatedAt": "2026-10-14T22:22:20.307Z",
-  "createdBy": "actions/38646786176",
+  "updatedAt": "2026-10-15T22:25:53.281Z",
+  "createdBy": "actions/38816666351",
   "titles": [
     {
       "keyword": "청당동롯데시네마",
@@ -78,6 +78,18 @@
       "alternatives": [
         "서현이비인후과, 동남구 vs 서북구 동선별로 고르는 법",
         "서현이비인후과, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안맛집추천",
+      "volume": 1460,
+      "grade": "1위가능",
+      "title": "천안맛집추천, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안맛집추천, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안맛집추천, 아이와 가기 좋은 곳과 비 오는 날 대안"
       ]
     }
   ],
@@ -154,6 +166,92 @@
     },
     {
       "collected_at": "2026-10-14T22:22:20.270Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "서현이비인후과",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-15T22:25:53.003Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안쌍용도서관",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-15T22:25:53.045Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안오피스텔",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-15T22:25:53.089Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "여성헬스장",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-15T22:25:53.136Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "두정동여권사진",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "Visit Japan Web (디지털청 입국·세관)",
+          "url": "https://www.vjw.digital.go.kr"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-15T22:25:53.196Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안맛집추천",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-15T22:25:53.244Z",
       "site": "choan",
       "domain": "cheonan.noluga.com",
       "keyword": "서현이비인후과",
