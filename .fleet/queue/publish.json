@@ -1,0 +1,181 @@
+{
+  "site": "choan",
+  "label": "천안놀러가",
+  "domain": "cheonan.noluga.com",
+  "repo": "playskang-svg/cheonan-noluga",
+  "type": "publish",
+  "createdAt": "2026-11-12T01:36:12.214Z",
+  "updatedAt": "2026-11-12T01:36:12.214Z",
+  "createdBy": "actions/43135242171",
+  "titles": [
+    {
+      "keyword": "천안맛집추천",
+      "volume": 1290,
+      "grade": "1위가능",
+      "title": "천안맛집추천, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안맛집추천, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안맛집추천, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "유아키즈카페",
+      "volume": 1250,
+      "grade": "1위가능",
+      "title": "유아키즈카페, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "유아키즈카페, 동남구 vs 서북구 동선별로 고르는 법",
+        "유아키즈카페, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "수원이비인후과",
+      "volume": 1470,
+      "grade": "상위가능",
+      "title": "수원이비인후과, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "수원이비인후과, 동남구 vs 서북구 동선별로 고르는 법",
+        "수원이비인후과, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안파스타",
+      "volume": 1380,
+      "grade": "1위가능",
+      "title": "천안파스타, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안파스타, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안파스타, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "충남천안날씨",
+      "volume": 1480,
+      "grade": "상위가능",
+      "title": "충남천안날씨, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "충남천안날씨, 동남구 vs 서북구 동선별로 고르는 법",
+        "충남천안날씨, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안키즈펜션",
+      "volume": 1220,
+      "grade": "상위가능",
+      "title": "천안키즈펜션, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안키즈펜션, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안키즈펜션, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "collected_at": "2026-11-12T01:36:11.952Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안맛집추천",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-12T01:36:11.996Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "유아키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-12T01:36:12.042Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "수원이비인후과",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "수원시청 공식 포털 (생활/민원)",
+          "url": "https://www.suwon.go.kr"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-12T01:36:12.086Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안파스타",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-12T01:36:12.132Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "충남천안날씨",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "일본 기상청 (날씨·지진·태풍)",
+          "url": "https://www.jma.go.jp/jma/indexe.html"
+        },
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-12T01:36:12.175Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안키즈펜션",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    }
+  ]
+}
