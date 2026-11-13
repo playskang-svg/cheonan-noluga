@@ -1,3 +1,10 @@
+// 동네 페이지 → 관련 상세 글 연결 (2026-11-13)
+window.DONG_GUIDE_LINKS = {
+  '신불당': { href: '/articles/sinbuldang-food-guide', label: '신불당 맛집 5곳 정리' },
+  '불당동': { href: '/articles/sinbuldang-food-guide', label: '신불당 맛집 5곳 정리' },
+  '신부동': { href: '/articles/sinbudong-things-to-do', label: '신부동 놀거리 반나절 코스' }
+};
+
 // Mobile navigation toggle
 var btn = document.getElementById('menuToggle');
 var nav = document.getElementById('navLinks');
