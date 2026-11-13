@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-11-12T01:36:12.214Z",
-  "updatedAt": "2026-11-12T01:36:12.214Z",
-  "createdBy": "actions/43135242171",
+  "updatedAt": "2026-11-13T00:32:59.506Z",
+  "createdBy": "actions/43337500264",
   "titles": [
     {
       "keyword": "천안맛집추천",
@@ -78,6 +78,30 @@
       "alternatives": [
         "천안키즈펜션, 동남구 vs 서북구 동선별로 고르는 법",
         "천안키즈펜션, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안소노벨맛집",
+      "volume": 1360,
+      "grade": "상위가능",
+      "title": "천안소노벨맛집, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안소노벨맛집, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안소노벨맛집, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안한우맛집",
+      "volume": 1260,
+      "grade": "상위가능",
+      "title": "천안한우맛집, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안한우맛집, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안한우맛집, 아이와 가기 좋은 곳과 비 오는 날 대안"
       ]
     }
   ],
@@ -166,6 +190,101 @@
       "site": "choan",
       "domain": "cheonan.noluga.com",
       "keyword": "천안키즈펜션",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-13T00:32:59.239Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안맛집추천",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-13T00:32:59.281Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "유아키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-13T00:32:59.328Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안파스타",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-13T00:32:59.383Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안소노벨맛집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-13T00:32:59.425Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "충남천안날씨",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "일본 기상청 (날씨·지진·태풍)",
+          "url": "https://www.jma.go.jp/jma/indexe.html"
+        },
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-13T00:32:59.468Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안한우맛집",
       "slug": null,
       "internal": [],
       "external": [
