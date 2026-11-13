@@ -168,8 +168,59 @@ if (btn && nav) {
       }
     });
 
+    // 2026-11-13 검색 의도 보강: 질문형 소제목, 요약표, FAQ, 동네별 캐노니컬·설명 (네이버 노출 하락·신불당 1페이지 진입 대응)
+    (function enrichDongIntent() {
+      var nm = data.name;
+      var heads = document.querySelectorAll('#treeGrid .tree-node-title');
+      var qs = [nm + ' 가볼만한곳·놀거리는 어디?', nm + ' 맛집·카페는 어디가 좋을까?', nm + ' 근처 숙소와 교통은?', nm + ' 생활 상권은 어떤 분위기?'];
+      heads.forEach(function(el, i) { if (qs[i]) el.textContent = qs[i]; });
+      var esc = function(s) { return String(s || '').replace(/[&<>"]/g, function(c) { return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]; }); };
+      var places = (data.places || []).map(function(p) { return p.name; });
+      var foods = (data.food || []).map(function(f) { return f.name + '(' + f.menu + ')'; });
+      var rows = [];
+      (data.places || []).forEach(function(p) { rows.push(['놀거리', p.name, p.sub || p.desc]); });
+      (data.food || []).forEach(function(f) { rows.push(['맛집·카페', f.name, f.menu + (f.score ? ' · 네이버 평점 ' + f.score : '')]); });
+      var faq = [
+        { q: nm + '에서 처음 가면 어디부터 볼까요?', a: places.length ? places.slice(0, 2).join(', ') + '부터 둘러보면 ' + nm + '의 분위기를 빠르게 알 수 있습니다.' : data.tagline },
+        { q: nm + ' 맛집은 어떤 메뉴가 많나요?', a: foods.length ? foods.join(', ') + ' 등이 자주 찾는 곳입니다. 영업시간·휴무는 방문 전 네이버 지도에서 확인하세요.' : '' },
+        { q: nm + ' 근처에 묵을 곳이 있나요?', a: data.stay || '' }
+      ].filter(function(x) { return x.a; });
+      var box = document.getElementById('dongIntent');
+      if (!box) {
+        box = document.createElement('section');
+        box.id = 'dongIntent';
+        box.className = 'dong-intent';
+        box.style.cssText = 'margin:22px 0 0;padding:18px;border:1px solid var(--line);border-radius:4px;background:#fff;';
+        var grid = document.getElementById('treeGrid');
+        if (grid && grid.parentNode) grid.parentNode.insertBefore(box, grid.nextSibling);
+      }
+      box.innerHTML =
+        '<h2 style="font-size:18px;margin:0 0 8px;">' + esc(nm) + ' 한눈에 정리: 놀거리·맛집 어디로?</h2>' +
+        '<p style="font-size:14px;line-height:1.7;margin:0 0 12px;">' + esc(data.tagline) + '. 아래 표는 ' + esc(nm) + '에서 먼저 찾는 놀거리와 맛집을 한 줄씩 정리한 것입니다.</p>' +
+        '<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:13.5px;">' +
+        '<thead><tr><th style="text-align:left;border-bottom:2px solid var(--line);padding:6px;">구분</th><th style="text-align:left;border-bottom:2px solid var(--line);padding:6px;">이름</th><th style="text-align:left;border-bottom:2px solid var(--line);padding:6px;">한 줄 메모</th></tr></thead><tbody>' +
+        rows.map(function(r) { return '<tr><td style="border-bottom:1px solid var(--line);padding:6px;white-space:nowrap;">' + esc(r[0]) + '</td><td style="border-bottom:1px solid var(--line);padding:6px;">' + esc(r[1]) + '</td><td style="border-bottom:1px solid var(--line);padding:6px;">' + esc(r[2]) + '</td></tr>'; }).join('') +
+        '</tbody></table></div>' +
+        '<p style="font-size:12px;color:var(--ink-soft);margin:8px 0 14px;">2026년 11월 기준 정리. 평점·영업시간은 바뀔 수 있으니 방문 전 네이버 지도에서 다시 확인하세요.</p>' +
+        '<h2 style="font-size:17px;margin:6px 0 8px;">' + esc(nm) + ' 자주 묻는 질문</h2>' +
+        faq.map(function(f) { return '<h3 style="font-size:14.5px;margin:10px 0 4px;">' + esc(f.q) + '</h3><p style="font-size:14px;line-height:1.7;margin:0;">' + esc(f.a) + '</p>'; }).join('') +
+        (window.DONG_GUIDE_LINKS && window.DONG_GUIDE_LINKS[nm] ? '<p style="margin:14px 0 0;font-size:14px;">더 자세한 코스는 <a href="' + window.DONG_GUIDE_LINKS[nm].href + '">' + esc(window.DONG_GUIDE_LINKS[nm].label) + '</a>에서 이어서 볼 수 있습니다.</p>' : '');
+      var onDongPath = /^\/dong\/[^/]+\/?$/.test(window.location.pathname);
+      var url = 'https://cheonan.noluga.com' + (onDongPath ? '/dong/' + encodeURIComponent(nm) : '/dong');
+      var link = document.querySelector('link[rel="canonical"]');
+      if (!link) { link = document.createElement('link'); link.rel = 'canonical'; document.head.appendChild(link); }
+      link.href = url;
+      var ogu = document.querySelector('meta[property="og:url"]'); if (ogu) ogu.setAttribute('content', url);
+      var desc = '천안 ' + nm + ' 가볼만한곳·놀거리와 맛집·카페, 숙소·교통을 표와 FAQ로 정리했습니다. ' + (places.slice(0, 2).join(', ') || '') + ' 등 2026년 11월 기준.';
+      var md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute('content', desc);
+      var old = document.getElementById('dongFaqLd'); if (old) old.remove();
+      var ld = document.createElement('script'); ld.type = 'application/ld+json'; ld.id = 'dongFaqLd';
+      ld.text = JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(function(f) { return { '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } }; }) });
+      document.head.appendChild(ld);
+    })();
+
     // 메타 타이틀 동적 변경
-    document.title = '천안 ' + data.name + ' 가볼만한곳·맛집·숙소 Tree 가이드 | 천안놀러가';
+    document.title = '천안 ' + data.name + ' 가볼만한곳·놀거리·맛집, 어디로 갈까? | 천안놀러가';
 
     // 헤더 메뉴 & CTA를 현재 동네 컨텍스트로 연결 (모든 메뉴가 이 동네 중심으로)
     var dongParam = '?dong=' + encodeURIComponent(data.name);
