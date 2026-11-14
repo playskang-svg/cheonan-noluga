@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-11-12T01:36:12.214Z",
-  "updatedAt": "2026-11-13T00:32:59.506Z",
-  "createdBy": "actions/43337500264",
+  "updatedAt": "2026-11-14T00:24:26.874Z",
+  "createdBy": "actions/43533586832",
   "titles": [
     {
       "keyword": "천안맛집추천",
@@ -102,6 +102,30 @@
       "alternatives": [
         "천안한우맛집, 동남구 vs 서북구 동선별로 고르는 법",
         "천안한우맛집, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "수원정자동미용실",
+      "volume": 1280,
+      "grade": "상위가능",
+      "title": "수원정자동미용실, 아이와 가기 좋은 곳과 비 오는 날 대안",
+      "hook": "가족 동선·우천 대안",
+      "intent": "가족 나들이를 계획하는 독자",
+      "alternatives": [
+        "수원정자동미용실, 주차 되는 곳과 웨이팅 피하는 시간대",
+        "수원정자동미용실, 동남구 vs 서북구 동선별로 고르는 법"
+      ]
+    },
+    {
+      "keyword": "천안코스요리",
+      "volume": 1220,
+      "grade": "상위가능",
+      "title": "천안코스요리, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안코스요리, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안코스요리, 아이와 가기 좋은 곳과 비 오는 날 대안"
       ]
     }
   ],
@@ -285,6 +309,102 @@
       "site": "choan",
       "domain": "cheonan.noluga.com",
       "keyword": "천안한우맛집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-14T00:24:26.702Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안맛집추천",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-14T00:24:26.732Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "수원정자동미용실",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "수원시청 공식 포털 (생활/민원)",
+          "url": "https://www.suwon.go.kr"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-14T00:24:26.762Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안파스타",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-14T00:24:26.790Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안한우맛집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-14T00:24:26.821Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안키즈펜션",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-14T00:24:26.850Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안코스요리",
       "slug": null,
       "internal": [],
       "external": [
