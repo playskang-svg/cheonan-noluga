@@ -3,24 +3,24 @@
   "label": "천안놀러가",
   "domain": "cheonan.noluga.com",
   "repo": "playskang-svg/cheonan-noluga",
-  "scannedAt": "2026-11-14T02:33:06.126Z",
-  "pagesCrawled": 97,
-  "sitemapUrls": 60,
-  "externalChecked": 56,
+  "scannedAt": "2026-11-18T03:48:03.579Z",
+  "pagesCrawled": 99,
+  "sitemapUrls": 62,
+  "externalChecked": 72,
   "summary": {
     "high": 1,
-    "medium": 10,
+    "medium": 13,
     "low": 1
   },
-  "occurrences": 220,
+  "occurrences": 231,
   "findings": [
     {
       "severity": "high",
       "kind": "empty-href",
       "scope": "site-wide",
       "page": "https://cheonan.noluga.com (전역)",
-      "occurrences": 109,
-      "pages": 85,
+      "occurrences": 117,
+      "pages": 87,
       "hrefs": [
         "#"
       ],
@@ -50,7 +50,7 @@
           "nav": true
         }
       ],
-      "note": "85쪽 109건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
+      "note": "87쪽 117건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
     },
     {
       "severity": "medium",
@@ -110,12 +110,41 @@
     },
     {
       "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://cheonan.noluga.com/articles/cheonan-walnut-cake-guide",
+      "href": "http://cheonan.grandculture.net/cheonan/toc/GC04500016",
+      "text": "디지털천안문화대전: 호두의 전래와 천안 명물 호두과자",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
       "kind": "dead-external-link",
       "page": "https://cheonan.noluga.com/articles/sinbuldang-food-guide",
       "href": "https://polle.com/place/58h1nC/%EC%86%94%EC%86%A5",
       "status": 404,
       "refs": 1,
       "text": "뽈레: 솔솥 천안불당점 메뉴",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://cheonan.noluga.com/articles/cheonan-walnut-cake-guide",
+      "href": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?VdkVgwKey=16%2C03980000%2C34&pageNo=1_1_1_0",
+      "status": 400,
+      "refs": 1,
+      "text": "국가유산포털: 천안 광덕사 호두나무",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://cheonan.noluga.com/articles/byeongcheon-sundae-street-guide",
+      "href": "https://www.chungnam.go.kr/cnportal/media/article/view.do?articleNo=MD0003338532&menuNo=500190&pageIndex=",
+      "status": 404,
+      "refs": 1,
+      "text": "충청남도 누리집: 백년가게 청화집 방문기",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
@@ -836,6 +865,78 @@
         "severity": "high",
         "kind": "empty-href",
         "page": "https://cheonan.noluga.com/articles/cheonan-date-course-guide",
+        "href": "#",
+        "text": "봉명동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/cheonan-walnut-cake-guide",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/cheonan-walnut-cake-guide",
+        "href": "#",
+        "text": "신부동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/cheonan-walnut-cake-guide",
+        "href": "#",
+        "text": "청수동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/cheonan-walnut-cake-guide",
+        "href": "#",
+        "text": "봉명동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/byeongcheon-sundae-street-guide",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/byeongcheon-sundae-street-guide",
+        "href": "#",
+        "text": "신부동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/byeongcheon-sundae-street-guide",
+        "href": "#",
+        "text": "청수동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/byeongcheon-sundae-street-guide",
         "href": "#",
         "text": "봉명동",
         "nav": true,
