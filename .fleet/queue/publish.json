@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-11-17T02:32:34.470Z",
-  "updatedAt": "2026-11-19T01:17:40.852Z",
-  "createdBy": "actions/44435372610",
+  "updatedAt": "2026-11-20T01:20:53.404Z",
+  "createdBy": "actions/44652494905",
   "titles": [
     {
       "keyword": "유아키즈카페",
@@ -102,6 +102,42 @@
       "alternatives": [
         "소노벨청송조식, 동남구 vs 서북구 동선별로 고르는 법",
         "소노벨청송조식, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안한식맛집",
+      "volume": 1350,
+      "grade": "1위가능",
+      "title": "천안한식맛집, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안한식맛집, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안한식맛집, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "목천맛집",
+      "volume": 1280,
+      "grade": "1위가능",
+      "title": "목천맛집, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "목천맛집, 동남구 vs 서북구 동선별로 고르는 법",
+        "목천맛집, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "불당동삼겹살",
+      "volume": 1430,
+      "grade": "상위가능",
+      "title": "불당동삼겹살, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "불당동삼겹살, 동남구 vs 서북구 동선별로 고르는 법",
+        "불당동삼겹살, 아이와 가기 좋은 곳과 비 오는 날 대안"
       ]
     }
   ],
@@ -360,6 +396,92 @@
           "url": "https://www.cheonan.go.kr/tour.do"
         }
       ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-20T01:20:53.231Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "유아키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-20T01:20:53.261Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안한식맛집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-20T01:20:53.290Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안파스타",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-20T01:20:53.317Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안고깃집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-20T01:20:53.345Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "목천맛집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "독립기념관 공식 사이트",
+          "url": "https://i815.or.kr"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-20T01:20:53.376Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "불당동삼겹살",
+      "slug": null,
+      "internal": [],
+      "external": [],
       "affiliate": [],
       "coupang": []
     }
