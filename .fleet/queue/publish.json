@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-12-05T01:54:33.519Z",
-  "updatedAt": "2026-12-06T01:01:54.612Z",
-  "createdBy": "actions/47590629154",
+  "updatedAt": "2026-12-07T01:17:04.187Z",
+  "createdBy": "actions/47727624811",
   "titles": [
     {
       "keyword": "천안키즈펜션",
@@ -90,6 +90,18 @@
       "alternatives": [
         "이비인후과병원, 동남구 vs 서북구 동선별로 고르는 법",
         "이비인후과병원, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안맛집추천",
+      "volume": 1200,
+      "grade": "1위가능",
+      "title": "천안맛집추천, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안맛집추천, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안맛집추천, 아이와 가기 좋은 곳과 비 오는 날 대안"
       ]
     }
   ],
@@ -242,6 +254,92 @@
     },
     {
       "collected_at": "2026-12-06T01:01:54.572Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안파스타",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-07T01:17:04.001Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안키즈펜션",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-07T01:17:04.030Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "서현이비인후과",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-07T01:17:04.062Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "옥정키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-07T01:17:04.092Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안레스토랑",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-07T01:17:04.125Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안맛집추천",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-07T01:17:04.158Z",
       "site": "choan",
       "domain": "cheonan.noluga.com",
       "keyword": "천안파스타",
