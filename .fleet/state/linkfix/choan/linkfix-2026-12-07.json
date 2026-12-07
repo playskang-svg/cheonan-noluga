@@ -3,23 +3,24 @@
   "label": "천안놀러가",
   "domain": "cheonan.noluga.com",
   "repo": "playskang-svg/cheonan-noluga",
-  "scannedAt": "2026-09-12T00:25:06.992Z",
-  "pagesCrawled": 88,
-  "sitemapUrls": 52,
-  "externalChecked": 48,
+  "scannedAt": "2026-12-07T03:39:38.375Z",
+  "pagesCrawled": 99,
+  "sitemapUrls": 62,
+  "externalChecked": 72,
   "summary": {
     "high": 1,
-    "medium": 2
+    "medium": 13,
+    "low": 1
   },
-  "occurrences": 157,
+  "occurrences": 231,
   "findings": [
     {
       "severity": "high",
       "kind": "empty-href",
       "scope": "site-wide",
       "page": "https://cheonan.noluga.com (전역)",
-      "occurrences": 84,
-      "pages": 69,
+      "occurrences": 117,
+      "pages": 87,
       "hrefs": [
         "#"
       ],
@@ -49,43 +50,102 @@
           "nav": true
         }
       ],
-      "note": "69쪽 84건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
+      "note": "87쪽 117건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
     },
     {
       "severity": "medium",
       "kind": "canonical-mismatch",
-      "scope": "site-wide",
-      "page": "https://cheonan.noluga.com (전역)",
-      "occurrences": 36,
-      "pages": 36,
-      "hrefs": [],
-      "examples": [
-        {
-          "page": "https://cheonan.noluga.com/dong/불당동",
-          "href": null,
-          "text": null,
-          "nav": false
-        },
-        {
-          "page": "https://cheonan.noluga.com/dong/신불당",
-          "href": null,
-          "text": null,
-          "nav": false
-        },
-        {
-          "page": "https://cheonan.noluga.com/dong/두정동",
-          "href": null,
-          "text": null,
-          "nav": false
-        },
-        {
-          "page": "https://cheonan.noluga.com/dong/성성동",
-          "href": null,
-          "text": null,
-          "nav": false
-        }
-      ],
-      "note": "36쪽 36건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
+      "page": "https://cheonan.noluga.com/theme/아이와가볼만한곳",
+      "canonical": "https://cheonan.noluga.com/theme",
+      "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+    },
+    {
+      "severity": "medium",
+      "kind": "canonical-mismatch",
+      "page": "https://cheonan.noluga.com/theme/실내가볼만한곳",
+      "canonical": "https://cheonan.noluga.com/theme",
+      "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+    },
+    {
+      "severity": "medium",
+      "kind": "canonical-mismatch",
+      "page": "https://cheonan.noluga.com/theme/데이트가볼만한곳",
+      "canonical": "https://cheonan.noluga.com/theme",
+      "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+    },
+    {
+      "severity": "medium",
+      "kind": "canonical-mismatch",
+      "page": "https://cheonan.noluga.com/theme/근교가볼만한곳",
+      "canonical": "https://cheonan.noluga.com/theme",
+      "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+    },
+    {
+      "severity": "medium",
+      "kind": "canonical-mismatch",
+      "page": "https://cheonan.noluga.com/theme/%EC%95%84%EC%9D%B4%EC%99%80%EA%B0%80%EB%B3%BC%EB%A7%8C%ED%95%9C%EA%B3%B3",
+      "canonical": "https://cheonan.noluga.com/theme",
+      "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+    },
+    {
+      "severity": "medium",
+      "kind": "canonical-mismatch",
+      "page": "https://cheonan.noluga.com/theme/%EC%8B%A4%EB%82%B4%EA%B0%80%EB%B3%BC%EB%A7%8C%ED%95%9C%EA%B3%B3",
+      "canonical": "https://cheonan.noluga.com/theme",
+      "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+    },
+    {
+      "severity": "medium",
+      "kind": "canonical-mismatch",
+      "page": "https://cheonan.noluga.com/theme/%EA%B7%BC%EA%B5%90%EA%B0%80%EB%B3%BC%EB%A7%8C%ED%95%9C%EA%B3%B3",
+      "canonical": "https://cheonan.noluga.com/theme",
+      "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+    },
+    {
+      "severity": "medium",
+      "kind": "canonical-mismatch",
+      "page": "https://cheonan.noluga.com/theme/%EB%8D%B0%EC%9D%B4%ED%8A%B8%EA%B0%80%EB%B3%BC%EB%A7%8C%ED%95%9C%EA%B3%B3",
+      "canonical": "https://cheonan.noluga.com/theme",
+      "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://cheonan.noluga.com/articles/cheonan-walnut-cake-guide",
+      "href": "http://cheonan.grandculture.net/cheonan/toc/GC04500016",
+      "text": "디지털천안문화대전: 호두의 전래와 천안 명물 호두과자",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://cheonan.noluga.com/articles/sinbuldang-food-guide",
+      "href": "https://polle.com/place/58h1nC/%EC%86%94%EC%86%A5",
+      "status": 404,
+      "refs": 1,
+      "text": "뽈레: 솔솥 천안불당점 메뉴",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://cheonan.noluga.com/articles/cheonan-walnut-cake-guide",
+      "href": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?VdkVgwKey=16%2C03980000%2C34&pageNo=1_1_1_0",
+      "status": 400,
+      "refs": 1,
+      "text": "국가유산포털: 천안 광덕사 호두나무",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://cheonan.noluga.com/articles/byeongcheon-sundae-street-guide",
+      "href": "https://www.chungnam.go.kr/cnportal/media/article/view.do?articleNo=MD0003338532&menuNo=500190&pageIndex=",
+      "status": 404,
+      "refs": 1,
+      "text": "충청남도 누리집: 백년가게 청화집 방문기",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
       "severity": "medium",
@@ -122,6 +182,42 @@
         }
       ],
       "note": "37쪽 37건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
+    },
+    {
+      "severity": "low",
+      "kind": "no-canonical",
+      "scope": "site-wide",
+      "page": "https://cheonan.noluga.com (전역)",
+      "occurrences": 65,
+      "pages": 65,
+      "hrefs": [],
+      "examples": [
+        {
+          "page": "https://cheonan.noluga.com/dong/불당동",
+          "href": null,
+          "text": null,
+          "nav": false
+        },
+        {
+          "page": "https://cheonan.noluga.com/dong/신불당",
+          "href": null,
+          "text": null,
+          "nav": false
+        },
+        {
+          "page": "https://cheonan.noluga.com/dong/두정동",
+          "href": null,
+          "text": null,
+          "nav": false
+        },
+        {
+          "page": "https://cheonan.noluga.com/dong/성성동",
+          "href": null,
+          "text": null,
+          "nav": false
+        }
+      ],
+      "note": "65쪽 65건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
     }
   ],
   "detail": {
@@ -597,6 +693,285 @@
       {
         "severity": "high",
         "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/theme/아이와가볼만한곳",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/theme/실내가볼만한곳",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/theme/데이트가볼만한곳",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/theme/근교가볼만한곳",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/dokrip-memorial-maple-forest-guide",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/cheonan-townhall-sky-observatory-guide",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/arario-gallery-sculpture-park-guide",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/gwangdeoksan-valley-hiking-guide",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/sinbuldang-food-guide",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/sinbuldang-food-guide",
+        "href": "#",
+        "text": "신부동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/sinbuldang-food-guide",
+        "href": "#",
+        "text": "청수동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/sinbuldang-food-guide",
+        "href": "#",
+        "text": "봉명동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/sinbudong-things-to-do",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/sinbudong-things-to-do",
+        "href": "#",
+        "text": "신부동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/sinbudong-things-to-do",
+        "href": "#",
+        "text": "청수동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/sinbudong-things-to-do",
+        "href": "#",
+        "text": "봉명동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/cheonan-date-course-guide",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/cheonan-date-course-guide",
+        "href": "#",
+        "text": "신부동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/cheonan-date-course-guide",
+        "href": "#",
+        "text": "청수동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/cheonan-date-course-guide",
+        "href": "#",
+        "text": "봉명동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/cheonan-walnut-cake-guide",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/cheonan-walnut-cake-guide",
+        "href": "#",
+        "text": "신부동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/cheonan-walnut-cake-guide",
+        "href": "#",
+        "text": "청수동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/cheonan-walnut-cake-guide",
+        "href": "#",
+        "text": "봉명동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/byeongcheon-sundae-street-guide",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/byeongcheon-sundae-street-guide",
+        "href": "#",
+        "text": "신부동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/byeongcheon-sundae-street-guide",
+        "href": "#",
+        "text": "청수동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/articles/byeongcheon-sundae-street-guide",
+        "href": "#",
+        "text": "봉명동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/theme/%EC%95%84%EC%9D%B4%EC%99%80%EA%B0%80%EB%B3%BC%EB%A7%8C%ED%95%9C%EA%B3%B3",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/theme/%EC%8B%A4%EB%82%B4%EA%B0%80%EB%B3%BC%EB%A7%8C%ED%95%9C%EA%B3%B3",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/theme/%EA%B7%BC%EA%B5%90%EA%B0%80%EB%B3%BC%EB%A7%8C%ED%95%9C%EA%B3%B3",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
         "page": "https://cheonan.noluga.com/dong/%EB%B6%88%EB%8B%B9%EB%8F%99",
         "href": "#",
         "text": "제휴·광고 문의",
@@ -881,260 +1256,351 @@
         "text": "제휴·광고 문의",
         "nav": true,
         "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/theme/%EB%8D%B0%EC%9D%B4%ED%8A%B8%EA%B0%80%EB%B3%BC%EB%A7%8C%ED%95%9C%EA%B3%B3",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://cheonan.noluga.com/dong",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
       }
     ],
-    "canonical-mismatch": [
+    "no-canonical": [
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/불당동",
-        "canonical": "https://cheonan.noluga.com/dong/불당동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/불당동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/신불당",
-        "canonical": "https://cheonan.noluga.com/dong/신불당",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/신불당"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/두정동",
-        "canonical": "https://cheonan.noluga.com/dong/두정동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/두정동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/성성동",
-        "canonical": "https://cheonan.noluga.com/dong/성성동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/성성동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/백석동",
-        "canonical": "https://cheonan.noluga.com/dong/백석동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/백석동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/쌍용동",
-        "canonical": "https://cheonan.noluga.com/dong/쌍용동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/쌍용동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/차암동",
-        "canonical": "https://cheonan.noluga.com/dong/차암동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/차암동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/성환읍",
-        "canonical": "https://cheonan.noluga.com/dong/성환읍",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/성환읍"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/직산읍",
-        "canonical": "https://cheonan.noluga.com/dong/직산읍",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/직산읍"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/성거읍",
-        "canonical": "https://cheonan.noluga.com/dong/성거읍",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/성거읍"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/입장면",
-        "canonical": "https://cheonan.noluga.com/dong/입장면",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/입장면"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/와촌동",
-        "canonical": "https://cheonan.noluga.com/dong/와촌동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/와촌동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/업성동",
-        "canonical": "https://cheonan.noluga.com/dong/업성동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/업성동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/신부동",
-        "canonical": "https://cheonan.noluga.com/dong/신부동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/신부동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/청당동",
-        "canonical": "https://cheonan.noluga.com/dong/청당동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/청당동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/청수동",
-        "canonical": "https://cheonan.noluga.com/dong/청수동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/청수동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/신방동",
-        "canonical": "https://cheonan.noluga.com/dong/신방동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/신방동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/안서동",
-        "canonical": "https://cheonan.noluga.com/dong/안서동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/안서동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/유량동",
-        "canonical": "https://cheonan.noluga.com/dong/유량동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/유량동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/원성동",
-        "canonical": "https://cheonan.noluga.com/dong/원성동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/원성동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/봉명동",
-        "canonical": "https://cheonan.noluga.com/dong/봉명동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/봉명동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/대흥동",
-        "canonical": "https://cheonan.noluga.com/dong/대흥동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/대흥동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/사직동",
-        "canonical": "https://cheonan.noluga.com/dong/사직동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/사직동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/삼룡동",
-        "canonical": "https://cheonan.noluga.com/dong/삼룡동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/삼룡동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/구성동",
-        "canonical": "https://cheonan.noluga.com/dong/구성동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/구성동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/용곡동",
-        "canonical": "https://cheonan.noluga.com/dong/용곡동",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/용곡동"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/목천읍",
-        "canonical": "https://cheonan.noluga.com/dong/목천읍",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/목천읍"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/광덕면",
-        "canonical": "https://cheonan.noluga.com/dong/광덕면",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/광덕면"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/북면",
-        "canonical": "https://cheonan.noluga.com/dong/북면",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/북면"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/병천면",
-        "canonical": "https://cheonan.noluga.com/dong/병천면",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/병천면"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/풍세면",
-        "canonical": "https://cheonan.noluga.com/dong/풍세면",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/풍세면"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/dong/수신면",
-        "canonical": "https://cheonan.noluga.com/dong/수신면",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/수신면"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/theme/아이와가볼만한곳",
-        "canonical": "https://cheonan.noluga.com/theme/아이와가볼만한곳",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EB%B6%88%EB%8B%B9%EB%8F%99"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/theme/실내가볼만한곳",
-        "canonical": "https://cheonan.noluga.com/theme/실내가볼만한곳",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%8B%A0%EB%B6%88%EB%8B%B9"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/theme/데이트가볼만한곳",
-        "canonical": "https://cheonan.noluga.com/theme/데이트가볼만한곳",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EB%91%90%EC%A0%95%EB%8F%99"
       },
       {
-        "severity": "medium",
-        "kind": "canonical-mismatch",
-        "page": "https://cheonan.noluga.com/theme/근교가볼만한곳",
-        "canonical": "https://cheonan.noluga.com/theme/근교가볼만한곳",
-        "note": "canonical이 자기 자신도 사이트맵 URL도 아니다"
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%84%B1%EC%84%B1%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EB%B0%B1%EC%84%9D%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%8C%8D%EC%9A%A9%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%B0%A8%EC%95%94%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%84%B1%ED%99%98%EC%9D%8D"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%A7%81%EC%82%B0%EC%9D%8D"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%84%B1%EA%B1%B0%EC%9D%8D"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%9E%85%EC%9E%A5%EB%A9%B4"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%99%80%EC%B4%8C%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%97%85%EC%84%B1%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%8B%A0%EB%B6%80%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%B2%AD%EB%8B%B9%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%B2%AD%EC%88%98%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%8B%A0%EB%B0%A9%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%95%88%EC%84%9C%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%9C%A0%EB%9F%89%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%9B%90%EC%84%B1%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EB%B4%89%EB%AA%85%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EB%8C%80%ED%9D%A5%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%82%AC%EC%A7%81%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%82%BC%EB%A3%A1%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EA%B5%AC%EC%84%B1%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%9A%A9%EA%B3%A1%EB%8F%99"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EB%AA%A9%EC%B2%9C%EC%9D%8D"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EA%B4%91%EB%8D%95%EB%A9%B4"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EB%B6%81%EB%A9%B4"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EB%B3%91%EC%B2%9C%EB%A9%B4"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%ED%92%8D%EC%84%B8%EB%A9%B4"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong/%EC%88%98%EC%8B%A0%EB%A9%B4"
+      },
+      {
+        "severity": "low",
+        "kind": "no-canonical",
+        "page": "https://cheonan.noluga.com/dong"
       }
     ],
     "orphan-page": [

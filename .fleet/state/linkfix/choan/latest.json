@@ -3,16 +3,16 @@
   "label": "천안놀러가",
   "domain": "cheonan.noluga.com",
   "repo": "playskang-svg/cheonan-noluga",
-  "scannedAt": "2026-12-06T03:23:52.616Z",
+  "scannedAt": "2026-12-07T03:39:38.375Z",
   "pagesCrawled": 99,
   "sitemapUrls": 62,
   "externalChecked": 72,
   "summary": {
     "high": 1,
-    "medium": 12,
-    "low": 3
+    "medium": 13,
+    "low": 1
   },
-  "occurrences": 232,
+  "occurrences": 231,
   "findings": [
     {
       "severity": "high",
@@ -139,6 +139,16 @@
     },
     {
       "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://cheonan.noluga.com/articles/byeongcheon-sundae-street-guide",
+      "href": "https://www.chungnam.go.kr/cnportal/media/article/view.do?articleNo=MD0003338532&menuNo=500190&pageIndex=",
+      "status": 404,
+      "refs": 1,
+      "text": "충청남도 누리집: 백년가게 청화집 방문기",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
       "kind": "orphan-page",
       "scope": "site-wide",
       "page": "https://cheonan.noluga.com (전역)",
@@ -208,24 +218,6 @@
         }
       ],
       "note": "65쪽 65건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://cheonan.noluga.com/articles/cheonan-vertigo-ent-family-outing-guide",
-      "href": "https://www.cheonan.go.kr/tour.do",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://cheonan.noluga.com/articles/byeongcheon-sundae-street-guide",
-      "href": "https://www.chungnam.go.kr/cnportal/media/article/view.do?articleNo=MD0003338532&menuNo=500190&pageIndex=",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
     }
   ],
   "detail": {
