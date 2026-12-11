@@ -1,0 +1,172 @@
+{
+  "site": "choan",
+  "label": "천안놀러가",
+  "domain": "cheonan.noluga.com",
+  "repo": "playskang-svg/cheonan-noluga",
+  "type": "publish",
+  "createdAt": "2026-12-11T09:48:49.574Z",
+  "updatedAt": "2026-12-11T09:48:49.574Z",
+  "createdBy": "actions/48757098164",
+  "titles": [
+    {
+      "keyword": "천안키즈펜션",
+      "volume": 1470,
+      "grade": "1위가능",
+      "title": "천안키즈펜션, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안키즈펜션, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안키즈펜션, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "초등학생키즈카페",
+      "volume": 1170,
+      "grade": "상위가능",
+      "title": "초등학생키즈카페, 아이와 가기 좋은 곳과 비 오는 날 대안",
+      "hook": "가족 동선·우천 대안",
+      "intent": "가족 나들이를 계획하는 독자",
+      "alternatives": [
+        "초등학생키즈카페, 주차 되는 곳과 웨이팅 피하는 시간대",
+        "초등학생키즈카페, 동남구 vs 서북구 동선별로 고르는 법"
+      ]
+    },
+    {
+      "keyword": "천안오피스텔",
+      "volume": 1460,
+      "grade": "상위가능",
+      "title": "천안오피스텔, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안오피스텔, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안오피스텔, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "불광역미용실",
+      "volume": 1270,
+      "grade": "상위가능",
+      "title": "불광역미용실, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "불광역미용실, 동남구 vs 서북구 동선별로 고르는 법",
+        "불광역미용실, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안스테이크",
+      "volume": 1380,
+      "grade": "1위가능",
+      "title": "천안스테이크, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안스테이크, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안스테이크, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안파스타",
+      "volume": 1480,
+      "grade": "1위가능",
+      "title": "천안파스타, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안파스타, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안파스타, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "collected_at": "2026-12-11T09:48:49.391Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안키즈펜션",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-11T09:48:49.423Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "초등학생키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-11T09:48:49.454Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안오피스텔",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-11T09:48:49.487Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "불광역미용실",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-11T09:48:49.518Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안스테이크",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-11T09:48:49.548Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안파스타",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    }
+  ]
+}
