@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-12-16T08:59:05.056Z",
-  "updatedAt": "2026-12-17T01:00:26.225Z",
-  "createdBy": "actions/49946135581",
+  "updatedAt": "2026-12-17T22:53:05.967Z",
+  "createdBy": "actions/50176899452",
   "titles": [
     {
       "keyword": "천안한식맛집",
@@ -114,6 +114,18 @@
       "alternatives": [
         "두정동삼겹살맛집, 주차 되는 곳과 웨이팅 피하는 시간대",
         "두정동삼겹살맛집, 동남구 vs 서북구 동선별로 고르는 법"
+      ]
+    },
+    {
+      "keyword": "중곡동미용실",
+      "volume": 1130,
+      "grade": "상위가능",
+      "title": "중곡동미용실, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "중곡동미용실, 동남구 vs 서북구 동선별로 고르는 법",
+        "중곡동미용실, 아이와 가기 좋은 곳과 비 오는 날 대안"
       ]
     }
   ],
@@ -278,6 +290,71 @@
       "site": "choan",
       "domain": "cheonan.noluga.com",
       "keyword": "두정동삼겹살맛집",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-17T22:53:05.782Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "두정동삼겹살맛집",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-17T22:53:05.815Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "중곡동미용실",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-17T22:53:05.850Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안중국집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-17T22:53:05.891Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안고깃집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-17T22:53:05.937Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "불당동식당",
       "slug": null,
       "internal": [],
       "external": [],
