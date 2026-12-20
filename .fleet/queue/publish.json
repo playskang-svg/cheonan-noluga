@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-12-19T22:16:31.755Z",
-  "updatedAt": "2026-12-19T22:16:31.756Z",
-  "createdBy": "actions/50546374274",
+  "updatedAt": "2026-12-20T22:31:02.306Z",
+  "createdBy": "actions/50688557400",
   "titles": [
     {
       "keyword": "천안실내가볼만한곳",
@@ -78,6 +78,30 @@
       "alternatives": [
         "두정동삼겹살맛집, 주차 되는 곳과 웨이팅 피하는 시간대",
         "두정동삼겹살맛집, 동남구 vs 서북구 동선별로 고르는 법"
+      ]
+    },
+    {
+      "keyword": "초등학생키즈카페",
+      "volume": 1310,
+      "grade": "1위가능",
+      "title": "초등학생키즈카페, 아이와 가기 좋은 곳과 비 오는 날 대안",
+      "hook": "가족 동선·우천 대안",
+      "intent": "가족 나들이를 계획하는 독자",
+      "alternatives": [
+        "초등학생키즈카페, 주차 되는 곳과 웨이팅 피하는 시간대",
+        "초등학생키즈카페, 동남구 vs 서북구 동선별로 고르는 법"
+      ]
+    },
+    {
+      "keyword": "옥정키즈카페",
+      "volume": 1120,
+      "grade": "상위가능",
+      "title": "옥정키즈카페, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "옥정키즈카페, 동남구 vs 서북구 동선별로 고르는 법",
+        "옥정키즈카페, 아이와 가기 좋은 곳과 비 오는 날 대안"
       ]
     }
   ],
@@ -159,6 +183,82 @@
     },
     {
       "collected_at": "2026-12-19T22:16:31.725Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "두정동삼겹살맛집",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-20T22:31:02.071Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "초등학생키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-20T22:31:02.110Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안오피스텔",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-20T22:31:02.149Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안맛집추천",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-20T22:31:02.192Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "옥정키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-20T22:31:02.232Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "불당동식당",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-20T22:31:02.272Z",
       "site": "choan",
       "domain": "cheonan.noluga.com",
       "keyword": "두정동삼겹살맛집",
