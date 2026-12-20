@@ -1,0 +1,968 @@
+{
+  "site": "choan",
+  "scoredAt": "2026-12-20T22:31:01.585Z",
+  "rows": [
+    {
+      "keyword": "초등학생키즈카페",
+      "from": "천안술집",
+      "volume": 1310,
+      "volumePc": 120,
+      "volumeMobile": 1190,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.yugacrew.com",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "1위가능",
+      "why": "질의어를 정면으로 겨냥한 글이 없다 · 1위 전문사이트(www.yugacrew.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안오피스텔",
+      "from": "목천",
+      "volume": 1490,
+      "volumePc": 300,
+      "volumeMobile": 1190,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.zigbang.com",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "1위가능",
+      "why": "질의어를 정면으로 겨냥한 글이 없다 · 1위 전문사이트(www.zigbang.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안맛집추천",
+      "from": "천안모텔",
+      "volume": 1150,
+      "volumePc": 160,
+      "volumeMobile": 990,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.siksinhot.com",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "1위가능",
+      "why": "질의어를 정면으로 겨냥한 글이 없다 · 1위 전문사이트(www.siksinhot.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "불당동식당",
+      "from": "천안모텔",
+      "volume": 1180,
+      "volumePc": 190,
+      "volumeMobile": 990,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.siksinhot.com",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "1위가능",
+      "why": "질의어를 정면으로 겨냥한 글이 없다 · 1위 전문사이트(www.siksinhot.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "두정동삼겹살맛집",
+      "from": "천안모텔",
+      "volume": 1450,
+      "volumePc": 50,
+      "volumeMobile": 1400,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.bluer.co.kr",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 1,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "상위가능",
+      "why": "겨냥한 글 1건 · 1위 전문사이트(www.bluer.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "옥정키즈카페",
+      "from": "천안술집",
+      "volume": 1120,
+      "volumePc": 60,
+      "volumeMobile": 1060,
+      "adComp": "중간",
+      "adDepth": 6,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.daangn.com",
+          1
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 1,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "상위가능",
+      "why": "겨냥한 글 1건 · 1위 대형플랫폼(www.daangn.com)",
+      "incumbent": "대형플랫폼"
+    },
+    {
+      "keyword": "청수동맛집",
+      "from": "천안모텔",
+      "volume": 1470,
+      "volumePc": 250,
+      "volumeMobile": 1220,
+      "adComp": "높음",
+      "adDepth": 9,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.siksinhot.com",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 2,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "상위가능",
+      "why": "겨냥한 글 2건 · 1위 전문사이트(www.siksinhot.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안고깃집",
+      "from": "천안모텔",
+      "volume": 1190,
+      "volumePc": 150,
+      "volumeMobile": 1040,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.bluer.co.kr",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 1,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "상위가능",
+      "why": "겨냥한 글 1건 · 1위 전문사이트(www.bluer.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "연세위드이비인후과",
+      "from": "미용실",
+      "volume": 1350,
+      "volumePc": 290,
+      "volumeMobile": 1060,
+      "adComp": "낮음",
+      "adDepth": 2,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "yonseiwith.co.kr",
+          1
+        ],
+        [
+          "www.saramin.co.kr",
+          1
+        ],
+        [
+          "www.goodoc.co.kr",
+          3
+        ],
+        [
+          "pf.kakao.com",
+          5
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 25,
+      "ourRank": null,
+      "domainCount": 4,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 25건 · 1위 전문사이트(yonseiwith.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안근교가볼만한곳",
+      "from": "천안술집",
+      "volume": 1160,
+      "volumePc": 160,
+      "volumeMobile": 1000,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "todayall.co.kr",
+          1
+        ],
+        [
+          "view.nate.com",
+          4
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 5,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 5건 · 1위 전문사이트(todayall.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안다온스튜디오",
+      "from": "천안술집",
+      "volume": 1420,
+      "volumePc": 80,
+      "volumeMobile": 1340,
+      "adComp": "낮음",
+      "adDepth": 0,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "daonstudio.co.kr",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 14,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 14건 · 1위 전문사이트(daonstudio.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "북가좌동미용실",
+      "from": "미용실",
+      "volume": 1120,
+      "volumePc": 160,
+      "volumeMobile": 960,
+      "adComp": "중간",
+      "adDepth": 3,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "hairsin.kr",
+          1
+        ],
+        [
+          "wisehair.kr",
+          2
+        ],
+        [
+          "www.daangn.com",
+          3
+        ],
+        [
+          "www.114.co.kr",
+          5
+        ],
+        [
+          "www.google.com",
+          6
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 9,
+      "ourRank": null,
+      "domainCount": 5,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 9건 · 1위 전문사이트(hairsin.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "서현이비인후과",
+      "from": "미용실",
+      "volume": 1090,
+      "volumePc": 150,
+      "volumeMobile": 940,
+      "adComp": "중간",
+      "adDepth": 7,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.modoodoc.com",
+          1
+        ],
+        [
+          "www.114.co.kr",
+          1
+        ],
+        [
+          "www.goodoc.co.kr",
+          2
+        ],
+        [
+          "www.hidoc.co.kr",
+          2
+        ],
+        [
+          "news.hidoc.co.kr",
+          2
+        ],
+        [
+          "doctornow.co.kr",
+          3
+        ],
+        [
+          "hanabd.kr",
+          4
+        ],
+        [
+          "my-doctor.io",
+          4
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 5,
+      "ourRank": null,
+      "domainCount": 8,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 5건 · 1위 전문사이트(www.modoodoc.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "이비인후과병원",
+      "from": "미용실",
+      "volume": 1070,
+      "volumePc": 100,
+      "volumeMobile": 970,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.youtube.com",
+          1
+        ],
+        [
+          "www.hanaent.co.kr",
+          3
+        ],
+        [
+          "goodnose.co.kr",
+          4
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 3건 · 1위 영상(www.youtube.com)",
+      "incumbent": "영상"
+    },
+    {
+      "keyword": "체험형키즈카페",
+      "from": "천안술집",
+      "volume": 1060,
+      "volumePc": 70,
+      "volumeMobile": 990,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "ticket.cheongju.go.kr",
+          3
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 4,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 4건 · 1위 관공서(ticket.cheongju.go.kr)",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "천안한식맛집",
+      "from": "천안모텔",
+      "volume": 1370,
+      "volumePc": 130,
+      "volumeMobile": 1240,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.siksinhot.com",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 3건 · 1위 전문사이트(www.siksinhot.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "키즈카페창업",
+      "from": "천안술집",
+      "volume": 1270,
+      "volumePc": 810,
+      "volumeMobile": 460,
+      "adComp": "높음",
+      "adDepth": 3,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.easylaw.go.kr",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 21,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 21건 · 1위 관공서(www.easylaw.go.kr)",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "중곡동미용실",
+      "from": "미용실",
+      "volume": 1130,
+      "volumePc": 200,
+      "volumeMobile": 930,
+      "adComp": "중간",
+      "adDepth": 6,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.114.co.kr",
+          11
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 4,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 4건 · 1위 전문사이트(www.114.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "불광역미용실",
+      "from": "미용실",
+      "volume": 1050,
+      "volumePc": 80,
+      "volumeMobile": 970,
+      "adComp": "낮음",
+      "adDepth": 2,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.youtube.com",
+          1
+        ],
+        [
+          "www.114.co.kr",
+          1
+        ],
+        [
+          "mamedene.com",
+          2
+        ],
+        [
+          "booking.kakao.com",
+          5
+        ],
+        [
+          "store114.net",
+          5
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 4,
+      "ourRank": null,
+      "domainCount": 5,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 4건 · 1위 영상(www.youtube.com)",
+      "incumbent": "영상"
+    },
+    {
+      "keyword": "천안광덕산",
+      "from": "천안모텔",
+      "volume": 1270,
+      "volumePc": 160,
+      "volumeMobile": 1110,
+      "adComp": "중간",
+      "adDepth": 2,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.cheonan.go.kr",
+          1
+        ],
+        [
+          "namu.wiki",
+          2
+        ],
+        [
+          "tour.chungnam.go.kr",
+          3
+        ],
+        [
+          "korean.visitkorea.or.kr",
+          4
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 12,
+      "ourRank": null,
+      "domainCount": 4,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 12건 · 1위 관공서(www.cheonan.go.kr)",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "천안쌍용동",
+      "from": "천안 쌍용동",
+      "volume": 1080,
+      "volumePc": 250,
+      "volumeMobile": 830,
+      "adComp": "낮음",
+      "adDepth": 0,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.cheonan.go.kr",
+          1
+        ],
+        [
+          "namu.wiki",
+          1
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 10,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 10건 · 1위 관공서(www.cheonan.go.kr)",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "천안모텔",
+      "from": "목천",
+      "volume": 1340,
+      "volumePc": 230,
+      "volumeMobile": 1110,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.agoda.com",
+          2
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 7,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 7건 · 1위 전문사이트(www.agoda.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "쌍용동",
+      "from": "신불당",
+      "volume": 1460,
+      "volumePc": 410,
+      "volumeMobile": 1050,
+      "adComp": "낮음",
+      "adDepth": 0,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "ko.wikipedia.org",
+          1
+        ],
+        [
+          "namu.wiki",
+          2
+        ],
+        [
+          "www.grandculture.net",
+          2
+        ],
+        [
+          "www.cheonan.go.kr",
+          3
+        ]
+      ],
+      "bigCount": 2,
+      "targeted": 21,
+      "ourRank": null,
+      "domainCount": 4,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 21건 · 1위 백과(ko.wikipedia.org)",
+      "incumbent": "백과"
+    },
+    {
+      "keyword": "신방동",
+      "from": "신방동",
+      "volume": 1420,
+      "volumePc": 350,
+      "volumeMobile": 1070,
+      "adComp": "낮음",
+      "adDepth": 0,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "ko.wikipedia.org",
+          1
+        ],
+        [
+          "namu.wiki",
+          2
+        ],
+        [
+          "www.cheonan.go.kr",
+          3
+        ],
+        [
+          "www.grandculture.net",
+          4
+        ]
+      ],
+      "bigCount": 2,
+      "targeted": 26,
+      "ourRank": null,
+      "domainCount": 4,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 26건 · 1위 백과(ko.wikipedia.org)",
+      "incumbent": "백과"
+    },
+    {
+      "keyword": "목천",
+      "from": "목천",
+      "volume": 1500,
+      "volumePc": 310,
+      "volumeMobile": 1190,
+      "adComp": "낮음",
+      "adDepth": 0,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "ko.wikipedia.org",
+          1
+        ],
+        [
+          "namu.wiki",
+          2
+        ],
+        [
+          "encykorea.aks.ac.kr",
+          3
+        ]
+      ],
+      "bigCount": 2,
+      "targeted": 12,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 12건 · 1위 백과(ko.wikipedia.org)",
+      "incumbent": "백과"
+    },
+    {
+      "keyword": "마곡나루역미용실",
+      "from": "미용실",
+      "volume": 1280,
+      "volumePc": 230,
+      "volumeMobile": 1050,
+      "adComp": "중간",
+      "adDepth": 4,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 5,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "수원정자동미용실",
+      "from": "미용실",
+      "volume": 1260,
+      "volumePc": 200,
+      "volumeMobile": 1060,
+      "adComp": "중간",
+      "adDepth": 6,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "천안셀프사진관",
+      "from": "천안술집",
+      "volume": 1470,
+      "volumePc": 170,
+      "volumeMobile": 1300,
+      "adComp": "중간",
+      "adDepth": 4,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 6,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "수락산역미용실",
+      "from": "미용실",
+      "volume": 1330,
+      "volumePc": 120,
+      "volumeMobile": 1210,
+      "adComp": "중간",
+      "adDepth": 5,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 14,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "쌍촌동미용실",
+      "from": "미용실",
+      "volume": 1490,
+      "volumePc": 210,
+      "volumeMobile": 1280,
+      "adComp": "높음",
+      "adDepth": 9,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 13,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "천안가족사진",
+      "from": "천안술집",
+      "volume": 1420,
+      "volumePc": 350,
+      "volumeMobile": 1070,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 12,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "서귀포헬스장",
+      "from": "미용실",
+      "volume": 1220,
+      "volumePc": 640,
+      "volumeMobile": 580,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 15,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "홍제동미용실",
+      "from": "미용실",
+      "volume": 1210,
+      "volumePc": 230,
+      "volumeMobile": 980,
+      "adComp": "낮음",
+      "adDepth": 2,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 7,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "헬스장PT",
+      "from": "미용실",
+      "volume": 1420,
+      "volumePc": 120,
+      "volumeMobile": 1300,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 4,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "화정헬스장",
+      "from": "미용실",
+      "volume": 1390,
+      "volumePc": 440,
+      "volumeMobile": 950,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 11,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "불당동회식",
+      "from": "천안모텔",
+      "volume": 1080,
+      "volumePc": 240,
+      "volumeMobile": 840,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 2,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "쌍용동카페",
+      "from": "천안술집",
+      "volume": 1070,
+      "volumePc": 80,
+      "volumeMobile": 990,
+      "adComp": "중간",
+      "adDepth": 5,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 6,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "길음미용실",
+      "from": "미용실",
+      "volume": 1050,
+      "volumePc": 140,
+      "volumeMobile": 910,
+      "adComp": "높음",
+      "adDepth": 9,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "천안공방",
+      "from": "천안술집",
+      "volume": 1450,
+      "volumePc": 290,
+      "volumeMobile": 1160,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 1,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "천안밥집",
+      "from": "천안모텔",
+      "volume": 1270,
+      "volumePc": 90,
+      "volumeMobile": 1180,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    }
+  ]
+}
