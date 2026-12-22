@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-12-19T22:16:31.755Z",
-  "updatedAt": "2026-12-20T22:31:02.306Z",
-  "createdBy": "actions/50688557400",
+  "updatedAt": "2026-12-22T01:32:31.738Z",
+  "createdBy": "actions/50945037149",
   "titles": [
     {
       "keyword": "천안실내가볼만한곳",
@@ -262,6 +262,87 @@
       "site": "choan",
       "domain": "cheonan.noluga.com",
       "keyword": "두정동삼겹살맛집",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T01:32:31.466Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안오피스텔",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T01:32:31.511Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안맛집추천",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T01:32:31.566Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "초등학생키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T01:32:31.613Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안고깃집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T01:32:31.655Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "옥정키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T01:32:31.700Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "불당동식당",
       "slug": null,
       "internal": [],
       "external": [],
