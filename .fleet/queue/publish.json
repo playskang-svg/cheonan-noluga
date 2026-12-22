@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-12-19T22:16:31.755Z",
-  "updatedAt": "2026-12-22T01:32:31.738Z",
-  "createdBy": "actions/50945037149",
+  "updatedAt": "2026-12-22T23:54:45.930Z",
+  "createdBy": "actions/51201928985",
   "titles": [
     {
       "keyword": "천안실내가볼만한곳",
@@ -102,6 +102,30 @@
       "alternatives": [
         "옥정키즈카페, 동남구 vs 서북구 동선별로 고르는 법",
         "옥정키즈카페, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안한식맛집",
+      "volume": 1330,
+      "grade": "1위가능",
+      "title": "천안한식맛집, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안한식맛집, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안한식맛집, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "천안짬뽕",
+      "volume": 1490,
+      "grade": "1위가능",
+      "title": "천안짬뽕, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "천안짬뽕, 동남구 vs 서북구 동선별로 고르는 법",
+        "천안짬뽕, 아이와 가기 좋은 곳과 비 오는 날 대안"
       ]
     }
   ],
@@ -346,6 +370,87 @@
       "slug": null,
       "internal": [],
       "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T23:54:45.761Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안한식맛집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T23:54:45.789Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "옥정키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T23:54:45.817Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "불당동식당",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T23:54:45.843Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "초등학생키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T23:54:45.871Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안고깃집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-22T23:54:45.904Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안짬뽕",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
       "affiliate": [],
       "coupang": []
     }
