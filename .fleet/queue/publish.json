@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-12-19T22:16:31.755Z",
-  "updatedAt": "2026-12-22T23:54:45.930Z",
-  "createdBy": "actions/51201928985",
+  "updatedAt": "2026-12-24T23:32:36.714Z",
+  "createdBy": "actions/51686496004",
   "titles": [
     {
       "keyword": "천안실내가볼만한곳",
@@ -443,6 +443,60 @@
       "site": "choan",
       "domain": "cheonan.noluga.com",
       "keyword": "천안짬뽕",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-24T23:32:36.546Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "초등학생키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-24T23:32:36.589Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안한식맛집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-24T23:32:36.632Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "옥정키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-24T23:32:36.677Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안맛집추천",
       "slug": null,
       "internal": [],
       "external": [
