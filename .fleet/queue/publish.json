@@ -5,8 +5,8 @@
   "repo": "playskang-svg/cheonan-noluga",
   "type": "publish",
   "createdAt": "2026-12-19T22:16:31.755Z",
-  "updatedAt": "2026-12-24T23:32:36.714Z",
-  "createdBy": "actions/51686496004",
+  "updatedAt": "2026-12-25T23:30:11.776Z",
+  "createdBy": "actions/51864108648",
   "titles": [
     {
       "keyword": "천안실내가볼만한곳",
@@ -126,6 +126,30 @@
       "alternatives": [
         "천안짬뽕, 동남구 vs 서북구 동선별로 고르는 법",
         "천안짬뽕, 아이와 가기 좋은 곳과 비 오는 날 대안"
+      ]
+    },
+    {
+      "keyword": "수원정자동미용실",
+      "volume": 1250,
+      "grade": "상위가능",
+      "title": "수원정자동미용실, 아이와 가기 좋은 곳과 비 오는 날 대안",
+      "hook": "가족 동선·우천 대안",
+      "intent": "가족 나들이를 계획하는 독자",
+      "alternatives": [
+        "수원정자동미용실, 주차 되는 곳과 웨이팅 피하는 시간대",
+        "수원정자동미용실, 동남구 vs 서북구 동선별로 고르는 법"
+      ]
+    },
+    {
+      "keyword": "체험형키즈카페",
+      "volume": 1100,
+      "grade": "1위가능",
+      "title": "체험형키즈카페, 주차 되는 곳과 웨이팅 피하는 시간대",
+      "hook": "주차·대기 시간",
+      "intent": "가기 전에 동선을 짜는 방문객",
+      "alternatives": [
+        "체험형키즈카페, 동남구 vs 서북구 동선별로 고르는 법",
+        "체험형키즈카페, 아이와 가기 좋은 곳과 비 오는 날 대안"
       ]
     }
   ],
@@ -505,6 +529,60 @@
           "url": "https://www.cheonan.go.kr/tour.do"
         }
       ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-25T23:30:11.652Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "초등학생키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-25T23:30:11.683Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "천안한식맛집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-25T23:30:11.715Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "수원정자동미용실",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "수원시청 공식 포털 (생활/민원)",
+          "url": "https://www.suwon.go.kr"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-25T23:30:11.748Z",
+      "site": "choan",
+      "domain": "cheonan.noluga.com",
+      "keyword": "체험형키즈카페",
+      "slug": null,
+      "internal": [],
+      "external": [],
       "affiliate": [],
       "coupang": []
     }
